@@ -1,651 +1,651 @@
 {
- "run_utc": "2026-12-14T02:25:18Z",
+ "run_utc": "2026-12-14T10:34:04Z",
  "picks": [
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXLOWTSAN",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTSAN-26DEC14-B42.5",
+   "bracket": "42\u00b0 to 43\u00b0",
+   "side": "NO",
+   "model_prob": 0.744,
+   "market_price": 0.83,
+   "fee": 0.0099,
+   "edge_taker": -0.096,
+   "limit_price": 0.2,
+   "edge_maker": 0.544,
+   "roi_taker": -0.116,
+   "confidence": "medium",
+   "suggested_stake_usd": 0.0,
+   "contracts": 0,
+   "volume": 180.0,
+   "forecast_center": 43.9,
+   "nws": null,
+   "model_center": 43.9,
+   "sd": 3.85,
+   "observed_high": 48.2,
+   "observed_low": 44.6
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXLOWTSFO",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTSFO-26DEC14-B42.5",
+   "bracket": "42\u00b0 to 43\u00b0",
+   "side": "NO",
+   "model_prob": 0.609,
+   "market_price": 0.45,
+   "fee": 0.0173,
+   "edge_taker": 0.142,
+   "limit_price": 0.24,
+   "edge_maker": 0.369,
+   "roi_taker": 0.316,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 22,
+   "volume": 260.0,
+   "forecast_center": 44.6,
+   "nws": null,
+   "model_center": 44.6,
+   "sd": 3.45,
+   "observed_high": 51.8,
+   "observed_low": 42.8
+  },
   {
    "city": "Phoenix",
    "station": "KPHX",
-   "series": "KXHIGHTPHX",
+   "series": "KXLOWTPHX",
    "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTPHX-26DEC14-B63.5",
-   "bracket": "63\u00b0 to 64\u00b0",
-   "side": "NO",
-   "model_prob": 0.664,
-   "market_price": 0.37,
-   "fee": 0.0163,
-   "edge_taker": 0.277,
-   "limit_price": 0.36,
-   "edge_maker": 0.304,
-   "roi_taker": 0.75,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 27,
-   "volume": 541.17,
-   "forecast_center": 63.1,
-   "nws": 64,
-   "model_center": 62.8,
-   "sd": 2.27,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Seattle (Sea-Tac)",
-   "station": "KSEA",
-   "series": "KXHIGHTSEA",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTSEA-26DEC14-B52.5",
-   "bracket": "52\u00b0 to 53\u00b0",
-   "side": "NO",
-   "model_prob": 0.633,
-   "market_price": 0.4,
-   "fee": 0.0168,
-   "edge_taker": 0.216,
-   "limit_price": 0.34,
-   "edge_maker": 0.293,
-   "roi_taker": 0.539,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 24,
-   "volume": 716.0,
-   "forecast_center": 52.4,
-   "nws": 53,
-   "model_center": 52.2,
-   "sd": 2.09,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "San Antonio",
-   "station": "KSAT",
-   "series": "KXHIGHTSATX",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTSATX-26DEC14-B56.5",
-   "bracket": "56\u00b0 to 57\u00b0",
-   "side": "NO",
-   "model_prob": 0.586,
-   "market_price": 0.33,
-   "fee": 0.0155,
-   "edge_taker": 0.24,
-   "limit_price": 0.3,
-   "edge_maker": 0.286,
-   "roi_taker": 0.727,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 30,
-   "volume": 530.5,
-   "forecast_center": 56.2,
-   "nws": 56,
-   "model_center": 56.3,
-   "sd": 1.81,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Miami (MIA)",
-   "station": "KMIA",
-   "series": "KXHIGHMIA",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHMIA-26DEC14-B85.5",
-   "bracket": "85\u00b0 to 86\u00b0",
-   "side": "NO",
-   "model_prob": 0.545,
-   "market_price": 0.29,
-   "fee": 0.0144,
-   "edge_taker": 0.241,
-   "limit_price": 0.28,
-   "edge_maker": 0.265,
-   "roi_taker": 0.831,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 34,
-   "volume": 1036.08,
-   "forecast_center": 85.9,
-   "nws": 86,
-   "model_center": 85.9,
-   "sd": 1.61,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Washington (National)",
-   "station": "KDCA",
-   "series": "KXHIGHTDC",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTDC-26DEC14-B65.5",
-   "bracket": "65\u00b0 to 66\u00b0",
-   "side": "YES",
-   "model_prob": 0.36,
-   "market_price": 0.17,
-   "fee": 0.0099,
-   "edge_taker": 0.18,
-   "limit_price": 0.1,
-   "edge_maker": 0.26,
-   "roi_taker": 1.06,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 58,
-   "volume": 268.02,
-   "forecast_center": 64.9,
-   "nws": 65,
-   "model_center": 64.9,
-   "sd": 2.05,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Los Angeles (LAX)",
-   "station": "KLAX",
-   "series": "KXHIGHLAX",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHLAX-26DEC14-B72.5",
-   "bracket": "72\u00b0 to 73\u00b0",
-   "side": "NO",
-   "model_prob": 0.664,
-   "market_price": 0.42,
-   "fee": 0.0171,
-   "edge_taker": 0.227,
-   "limit_price": 0.41,
-   "edge_maker": 0.254,
-   "roi_taker": 0.54,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 23,
-   "volume": 1094.08,
-   "forecast_center": 72.1,
-   "nws": 73,
-   "model_center": 71.8,
-   "sd": 2.26,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Las Vegas",
-   "station": "KLAS",
-   "series": "KXHIGHTLV",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTLV-26DEC14-B57.5",
-   "bracket": "57\u00b0 to 58\u00b0",
-   "side": "NO",
-   "model_prob": 0.549,
-   "market_price": 0.31,
-   "fee": 0.015,
-   "edge_taker": 0.224,
-   "limit_price": 0.3,
-   "edge_maker": 0.249,
-   "roi_taker": 0.723,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 32,
-   "volume": 526.49,
-   "forecast_center": 58.4,
-   "nws": 58,
-   "model_center": 58.6,
-   "sd": 1.3,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Seattle (Sea-Tac)",
-   "station": "KSEA",
-   "series": "KXLOWTSEA",
-   "date": "2026-12-14",
-   "lead_days": 1,
+   "lead_days": 0,
    "kind": "low",
-   "ticker": "KXLOWTSEA-26DEC14-B46.5",
-   "bracket": "46\u00b0 to 47\u00b0",
+   "ticker": "KXLOWTPHX-26DEC14-B38.5",
+   "bracket": "38\u00b0 to 39\u00b0",
    "side": "NO",
-   "model_prob": 0.713,
-   "market_price": 0.54,
-   "fee": 0.0174,
-   "edge_taker": 0.155,
-   "limit_price": 0.5,
-   "edge_maker": 0.213,
-   "roi_taker": 0.287,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 18,
-   "volume": 56.0,
-   "forecast_center": 45.0,
-   "nws": 45,
-   "model_center": 45.0,
-   "sd": 2.11,
-   "observed_high": null,
-   "observed_low": null
-  }
- ],
- "other_candidates": [
-  {
-   "city": "Miami (MIA)",
-   "station": "KMIA",
-   "series": "KXHIGHMIA",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHMIA-26DEC14-B87.5",
-   "bracket": "87\u00b0 to 88\u00b0",
-   "side": "YES",
-   "model_prob": 0.3,
-   "market_price": 0.09,
-   "fee": 0.0057,
-   "edge_taker": 0.204,
-   "limit_price": 0.08,
-   "edge_maker": 0.22,
-   "roi_taker": 2.268,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 111,
-   "volume": 183.16,
-   "forecast_center": 85.9,
-   "nws": 86,
-   "model_center": 85.9,
-   "sd": 1.61,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Seattle (Sea-Tac)",
-   "station": "KSEA",
-   "series": "KXLOWTSEA",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTSEA-26DEC14-B46.5",
-   "bracket": "46\u00b0 to 47\u00b0",
-   "side": "NO",
-   "model_prob": 0.713,
-   "market_price": 0.54,
-   "fee": 0.0174,
-   "edge_taker": 0.155,
-   "limit_price": 0.5,
-   "edge_maker": 0.213,
-   "roi_taker": 0.287,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 18,
-   "volume": 56.0,
-   "forecast_center": 45.0,
-   "nws": 45,
-   "model_center": 45.0,
-   "sd": 2.11,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "New York (Central Park)",
-   "station": "KNYC",
-   "series": "KXLOWTNYC",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTNYC-26DEC14-B50.5",
-   "bracket": "50\u00b0 to 51\u00b0",
-   "side": "NO",
-   "model_prob": 0.792,
-   "market_price": 0.65,
-   "fee": 0.0159,
-   "edge_taker": 0.126,
-   "limit_price": 0.58,
-   "edge_maker": 0.212,
-   "roi_taker": 0.194,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 15,
-   "volume": 69.98,
-   "forecast_center": 48.2,
-   "nws": 48,
-   "model_center": 48.2,
-   "sd": 2.34,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Philadelphia",
-   "station": "KPHL",
-   "series": "KXLOWTPHIL",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTPHIL-26DEC14-B47.5",
-   "bracket": "47\u00b0 to 48\u00b0",
-   "side": "YES",
-   "model_prob": 0.491,
-   "market_price": 0.42,
-   "fee": 0.0171,
-   "edge_taker": 0.054,
-   "limit_price": 0.28,
-   "edge_maker": 0.211,
-   "roi_taker": 0.129,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 23,
-   "volume": 51.06,
-   "forecast_center": 47.0,
-   "nws": 46,
-   "model_center": 47.3,
-   "sd": 1.43,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Seattle (Sea-Tac)",
-   "station": "KSEA",
-   "series": "KXHIGHTSEA",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTSEA-26DEC14-B50.5",
-   "bracket": "50\u00b0 to 51\u00b0",
-   "side": "YES",
-   "model_prob": 0.249,
-   "market_price": 0.05,
-   "fee": 0.0033,
-   "edge_taker": 0.195,
-   "limit_price": 0.04,
-   "edge_maker": 0.209,
-   "roi_taker": 3.906,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 199,
-   "volume": 68.0,
-   "forecast_center": 52.4,
-   "nws": 53,
-   "model_center": 52.2,
-   "sd": 2.09,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Atlanta",
-   "station": "KATL",
-   "series": "KXHIGHTATL",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTATL-26DEC14-B68.5",
-   "bracket": "68\u00b0 to 69\u00b0",
-   "side": "YES",
-   "model_prob": 0.343,
-   "market_price": 0.15,
-   "fee": 0.0089,
-   "edge_taker": 0.185,
-   "limit_price": 0.14,
-   "edge_maker": 0.203,
-   "roi_taker": 1.23,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 66,
-   "volume": 173.5,
-   "forecast_center": 69.2,
-   "nws": 68,
-   "model_center": 69.6,
-   "sd": 2.13,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Las Vegas",
-   "station": "KLAS",
-   "series": "KXLOWTLV",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTLV-26DEC14-B35.5",
-   "bracket": "35\u00b0 to 36\u00b0",
-   "side": "NO",
-   "model_prob": 0.633,
-   "market_price": 0.51,
-   "fee": 0.0175,
+   "model_prob": 0.918,
+   "market_price": 0.8,
+   "fee": 0.0112,
    "edge_taker": 0.106,
-   "limit_price": 0.43,
-   "edge_maker": 0.203,
-   "roi_taker": 0.207,
-   "confidence": "high",
+   "limit_price": 0.6,
+   "edge_maker": 0.318,
+   "roi_taker": 0.133,
+   "confidence": "medium",
    "suggested_stake_usd": 10.0,
-   "contracts": 19,
-   "volume": 234.26,
-   "forecast_center": 36.7,
-   "nws": 37,
-   "model_center": 36.6,
-   "sd": 1.62,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Trenton",
-   "station": "KTTN",
-   "series": "KXLOWTTTN",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTTTN-26DEC14-B39.5",
-   "bracket": "39\u00b0 to 40\u00b0",
-   "side": "YES",
-   "model_prob": 0.233,
-   "market_price": 0.05,
-   "fee": 0.0033,
-   "edge_taker": 0.18,
-   "limit_price": 0.03,
-   "edge_maker": 0.203,
-   "roi_taker": 3.594,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 199,
-   "volume": 73.0,
-   "forecast_center": 41.5,
-   "nws": 41,
-   "model_center": 41.7,
-   "sd": 2.25,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Washington (National)",
-   "station": "KDCA",
-   "series": "KXLOWTDC",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTDC-26DEC14-B50.5",
-   "bracket": "50\u00b0 to 51\u00b0",
-   "side": "YES",
-   "model_prob": 0.562,
-   "market_price": 0.45,
-   "fee": 0.0173,
-   "edge_taker": 0.095,
-   "limit_price": 0.36,
-   "edge_maker": 0.202,
-   "roi_taker": 0.211,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 22,
-   "volume": 59.59,
-   "forecast_center": 50.1,
-   "nws": 49,
-   "model_center": 50.4,
-   "sd": 1.21,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Washington (National)",
-   "station": "KDCA",
-   "series": "KXLOWTDC",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTDC-26DEC14-B46.5",
-   "bracket": "46\u00b0 to 47\u00b0",
-   "side": "NO",
-   "model_prob": 0.983,
-   "market_price": 0.85,
-   "fee": 0.0089,
-   "edge_taker": 0.124,
-   "limit_price": 0.8,
-   "edge_maker": 0.183,
-   "roi_taker": 0.146,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 11,
-   "volume": 260.16,
-   "forecast_center": 50.1,
-   "nws": 49,
-   "model_center": 50.4,
-   "sd": 1.21,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Philadelphia",
-   "station": "KPHL",
-   "series": "KXLOWTPHIL",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTPHIL-26DEC14-B45.5",
-   "bracket": "45\u00b0 to 46\u00b0",
-   "side": "NO",
-   "model_prob": 0.679,
-   "market_price": 0.6,
-   "fee": 0.0168,
-   "edge_taker": 0.062,
-   "limit_price": 0.5,
-   "edge_maker": 0.179,
-   "roi_taker": 0.103,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 16,
-   "volume": 322.48,
-   "forecast_center": 47.0,
-   "nws": 46,
-   "model_center": 47.3,
-   "sd": 1.43,
-   "observed_high": null,
-   "observed_low": null
+   "contracts": 12,
+   "volume": 368.6,
+   "forecast_center": 32.8,
+   "nws": null,
+   "model_center": 32.8,
+   "sd": 7.6,
+   "observed_high": 48.2,
+   "observed_low": 44.6
   },
   {
    "city": "Chicago (Midway)",
    "station": "KMDW",
    "series": "KXLOWTCHI",
    "date": "2026-12-14",
-   "lead_days": 1,
+   "lead_days": 0,
    "kind": "low",
-   "ticker": "KXLOWTCHI-26DEC14-B30.5",
-   "bracket": "30\u00b0 to 31\u00b0",
+   "ticker": "KXLOWTCHI-26DEC14-B32.5",
+   "bracket": "32\u00b0 to 33\u00b0",
    "side": "NO",
-   "model_prob": 0.697,
-   "market_price": 0.56,
-   "fee": 0.0172,
-   "edge_taker": 0.12,
-   "limit_price": 0.52,
-   "edge_maker": 0.177,
-   "roi_taker": 0.215,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 17,
-   "volume": 372.0,
-   "forecast_center": 32.1,
-   "nws": 33,
-   "model_center": 31.8,
-   "sd": 1.65,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Philadelphia",
-   "station": "KPHL",
-   "series": "KXHIGHPHIL",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHPHIL-26DEC14-B66.5",
-   "bracket": "66\u00b0 to 67\u00b0",
-   "side": "YES",
-   "model_prob": 0.381,
-   "market_price": 0.23,
-   "fee": 0.0124,
-   "edge_taker": 0.139,
-   "limit_price": 0.21,
-   "edge_maker": 0.171,
-   "roi_taker": 0.605,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 43,
-   "volume": 647.14,
-   "forecast_center": 65.3,
-   "nws": 65,
-   "model_center": 65.4,
-   "sd": 1.4,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Washington (National)",
-   "station": "KDCA",
-   "series": "KXHIGHTDC",
-   "date": "2026-12-14",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTDC-26DEC14-B61.5",
-   "bracket": "61\u00b0 to 62\u00b0",
-   "side": "NO",
-   "model_prob": 0.895,
-   "market_price": 0.74,
-   "fee": 0.0135,
-   "edge_taker": 0.141,
-   "limit_price": 0.73,
-   "edge_maker": 0.165,
-   "roi_taker": 0.191,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
+   "model_prob": 0.645,
+   "market_price": 0.62,
+   "fee": 0.0165,
+   "edge_taker": 0.008,
+   "limit_price": 0.34,
+   "edge_maker": 0.305,
+   "roi_taker": 0.014,
+   "confidence": "medium",
+   "suggested_stake_usd": 8.22,
    "contracts": 13,
-   "volume": 570.74,
-   "forecast_center": 64.9,
-   "nws": 65,
-   "model_center": 64.9,
-   "sd": 2.05,
-   "observed_high": null,
-   "observed_low": null
+   "volume": 235.92,
+   "forecast_center": 31.1,
+   "nws": null,
+   "model_center": 31.1,
+   "sd": 1.4,
+   "observed_high": 35.6,
+   "observed_low": 33.8
+  },
+  {
+   "city": "Los Angeles (LAX)",
+   "station": "KLAX",
+   "series": "KXHIGHLAX",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHLAX-26DEC14-B72.5",
+   "bracket": "72\u00b0 to 73\u00b0",
+   "side": "NO",
+   "model_prob": 0.676,
+   "market_price": 0.39,
+   "fee": 0.0167,
+   "edge_taker": 0.269,
+   "limit_price": 0.38,
+   "edge_maker": 0.296,
+   "roi_taker": 0.69,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 25,
+   "volume": 2198.23,
+   "forecast_center": 71.9,
+   "nws": 73,
+   "model_center": 71.5,
+   "sd": 2.3,
+   "observed_high": 55.4,
+   "observed_low": 51.8
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHAUS-26DEC14-B56.5",
+   "bracket": "56\u00b0 to 57\u00b0",
+   "side": "NO",
+   "model_prob": 0.883,
+   "market_price": 0.61,
+   "fee": 0.0167,
+   "edge_taker": 0.256,
+   "limit_price": 0.6,
+   "edge_maker": 0.283,
+   "roi_taker": 0.42,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 16,
+   "volume": 867.38,
+   "forecast_center": 53.9,
+   "nws": 54,
+   "model_center": 53.8,
+   "sd": 1.4,
+   "observed_high": 45.0,
+   "observed_low": 44.6
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXLOWTNOLA",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTNOLA-26DEC14-T48",
+   "bracket": "49\u00b0 or above",
+   "side": "YES",
+   "model_prob": 0.735,
+   "market_price": 0.5,
+   "fee": 0.0175,
+   "edge_taker": 0.218,
+   "limit_price": 0.46,
+   "edge_maker": 0.275,
+   "roi_taker": 0.435,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 20,
+   "volume": 266.1,
+   "forecast_center": 49.7,
+   "nws": null,
+   "model_center": 49.7,
+   "sd": 1.95,
+   "observed_high": 64.9,
+   "observed_low": 64.0
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXHIGHTLV",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTLV-26DEC14-T57",
+   "bracket": "56\u00b0 or below",
+   "side": "YES",
+   "model_prob": 0.35,
+   "market_price": 0.09,
+   "fee": 0.0057,
+   "edge_taker": 0.254,
+   "limit_price": 0.08,
+   "edge_maker": 0.27,
+   "roi_taker": 2.824,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 111,
+   "volume": 524.7,
+   "forecast_center": 57.2,
+   "nws": 58,
+   "model_center": 56.9,
+   "sd": 1.75,
+   "observed_high": 37.4,
+   "observed_low": 37.4
+  }
+ ],
+ "other_candidates": [
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXHIGHTLV",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTLV-26DEC14-T57",
+   "bracket": "56\u00b0 or below",
+   "side": "YES",
+   "model_prob": 0.35,
+   "market_price": 0.09,
+   "fee": 0.0057,
+   "edge_taker": 0.254,
+   "limit_price": 0.08,
+   "edge_maker": 0.27,
+   "roi_taker": 2.824,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 111,
+   "volume": 524.7,
+   "forecast_center": 57.2,
+   "nws": 58,
+   "model_center": 56.9,
+   "sd": 1.75,
+   "observed_high": 37.4,
+   "observed_low": 37.4
   },
   {
    "city": "Seattle (Sea-Tac)",
    "station": "KSEA",
    "series": "KXLOWTSEA",
    "date": "2026-12-14",
-   "lead_days": 1,
+   "lead_days": 0,
    "kind": "low",
-   "ticker": "KXLOWTSEA-26DEC14-B42.5",
-   "bracket": "42\u00b0 to 43\u00b0",
-   "side": "YES",
-   "model_prob": 0.191,
-   "market_price": 0.05,
-   "fee": 0.0033,
-   "edge_taker": 0.138,
-   "limit_price": 0.03,
-   "edge_maker": 0.161,
-   "roi_taker": 2.757,
-   "confidence": "high",
+   "ticker": "KXLOWTSEA-26DEC14-B46.5",
+   "bracket": "46\u00b0 to 47\u00b0",
+   "side": "NO",
+   "model_prob": 0.7,
+   "market_price": 0.44,
+   "fee": 0.0172,
+   "edge_taker": 0.243,
+   "limit_price": 0.43,
+   "edge_maker": 0.27,
+   "roi_taker": 0.551,
+   "confidence": "medium",
    "suggested_stake_usd": 10.0,
-   "contracts": 199,
-   "volume": 169.42,
-   "forecast_center": 45.0,
-   "nws": 45,
-   "model_center": 45.0,
-   "sd": 2.11,
-   "observed_high": null,
-   "observed_low": null
+   "contracts": 22,
+   "volume": 264.34,
+   "forecast_center": 45.4,
+   "nws": null,
+   "model_center": 45.4,
+   "sd": 2.5,
+   "observed_high": 48.2,
+   "observed_low": 48.2
+  },
+  {
+   "city": "Minneapolis",
+   "station": "KMSP",
+   "series": "KXHIGHTMIN",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTMIN-26DEC14-B33.5",
+   "bracket": "33\u00b0 to 34\u00b0",
+   "side": "NO",
+   "model_prob": 0.736,
+   "market_price": 0.48,
+   "fee": 0.0175,
+   "edge_taker": 0.238,
+   "limit_price": 0.47,
+   "edge_maker": 0.266,
+   "roi_taker": 0.497,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 20,
+   "volume": 853.05,
+   "forecast_center": 31.9,
+   "nws": 32,
+   "model_center": 31.9,
+   "sd": 2.45,
+   "observed_high": 28.4,
+   "observed_low": 24.1
+  },
+  {
+   "city": "Denver (DEN)",
+   "station": "KDEN",
+   "series": "KXHIGHDEN",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHDEN-26DEC14-B34.5",
+   "bracket": "34\u00b0 to 35\u00b0",
+   "side": "YES",
+   "model_prob": 0.524,
+   "market_price": 0.27,
+   "fee": 0.0138,
+   "edge_taker": 0.241,
+   "limit_price": 0.26,
+   "edge_maker": 0.264,
+   "roi_taker": 0.891,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 37,
+   "volume": 2050.9,
+   "forecast_center": 34.4,
+   "nws": 36,
+   "model_center": 33.9,
+   "sd": 1.4,
+   "observed_high": 28.4,
+   "observed_low": 24.8
+  },
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXHIGHTSATX",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTSATX-26DEC14-B54.5",
+   "bracket": "54\u00b0 to 55\u00b0",
+   "side": "YES",
+   "model_prob": 0.524,
+   "market_price": 0.27,
+   "fee": 0.0138,
+   "edge_taker": 0.24,
+   "limit_price": 0.26,
+   "edge_maker": 0.264,
+   "roi_taker": 0.89,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 37,
+   "volume": 528.84,
+   "forecast_center": 54.6,
+   "nws": 55,
+   "model_center": 54.5,
+   "sd": 1.4,
+   "observed_high": 44.6,
+   "observed_low": 39.2
+  },
+  {
+   "city": "Minneapolis",
+   "station": "KMSP",
+   "series": "KXLOWTMIN",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTMIN-26DEC14-T18",
+   "bracket": "19\u00b0 or above",
+   "side": "NO",
+   "model_prob": 0.919,
+   "market_price": 0.71,
+   "fee": 0.0144,
+   "edge_taker": 0.194,
+   "limit_price": 0.66,
+   "edge_maker": 0.259,
+   "roi_taker": 0.273,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 14,
+   "volume": 300.0,
+   "forecast_center": 15.5,
+   "nws": null,
+   "model_center": 15.5,
+   "sd": 2.15,
+   "observed_high": 28.4,
+   "observed_low": 24.1
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXLOWTAUS",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTAUS-26DEC14-B36.5",
+   "bracket": "36\u00b0 to 37\u00b0",
+   "side": "NO",
+   "model_prob": 0.917,
+   "market_price": 0.8,
+   "fee": 0.0112,
+   "edge_taker": 0.105,
+   "limit_price": 0.66,
+   "edge_maker": 0.257,
+   "roi_taker": 0.132,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 12,
+   "volume": 105.0,
+   "forecast_center": 40.0,
+   "nws": null,
+   "model_center": 40.0,
+   "sd": 1.9,
+   "observed_high": 45.0,
+   "observed_low": 44.6
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXHIGHTLV",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTLV-26DEC14-B57.5",
+   "bracket": "57\u00b0 to 58\u00b0",
+   "side": "NO",
+   "model_prob": 0.574,
+   "market_price": 0.33,
+   "fee": 0.0155,
+   "edge_taker": 0.229,
+   "limit_price": 0.32,
+   "edge_maker": 0.254,
+   "roi_taker": 0.694,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 30,
+   "volume": 1055.63,
+   "forecast_center": 57.2,
+   "nws": 58,
+   "model_center": 56.9,
+   "sd": 1.75,
+   "observed_high": 37.4,
+   "observed_low": 37.4
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXLOWTLV",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTLV-26DEC14-B33.5",
+   "bracket": "33\u00b0 to 34\u00b0",
+   "side": "NO",
+   "model_prob": 0.872,
+   "market_price": 0.83,
+   "fee": 0.0099,
+   "edge_taker": 0.032,
+   "limit_price": 0.62,
+   "edge_maker": 0.252,
+   "roi_taker": 0.039,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 12,
+   "volume": 336.44,
+   "forecast_center": 32.6,
+   "nws": null,
+   "model_center": 32.6,
+   "sd": 8.05,
+   "observed_high": 37.4,
+   "observed_low": 37.4
+  },
+  {
+   "city": "Dallas (DFW)",
+   "station": "KDFW",
+   "series": "KXHIGHTDAL",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTDAL-26DEC14-B50.5",
+   "bracket": "50\u00b0 to 51\u00b0",
+   "side": "NO",
+   "model_prob": 0.691,
+   "market_price": 0.45,
+   "fee": 0.0173,
+   "edge_taker": 0.224,
+   "limit_price": 0.44,
+   "edge_maker": 0.251,
+   "roi_taker": 0.497,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 22,
+   "volume": 1235.32,
+   "forecast_center": 48.9,
+   "nws": 50,
+   "model_center": 48.6,
+   "sd": 1.4,
+   "observed_high": 39.9,
+   "observed_low": 37.4
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXLOWTAUS",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "low",
+   "ticker": "KXLOWTAUS-26DEC14-B32.5",
+   "bracket": "32\u00b0 to 33\u00b0",
+   "side": "NO",
+   "model_prob": 1.0,
+   "market_price": 0.86,
+   "fee": 0.0084,
+   "edge_taker": 0.131,
+   "limit_price": 0.75,
+   "edge_maker": 0.25,
+   "roi_taker": 0.153,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 11,
+   "volume": 92.24,
+   "forecast_center": 40.0,
+   "nws": null,
+   "model_center": 40.0,
+   "sd": 1.9,
+   "observed_high": 45.0,
+   "observed_low": 44.6
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTSEA-26DEC14-B52.5",
+   "bracket": "52\u00b0 to 53\u00b0",
+   "side": "NO",
+   "model_prob": 0.631,
+   "market_price": 0.4,
+   "fee": 0.0168,
+   "edge_taker": 0.214,
+   "limit_price": 0.39,
+   "edge_maker": 0.241,
+   "roi_taker": 0.536,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 24,
+   "volume": 907.7,
+   "forecast_center": 51.2,
+   "nws": 53,
+   "model_center": 50.6,
+   "sd": 1.4,
+   "observed_high": 48.2,
+   "observed_low": 48.2
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTSEA-26DEC14-B54.5",
+   "bracket": "54\u00b0 to 55\u00b0",
+   "side": "NO",
+   "model_prob": 0.949,
+   "market_price": 0.72,
+   "fee": 0.0141,
+   "edge_taker": 0.215,
+   "limit_price": 0.71,
+   "edge_maker": 0.239,
+   "roi_taker": 0.299,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 13,
+   "volume": 248.81,
+   "forecast_center": 51.2,
+   "nws": 53,
+   "model_center": 50.6,
+   "sd": 1.4,
+   "observed_high": 48.2,
+   "observed_low": 48.2
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXHIGHPHIL",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHPHIL-26DEC14-B62.5",
+   "bracket": "62\u00b0 to 63\u00b0",
+   "side": "YES",
+   "model_prob": 0.385,
+   "market_price": 0.16,
+   "fee": 0.0094,
+   "edge_taker": 0.216,
+   "limit_price": 0.15,
+   "edge_maker": 0.235,
+   "roi_taker": 1.35,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 62,
+   "volume": 1485.2,
+   "forecast_center": 63.2,
+   "nws": 65,
+   "model_center": 62.6,
+   "sd": 1.85,
+   "observed_high": 55.4,
+   "observed_low": 44.6
+  },
+  {
+   "city": "Oklahoma City",
+   "station": "KOKC",
+   "series": "KXHIGHTOKC",
+   "date": "2026-12-14",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTOKC-26DEC14-B47.5",
+   "bracket": "47\u00b0 to 48\u00b0",
+   "side": "NO",
+   "model_prob": 0.561,
+   "market_price": 0.34,
+   "fee": 0.0157,
+   "edge_taker": 0.205,
+   "limit_price": 0.33,
+   "edge_maker": 0.231,
+   "roi_taker": 0.604,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 29,
+   "volume": 1127.98,
+   "forecast_center": 46.6,
+   "nws": 47,
+   "model_center": 46.5,
+   "sd": 1.4,
+   "observed_high": 37.4,
+   "observed_low": 33.8
   }
  ],
  "track_record": {
@@ -657,7 +657,7 @@
   "roi": -0.146,
   "brier_model": 0.2716,
   "brier_market": 0.2134,
-  "open": 24
+  "open": 31
  },
  "markets": [
   {
@@ -666,39 +666,29 @@
    "series": "KXHIGHAUS",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 54,
-   "model_center": 56.2,
+   "model_center": 53.8,
    "model_means": {
-    "gfs_seamless": 56.6,
-    "ecmwf_ifs025": 55.9,
-    "icon_seamless": 57.1,
-    "gem_seamless": 55.4,
-    "ensemble_raw": 54.2
+    "gfs_seamless": 54.7,
+    "ecmwf_ifs025": 53.4,
+    "icon_seamless": 53.2,
+    "gem_seamless": 54.0,
+    "ensemble_raw": 54.1
    },
-   "center": 55.7,
-   "sd": 1.85,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 53.9,
+   "sd": 1.4,
+   "observed_high": 45.0,
+   "observed_low": 44.6,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.73,
-     "ecmwf_ifs025": 2.47,
-     "icon_seamless": 2.12,
-     "gem_seamless": 1.58
-    },
-    "rmse": 1.68,
-    "n": 48,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "56\u00b0 to 57\u00b0",
-    "yes_ask": 0.47
+    "bracket": "54\u00b0 to 55\u00b0",
+    "yes_ask": 0.54
    },
    "model_favorite": {
-    "bracket": "56\u00b0 to 57\u00b0",
-    "prob": 0.377
+    "bracket": "54\u00b0 to 55\u00b0",
+    "prob": 0.482
    },
    "brackets": [
     {
@@ -706,7 +696,7 @@
      "label": "60\u00b0 or above",
      "lo": 60,
      "hi": null,
-     "model_p": 0.02,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -717,55 +707,55 @@
      "label": "51\u00b0 or below",
      "lo": null,
      "hi": 51,
-     "model_p": 0.012,
+     "model_p": 0.045,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1170.87
+     "volume": 1271.87
     },
     {
      "ticker": "KXHIGHAUS-26DEC14-B58.5",
      "label": "58\u00b0 to 59\u00b0",
      "lo": 58,
      "hi": 59,
-     "model_p": 0.144,
-     "yes_bid": 0.04,
-     "yes_ask": 0.05,
-     "no_ask": 0.96,
-     "volume": 197.76
+     "model_p": 0.005,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 825.29
     },
     {
      "ticker": "KXHIGHAUS-26DEC14-B56.5",
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.377,
-     "yes_bid": 0.45,
-     "yes_ask": 0.47,
-     "no_ask": 0.55,
-     "volume": 511.25
+     "model_p": 0.117,
+     "yes_bid": 0.39,
+     "yes_ask": 0.41,
+     "no_ask": 0.61,
+     "volume": 867.38
     },
     {
      "ticker": "KXHIGHAUS-26DEC14-B54.5",
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.341,
-     "yes_bid": 0.45,
-     "yes_ask": 0.47,
-     "no_ask": 0.55,
-     "volume": 455.07
+     "model_p": 0.482,
+     "yes_bid": 0.53,
+     "yes_ask": 0.54,
+     "no_ask": 0.47,
+     "volume": 1300.15
     },
     {
      "ticker": "KXHIGHAUS-26DEC14-B52.5",
      "label": "52\u00b0 to 53\u00b0",
      "lo": 52,
      "hi": 53,
-     "model_p": 0.107,
+     "model_p": 0.351,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "no_ask": 0.98,
-     "volume": 781.55
+     "volume": 1292.63
     }
    ]
   },
@@ -775,39 +765,29 @@
    "series": "KXHIGHCHI",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 40,
-   "model_center": 39.1,
+   "lead_days": 0,
+   "nws": 38,
+   "model_center": 37.7,
    "model_means": {
-    "gfs_seamless": 42.1,
-    "ecmwf_ifs025": 38.6,
-    "icon_seamless": 40.4,
-    "gem_seamless": 35.5,
-    "ensemble_raw": 37.8
+    "gfs_seamless": 40.3,
+    "ecmwf_ifs025": 34.8,
+    "icon_seamless": 38.5,
+    "gem_seamless": 37.3,
+    "ensemble_raw": 36.9
    },
-   "center": 39.4,
-   "sd": 3.27,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 37.8,
+   "sd": 2.75,
+   "observed_high": 35.6,
+   "observed_low": 33.8,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.35,
-     "ecmwf_ifs025": 2.6,
-     "icon_seamless": 1.71,
-     "gem_seamless": 1.31
-    },
-    "rmse": 1.44,
-    "n": 53,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "37\u00b0 to 38\u00b0",
-    "yes_ask": 0.48
+    "yes_ask": 0.5
    },
    "model_favorite": {
-    "bracket": "39\u00b0 to 40\u00b0",
-    "prob": 0.24
+    "bracket": "37\u00b0 to 38\u00b0",
+    "prob": 0.319
    },
    "brackets": [
     {
@@ -815,7 +795,7 @@
      "label": "45\u00b0 or above",
      "lo": 45,
      "hi": null,
-     "model_p": 0.058,
+     "model_p": 0.008,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -826,55 +806,55 @@
      "label": "36\u00b0 or below",
      "lo": null,
      "hi": 36,
-     "model_p": 0.191,
-     "yes_bid": 0.15,
-     "yes_ask": 0.17,
-     "no_ask": 0.85,
-     "volume": 2145.48
+     "model_p": 0.23,
+     "yes_bid": 0.21,
+     "yes_ask": 0.22,
+     "no_ask": 0.79,
+     "volume": 3102.75
     },
     {
      "ticker": "KXHIGHCHI-26DEC14-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.11,
+     "model_p": 0.041,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 591.99
+     "volume": 610.42
     },
     {
      "ticker": "KXHIGHCHI-26DEC14-B41.5",
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.195,
+     "model_p": 0.135,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
-     "volume": 534.95
+     "volume": 1086.62
     },
     {
      "ticker": "KXHIGHCHI-26DEC14-B39.5",
      "label": "39\u00b0 to 40\u00b0",
      "lo": 39,
      "hi": 40,
-     "model_p": 0.24,
+     "model_p": 0.267,
      "yes_bid": 0.23,
-     "yes_ask": 0.25,
+     "yes_ask": 0.24,
      "no_ask": 0.77,
-     "volume": 1571.06
+     "volume": 2648.96
     },
     {
      "ticker": "KXHIGHCHI-26DEC14-B37.5",
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.205,
-     "yes_bid": 0.47,
-     "yes_ask": 0.48,
-     "no_ask": 0.53,
-     "volume": 515.19
+     "model_p": 0.319,
+     "yes_bid": 0.49,
+     "yes_ask": 0.5,
+     "no_ask": 0.51,
+     "volume": 1340.06
     }
    ]
   },
@@ -884,39 +864,29 @@
    "series": "KXHIGHDEN",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 35,
-   "model_center": 35.0,
+   "lead_days": 0,
+   "nws": 36,
+   "model_center": 33.9,
    "model_means": {
-    "gfs_seamless": 35.6,
-    "ecmwf_ifs025": 35.0,
-    "icon_seamless": 36.1,
-    "gem_seamless": 33.4,
-    "ensemble_raw": 33.4
+    "gfs_seamless": 34.7,
+    "ecmwf_ifs025": 34.5,
+    "icon_seamless": 33.6,
+    "gem_seamless": 32.8,
+    "ensemble_raw": 33.0
    },
-   "center": 35.0,
-   "sd": 2.08,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.09,
-     "ecmwf_ifs025": 0.58,
-     "icon_seamless": 1.48,
-     "gem_seamless": 0.92
-    },
-    "rmse": 1.89,
-    "n": 51,
-    "resid_mean": 0.0
-   },
+   "center": 34.4,
+   "sd": 1.4,
+   "observed_high": 28.4,
+   "observed_low": 24.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "36\u00b0 to 37\u00b0",
-    "yes_ask": 0.63
+    "yes_ask": 0.6
    },
    "model_favorite": {
     "bracket": "34\u00b0 to 35\u00b0",
-    "prob": 0.359
+    "prob": 0.524
    },
    "brackets": [
     {
@@ -924,66 +894,66 @@
      "label": "42\u00b0 or above",
      "lo": 42,
      "hi": null,
-     "model_p": 0.001,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1.0
+     "volume": 936.0
     },
     {
      "ticker": "KXHIGHDEN-26DEC14-T34",
      "label": "33\u00b0 or below",
      "lo": null,
      "hi": 33,
-     "model_p": 0.233,
+     "model_p": 0.254,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 741.0
+     "volume": 933.79
     },
     {
      "ticker": "KXHIGHDEN-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.015,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 122.65
+     "volume": 649.79
     },
     {
      "ticker": "KXHIGHDEN-26DEC14-B38.5",
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.1,
-     "yes_bid": 0.16,
-     "yes_ask": 0.18,
-     "no_ask": 0.84,
-     "volume": 494.69
+     "model_p": 0.014,
+     "yes_bid": 0.06,
+     "yes_ask": 0.07,
+     "no_ask": 0.94,
+     "volume": 1237.55
     },
     {
      "ticker": "KXHIGHDEN-26DEC14-B36.5",
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.292,
-     "yes_bid": 0.62,
-     "yes_ask": 0.63,
-     "no_ask": 0.38,
-     "volume": 706.36
+     "model_p": 0.207,
+     "yes_bid": 0.58,
+     "yes_ask": 0.6,
+     "no_ask": 0.42,
+     "volume": 1342.4
     },
     {
      "ticker": "KXHIGHDEN-26DEC14-B34.5",
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.359,
-     "yes_bid": 0.23,
-     "yes_ask": 0.24,
-     "no_ask": 0.77,
-     "volume": 1272.07
+     "model_p": 0.524,
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 2050.9
     }
    ]
   },
@@ -993,39 +963,29 @@
    "series": "KXHIGHLAX",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 73,
-   "model_center": 71.8,
+   "model_center": 71.5,
    "model_means": {
-    "gfs_seamless": 73.0,
+    "gfs_seamless": 71.2,
     "ecmwf_ifs025": 68.6,
-    "icon_seamless": 73.1,
-    "gem_seamless": 72.5,
-    "ensemble_raw": 70.9
+    "icon_seamless": 73.2,
+    "gem_seamless": 72.9,
+    "ensemble_raw": 71.5
    },
-   "center": 72.1,
-   "sd": 2.26,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.05,
-     "ecmwf_ifs025": 0.67,
-     "icon_seamless": -0.81,
-     "gem_seamless": 0.56
-    },
-    "rmse": 1.62,
-    "n": 51,
-    "resid_mean": 0.0
-   },
+   "center": 71.9,
+   "sd": 2.3,
+   "observed_high": 55.4,
+   "observed_low": 51.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "72\u00b0 to 73\u00b0",
-    "yes_ask": 0.59
+    "yes_ask": 0.62
    },
    "model_favorite": {
     "bracket": "72\u00b0 to 73\u00b0",
-    "prob": 0.336
+    "prob": 0.324
    },
    "brackets": [
     {
@@ -1033,7 +993,7 @@
      "label": "78\u00b0 or above",
      "lo": 78,
      "hi": null,
-     "model_p": 0.008,
+     "model_p": 0.007,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1044,55 +1004,55 @@
      "label": "69\u00b0 or below",
      "lo": null,
      "hi": 69,
-     "model_p": 0.127,
-     "yes_bid": 0.03,
-     "yes_ask": 0.04,
-     "no_ask": 0.97,
-     "volume": 3738.88
+     "model_p": 0.153,
+     "yes_bid": 0.02,
+     "yes_ask": 0.03,
+     "no_ask": 0.98,
+     "volume": 5245.54
     },
     {
      "ticker": "KXHIGHLAX-26DEC14-B76.5",
      "label": "76\u00b0 to 77\u00b0",
      "lo": 76,
      "hi": 77,
-     "model_p": 0.057,
+     "model_p": 0.05,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 1277.31
+     "volume": 1573.05
     },
     {
      "ticker": "KXHIGHLAX-26DEC14-B74.5",
      "label": "74\u00b0 to 75\u00b0",
      "lo": 74,
      "hi": 75,
-     "model_p": 0.199,
-     "yes_bid": 0.17,
-     "yes_ask": 0.18,
-     "no_ask": 0.83,
-     "volume": 1575.31
+     "model_p": 0.181,
+     "yes_bid": 0.24,
+     "yes_ask": 0.25,
+     "no_ask": 0.76,
+     "volume": 2580.33
     },
     {
      "ticker": "KXHIGHLAX-26DEC14-B72.5",
      "label": "72\u00b0 to 73\u00b0",
      "lo": 72,
      "hi": 73,
-     "model_p": 0.336,
-     "yes_bid": 0.58,
-     "yes_ask": 0.59,
-     "no_ask": 0.42,
-     "volume": 1094.08
+     "model_p": 0.324,
+     "yes_bid": 0.61,
+     "yes_ask": 0.62,
+     "no_ask": 0.39,
+     "volume": 2198.23
     },
     {
      "ticker": "KXHIGHLAX-26DEC14-B70.5",
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.272,
-     "yes_bid": 0.19,
-     "yes_ask": 0.2,
-     "no_ask": 0.81,
-     "volume": 2255.9
+     "model_p": 0.286,
+     "yes_bid": 0.11,
+     "yes_ask": 0.12,
+     "no_ask": 0.89,
+     "volume": 2986.23
     }
    ]
   },
@@ -1102,39 +1062,29 @@
    "series": "KXHIGHMIA",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 86,
-   "model_center": 85.9,
+   "model_center": 82.8,
    "model_means": {
-    "gfs_seamless": 84.2,
-    "ecmwf_ifs025": 85.9,
-    "icon_seamless": 86.4,
-    "gem_seamless": 87.0,
-    "ensemble_raw": 84.5
+    "gfs_seamless": 80.7,
+    "ecmwf_ifs025": 82.3,
+    "icon_seamless": 83.4,
+    "gem_seamless": 85.0,
+    "ensemble_raw": 84.2
    },
-   "center": 85.9,
-   "sd": 1.61,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.88,
-     "ecmwf_ifs025": 3.46,
-     "icon_seamless": 1.65,
-     "gem_seamless": 1.52
-    },
-    "rmse": 1.46,
-    "n": 58,
-    "resid_mean": -0.0
-   },
+   "center": 83.6,
+   "sd": 2.15,
+   "observed_high": 79.0,
+   "observed_low": 78.1,
+   "confidence": "low",
+   "calibration": null,
    "market_favorite": {
     "bracket": "85\u00b0 to 86\u00b0",
-    "yes_ask": 0.73
+    "yes_ask": 0.6
    },
    "model_favorite": {
-    "bracket": "85\u00b0 to 86\u00b0",
-    "prob": 0.455
+    "bracket": "83\u00b0 to 84\u00b0",
+    "prob": 0.358
    },
    "brackets": [
     {
@@ -1142,7 +1092,7 @@
      "label": "91\u00b0 or above",
      "lo": 91,
      "hi": null,
-     "model_p": 0.002,
+     "model_p": 0.001,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1153,18 +1103,18 @@
      "label": "82\u00b0 or below",
      "lo": null,
      "hi": 82,
-     "model_p": 0.017,
+     "model_p": 0.297,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 2031.28
+     "volume": 2683.19
     },
     {
      "ticker": "KXHIGHMIA-26DEC14-B89.5",
      "label": "89\u00b0 to 90\u00b0",
      "lo": 89,
      "hi": 90,
-     "model_p": 0.05,
+     "model_p": 0.011,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1175,33 +1125,33 @@
      "label": "87\u00b0 to 88\u00b0",
      "lo": 87,
      "hi": 88,
-     "model_p": 0.3,
-     "yes_bid": 0.07,
-     "yes_ask": 0.09,
-     "no_ask": 0.93,
-     "volume": 183.16
+     "model_p": 0.08,
+     "yes_bid": 0.04,
+     "yes_ask": 0.05,
+     "no_ask": 0.96,
+     "volume": 1509.11
     },
     {
      "ticker": "KXHIGHMIA-26DEC14-B85.5",
      "label": "85\u00b0 to 86\u00b0",
      "lo": 85,
      "hi": 86,
-     "model_p": 0.455,
-     "yes_bid": 0.71,
-     "yes_ask": 0.73,
-     "no_ask": 0.29,
-     "volume": 1036.08
+     "model_p": 0.253,
+     "yes_bid": 0.59,
+     "yes_ask": 0.6,
+     "no_ask": 0.41,
+     "volume": 2015.52
     },
     {
      "ticker": "KXHIGHMIA-26DEC14-B83.5",
      "label": "83\u00b0 to 84\u00b0",
      "lo": 83,
      "hi": 84,
-     "model_p": 0.176,
-     "yes_bid": 0.16,
-     "yes_ask": 0.18,
-     "no_ask": 0.84,
-     "volume": 1138.18
+     "model_p": 0.358,
+     "yes_bid": 0.32,
+     "yes_ask": 0.35,
+     "no_ask": 0.68,
+     "volume": 2614.46
     }
    ]
   },
@@ -1211,39 +1161,29 @@
    "series": "KXHIGHNY",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 64,
-   "model_center": 63.0,
+   "model_center": 61.8,
    "model_means": {
-    "gfs_seamless": 64.5,
-    "ecmwf_ifs025": 63.3,
-    "icon_seamless": 61.3,
-    "gem_seamless": 62.8,
-    "ensemble_raw": 61.0
+    "gfs_seamless": 63.5,
+    "ecmwf_ifs025": 59.9,
+    "icon_seamless": 61.4,
+    "gem_seamless": 62.4,
+    "ensemble_raw": 60.9
    },
-   "center": 63.3,
-   "sd": 1.69,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.55,
-     "ecmwf_ifs025": 2.31,
-     "icon_seamless": 0.64,
-     "gem_seamless": 0.24
-    },
-    "rmse": 1.54,
-    "n": 49,
-    "resid_mean": 0.0
-   },
+   "center": 62.3,
+   "sd": 1.8,
+   "observed_high": 53.1,
+   "observed_low": 51.1,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "63\u00b0 to 64\u00b0",
-    "yes_ask": 0.4
+    "yes_ask": 0.34
    },
    "model_favorite": {
-    "bracket": "63\u00b0 to 64\u00b0",
-    "prob": 0.441
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.381
    },
    "brackets": [
     {
@@ -1251,66 +1191,66 @@
      "label": "69\u00b0 or above",
      "lo": 69,
      "hi": null,
-     "model_p": 0.001,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 937.0
+     "volume": 1152.08
     },
     {
      "ticker": "KXHIGHNY-26DEC14-T61",
      "label": "60\u00b0 or below",
      "lo": null,
      "hi": 60,
-     "model_p": 0.052,
-     "yes_bid": 0.04,
-     "yes_ask": 0.05,
-     "no_ask": 0.96,
-     "volume": 2988.28
+     "model_p": 0.152,
+     "yes_bid": 0.07,
+     "yes_ask": 0.08,
+     "no_ask": 0.93,
+     "volume": 6805.14
     },
     {
      "ticker": "KXHIGHNY-26DEC14-B67.5",
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.027,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 1327.0
+     "model_p": 0.01,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 3215.13
     },
     {
      "ticker": "KXHIGHNY-26DEC14-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.204,
-     "yes_bid": 0.29,
-     "yes_ask": 0.3,
-     "no_ask": 0.71,
-     "volume": 10738.0
+     "model_p": 0.106,
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 17650.95
     },
     {
      "ticker": "KXHIGHNY-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.441,
-     "yes_bid": 0.38,
-     "yes_ask": 0.4,
-     "no_ask": 0.62,
-     "volume": 3418.82
+     "model_p": 0.351,
+     "yes_bid": 0.33,
+     "yes_ask": 0.34,
+     "no_ask": 0.67,
+     "volume": 5568.38
     },
     {
      "ticker": "KXHIGHNY-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.276,
-     "yes_bid": 0.28,
-     "yes_ask": 0.29,
-     "no_ask": 0.72,
-     "volume": 1754.74
+     "model_p": 0.381,
+     "yes_bid": 0.31,
+     "yes_ask": 0.33,
+     "no_ask": 0.69,
+     "volume": 4354.46
     }
    ]
   },
@@ -1320,39 +1260,29 @@
    "series": "KXHIGHPHIL",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 65,
-   "model_center": 65.4,
+   "model_center": 62.6,
    "model_means": {
-    "gfs_seamless": 66.2,
-    "ecmwf_ifs025": 66.2,
-    "icon_seamless": 65.8,
-    "gem_seamless": 63.4,
-    "ensemble_raw": 63.7
+    "gfs_seamless": 63.8,
+    "ecmwf_ifs025": 61.9,
+    "icon_seamless": 64.2,
+    "gem_seamless": 60.5,
+    "ensemble_raw": 63.3
    },
-   "center": 65.3,
-   "sd": 1.4,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.98,
-     "ecmwf_ifs025": 2.56,
-     "icon_seamless": 1.66,
-     "gem_seamless": 2.59
-    },
-    "rmse": 1.18,
-    "n": 55,
-    "resid_mean": 0.0
-   },
+   "center": 63.2,
+   "sd": 1.85,
+   "observed_high": 55.4,
+   "observed_low": 44.6,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "64\u00b0 to 65\u00b0",
-    "yes_ask": 0.6
+    "yes_ask": 0.67
    },
    "model_favorite": {
-    "bracket": "64\u00b0 to 65\u00b0",
-    "prob": 0.462
+    "bracket": "62\u00b0 to 63\u00b0",
+    "prob": 0.385
    },
    "brackets": [
     {
@@ -1360,66 +1290,66 @@
      "label": "68\u00b0 or above",
      "lo": 68,
      "hi": null,
-     "model_p": 0.056,
+     "model_p": 0.01,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 133.0
+     "volume": 320.03
     },
     {
      "ticker": "KXHIGHPHIL-26DEC14-T60",
      "label": "59\u00b0 or below",
      "lo": null,
      "hi": 59,
-     "model_p": 0.0,
+     "model_p": 0.023,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1.0
+     "volume": 705.28
     },
     {
      "ticker": "KXHIGHPHIL-26DEC14-B66.5",
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.381,
-     "yes_bid": 0.2,
-     "yes_ask": 0.23,
-     "no_ask": 0.8,
-     "volume": 647.14
+     "model_p": 0.097,
+     "yes_bid": 0.16,
+     "yes_ask": 0.19,
+     "no_ask": 0.84,
+     "volume": 1060.42
     },
     {
      "ticker": "KXHIGHPHIL-26DEC14-B64.5",
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.462,
-     "yes_bid": 0.59,
-     "yes_ask": 0.6,
-     "no_ask": 0.41,
-     "volume": 438.3
+     "model_p": 0.329,
+     "yes_bid": 0.64,
+     "yes_ask": 0.67,
+     "no_ask": 0.36,
+     "volume": 988.77
     },
     {
      "ticker": "KXHIGHPHIL-26DEC14-B62.5",
      "label": "62\u00b0 to 63\u00b0",
      "lo": 62,
      "hi": 63,
-     "model_p": 0.098,
-     "yes_bid": 0.14,
-     "yes_ask": 0.15,
-     "no_ask": 0.86,
-     "volume": 566.91
+     "model_p": 0.385,
+     "yes_bid": 0.15,
+     "yes_ask": 0.16,
+     "no_ask": 0.85,
+     "volume": 1485.2
     },
     {
      "ticker": "KXHIGHPHIL-26DEC14-B60.5",
      "label": "60\u00b0 to 61\u00b0",
      "lo": 60,
      "hi": 61,
-     "model_p": 0.003,
+     "model_p": 0.156,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 70.01
+     "volume": 962.69
     }
    ]
   },
@@ -1429,39 +1359,29 @@
    "series": "KXHIGHTATL",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 68,
-   "model_center": 69.6,
+   "model_center": 65.4,
    "model_means": {
-    "gfs_seamless": 67.4,
-    "ecmwf_ifs025": 71.0,
-    "icon_seamless": 70.6,
-    "gem_seamless": 69.4,
-    "ensemble_raw": 66.4
+    "gfs_seamless": 65.4,
+    "ecmwf_ifs025": 64.6,
+    "icon_seamless": 67.4,
+    "gem_seamless": 64.3,
+    "ensemble_raw": 65.9
    },
-   "center": 69.2,
-   "sd": 2.13,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.71,
-     "ecmwf_ifs025": 2.65,
-     "icon_seamless": 2.12,
-     "gem_seamless": 2.38
-    },
-    "rmse": 1.94,
-    "n": 52,
-    "resid_mean": -0.0
-   },
+   "center": 66.1,
+   "sd": 1.55,
+   "observed_high": 57.2,
+   "observed_low": 55.4,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "64\u00b0 to 65\u00b0",
-    "yes_ask": 0.43
+    "bracket": "66\u00b0 to 67\u00b0",
+    "yes_ask": 0.42
    },
    "model_favorite": {
-    "bracket": "68\u00b0 to 69\u00b0",
-    "prob": 0.343
+    "bracket": "66\u00b0 to 67\u00b0",
+    "prob": 0.465
    },
    "brackets": [
     {
@@ -1469,66 +1389,66 @@
      "label": "72\u00b0 or above",
      "lo": 72,
      "hi": null,
-     "model_p": 0.14,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 527.02
+     "volume": 828.75
     },
     {
      "ticker": "KXHIGHTATL-26DEC14-T64",
      "label": "63\u00b0 or below",
      "lo": null,
      "hi": 63,
-     "model_p": 0.004,
-     "yes_bid": 0.1,
-     "yes_ask": 0.12,
-     "no_ask": 0.9,
-     "volume": 324.81
+     "model_p": 0.049,
+     "yes_bid": 0.08,
+     "yes_ask": 0.09,
+     "no_ask": 0.92,
+     "volume": 956.93
     },
     {
      "ticker": "KXHIGHTATL-26DEC14-B70.5",
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.303,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 497.79
+     "model_p": 0.013,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 887.52
     },
     {
      "ticker": "KXHIGHTATL-26DEC14-B68.5",
      "label": "68\u00b0 to 69\u00b0",
      "lo": 68,
      "hi": 69,
-     "model_p": 0.343,
-     "yes_bid": 0.13,
-     "yes_ask": 0.15,
-     "no_ask": 0.87,
-     "volume": 173.5
+     "model_p": 0.164,
+     "yes_bid": 0.12,
+     "yes_ask": 0.13,
+     "no_ask": 0.88,
+     "volume": 389.82
     },
     {
      "ticker": "KXHIGHTATL-26DEC14-B66.5",
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.172,
-     "yes_bid": 0.28,
-     "yes_ask": 0.32,
-     "no_ask": 0.72,
-     "volume": 185.0
+     "model_p": 0.465,
+     "yes_bid": 0.41,
+     "yes_ask": 0.42,
+     "no_ask": 0.59,
+     "volume": 587.32
     },
     {
      "ticker": "KXHIGHTATL-26DEC14-B64.5",
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.038,
-     "yes_bid": 0.39,
-     "yes_ask": 0.43,
-     "no_ask": 0.61,
-     "volume": 213.94
+     "model_p": 0.308,
+     "yes_bid": 0.35,
+     "yes_ask": 0.38,
+     "no_ask": 0.65,
+     "volume": 508.34
     }
    ]
   },
@@ -1538,39 +1458,29 @@
    "series": "KXHIGHTBOS",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 62,
-   "model_center": 62.4,
+   "model_center": 61.4,
    "model_means": {
-    "gfs_seamless": 65.2,
-    "ecmwf_ifs025": 62.7,
-    "icon_seamless": 62.8,
-    "gem_seamless": 59.1,
-    "ensemble_raw": 59.3
+    "gfs_seamless": 62.9,
+    "ecmwf_ifs025": 61.7,
+    "icon_seamless": 60.2,
+    "gem_seamless": 60.6,
+    "ensemble_raw": 59.9
    },
-   "center": 62.3,
-   "sd": 3.06,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 61.5,
+   "sd": 1.4,
+   "observed_high": 46.4,
+   "observed_low": 44.1,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.59,
-     "ecmwf_ifs025": 2.57,
-     "icon_seamless": 1.04,
-     "gem_seamless": 0.77
-    },
-    "rmse": 1.58,
-    "n": 53,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "61\u00b0 to 62\u00b0",
-    "yes_ask": 0.57
+    "yes_ask": 0.56
    },
    "model_favorite": {
     "bracket": "61\u00b0 to 62\u00b0",
-    "prob": 0.247
+    "prob": 0.525
    },
    "brackets": [
     {
@@ -1578,7 +1488,7 @@
      "label": "67\u00b0 or above",
      "lo": 67,
      "hi": null,
-     "model_p": 0.087,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1589,55 +1499,55 @@
      "label": "58\u00b0 or below",
      "lo": null,
      "hi": 58,
-     "model_p": 0.105,
-     "yes_bid": 0.0,
-     "yes_ask": 0.01,
-     "no_ask": 1.0,
-     "volume": 645.77
+     "model_p": 0.016,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 1043.45
     },
     {
      "ticker": "KXHIGHTBOS-26DEC14-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.153,
-     "yes_bid": 0.0,
-     "yes_ask": 0.01,
-     "no_ask": 1.0,
-     "volume": 152.0
+     "model_p": 0.016,
+     "yes_bid": 0.02,
+     "yes_ask": 0.03,
+     "no_ask": 0.98,
+     "volume": 1357.66
     },
     {
      "ticker": "KXHIGHTBOS-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.239,
-     "yes_bid": 0.15,
-     "yes_ask": 0.18,
-     "no_ask": 0.85,
-     "volume": 143.0
+     "model_p": 0.224,
+     "yes_bid": 0.2,
+     "yes_ask": 0.23,
+     "no_ask": 0.8,
+     "volume": 268.57
     },
     {
      "ticker": "KXHIGHTBOS-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.247,
-     "yes_bid": 0.51,
-     "yes_ask": 0.57,
-     "no_ask": 0.49,
-     "volume": 244.0
+     "model_p": 0.525,
+     "yes_bid": 0.53,
+     "yes_ask": 0.56,
+     "no_ask": 0.47,
+     "volume": 475.66
     },
     {
      "ticker": "KXHIGHTBOS-26DEC14-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.169,
-     "yes_bid": 0.26,
-     "yes_ask": 0.27,
-     "no_ask": 0.74,
-     "volume": 230.64
+     "model_p": 0.219,
+     "yes_bid": 0.18,
+     "yes_ask": 0.19,
+     "no_ask": 0.82,
+     "volume": 869.11
     }
    ]
   },
@@ -1647,39 +1557,29 @@
    "series": "KXHIGHTDAL",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 49,
-   "model_center": 51.3,
+   "lead_days": 0,
+   "nws": 50,
+   "model_center": 48.6,
    "model_means": {
-    "gfs_seamless": 49.9,
-    "ecmwf_ifs025": 52.4,
-    "icon_seamless": 52.5,
-    "gem_seamless": 50.3,
-    "ensemble_raw": 49.3
+    "gfs_seamless": 47.3,
+    "ecmwf_ifs025": 49.1,
+    "icon_seamless": 49.6,
+    "gem_seamless": 48.3,
+    "ensemble_raw": 49.0
    },
-   "center": 50.7,
-   "sd": 1.62,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 48.9,
+   "sd": 1.4,
+   "observed_high": 39.9,
+   "observed_low": 37.4,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.64,
-     "ecmwf_ifs025": 3.41,
-     "icon_seamless": 2.62,
-     "gem_seamless": 2.01
-    },
-    "rmse": 1.47,
-    "n": 53,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "50\u00b0 to 51\u00b0",
-    "yes_ask": 0.54
+    "yes_ask": 0.56
    },
    "model_favorite": {
-    "bracket": "50\u00b0 to 51\u00b0",
-    "prob": 0.46
+    "bracket": "48\u00b0 to 49\u00b0",
+    "prob": 0.504
    },
    "brackets": [
     {
@@ -1687,7 +1587,7 @@
      "label": "56\u00b0 or above",
      "lo": 56,
      "hi": null,
-     "model_p": 0.002,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1698,55 +1598,55 @@
      "label": "47\u00b0 or below",
      "lo": null,
      "hi": 47,
-     "model_p": 0.023,
+     "model_p": 0.153,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 13.0
+     "volume": 196.35
     },
     {
      "ticker": "KXHIGHTDAL-26DEC14-B54.5",
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.041,
-     "yes_bid": 0.03,
-     "yes_ask": 0.04,
-     "no_ask": 0.97,
-     "volume": 187.06
+     "model_p": 0.001,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 303.71
     },
     {
      "ticker": "KXHIGHTDAL-26DEC14-B52.5",
      "label": "52\u00b0 to 53\u00b0",
      "lo": 52,
      "hi": 53,
-     "model_p": 0.272,
-     "yes_bid": 0.37,
+     "model_p": 0.033,
+     "yes_bid": 0.39,
      "yes_ask": 0.4,
-     "no_ask": 0.63,
-     "volume": 269.05
+     "no_ask": 0.61,
+     "volume": 657.54
     },
     {
      "ticker": "KXHIGHTDAL-26DEC14-B50.5",
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.46,
-     "yes_bid": 0.5,
-     "yes_ask": 0.54,
-     "no_ask": 0.5,
-     "volume": 730.07
+     "model_p": 0.309,
+     "yes_bid": 0.55,
+     "yes_ask": 0.56,
+     "no_ask": 0.45,
+     "volume": 1235.32
     },
     {
      "ticker": "KXHIGHTDAL-26DEC14-B48.5",
      "label": "48\u00b0 to 49\u00b0",
      "lo": 48,
      "hi": 49,
-     "model_p": 0.202,
-     "yes_bid": 0.06,
-     "yes_ask": 0.09,
-     "no_ask": 0.94,
-     "volume": 323.18
+     "model_p": 0.504,
+     "yes_bid": 0.05,
+     "yes_ask": 0.06,
+     "no_ask": 0.95,
+     "volume": 570.06
     }
    ]
   },
@@ -1756,39 +1656,29 @@
    "series": "KXHIGHTDC",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 65,
-   "model_center": 64.9,
+   "lead_days": 0,
+   "nws": 63,
+   "model_center": 61.9,
    "model_means": {
-    "gfs_seamless": 63.5,
-    "ecmwf_ifs025": 66.7,
-    "icon_seamless": 65.3,
-    "gem_seamless": 63.9,
-    "ensemble_raw": 63.4
+    "gfs_seamless": 63.3,
+    "ecmwf_ifs025": 60.8,
+    "icon_seamless": 62.6,
+    "gem_seamless": 60.8,
+    "ensemble_raw": 62.5
    },
-   "center": 64.9,
-   "sd": 2.05,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.18,
-     "ecmwf_ifs025": 2.14,
-     "icon_seamless": 1.45,
-     "gem_seamless": 2.06
-    },
-    "rmse": 1.86,
-    "n": 56,
-    "resid_mean": -0.0
-   },
+   "center": 62.2,
+   "sd": 1.4,
+   "observed_high": 50.0,
+   "observed_low": 48.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "63\u00b0 to 64\u00b0",
-    "yes_ask": 0.43
+    "yes_ask": 0.47
    },
    "model_favorite": {
-    "bracket": "65\u00b0 to 66\u00b0",
-    "prob": 0.36
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.479
    },
    "brackets": [
     {
@@ -1796,7 +1686,7 @@
      "label": "69\u00b0 or above",
      "lo": 69,
      "hi": null,
-     "model_p": 0.039,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1807,55 +1697,55 @@
      "label": "60\u00b0 or below",
      "lo": null,
      "hi": 60,
-     "model_p": 0.016,
-     "yes_bid": 0.02,
-     "yes_ask": 0.03,
-     "no_ask": 0.98,
-     "volume": 733.05
+     "model_p": 0.118,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 977.89
     },
     {
      "ticker": "KXHIGHTDC-26DEC14-B67.5",
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.177,
-     "yes_bid": 0.07,
-     "yes_ask": 0.1,
-     "no_ask": 0.93,
-     "volume": 165.0
+     "model_p": 0.001,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 301.0
     },
     {
      "ticker": "KXHIGHTDC-26DEC14-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.36,
-     "yes_bid": 0.09,
-     "yes_ask": 0.17,
-     "no_ask": 0.91,
-     "volume": 268.02
+     "model_p": 0.046,
+     "yes_bid": 0.13,
+     "yes_ask": 0.15,
+     "no_ask": 0.87,
+     "volume": 427.02
     },
     {
      "ticker": "KXHIGHTDC-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.303,
-     "yes_bid": 0.38,
-     "yes_ask": 0.43,
-     "no_ask": 0.62,
-     "volume": 75.0
+     "model_p": 0.356,
+     "yes_bid": 0.42,
+     "yes_ask": 0.47,
+     "no_ask": 0.58,
+     "volume": 184.86
     },
     {
      "ticker": "KXHIGHTDC-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.105,
-     "yes_bid": 0.26,
-     "yes_ask": 0.27,
-     "no_ask": 0.74,
-     "volume": 570.74
+     "model_p": 0.479,
+     "yes_bid": 0.27,
+     "yes_ask": 0.32,
+     "no_ask": 0.73,
+     "volume": 817.15
     }
    ]
   },
@@ -1865,39 +1755,29 @@
    "series": "KXHIGHTEWR",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 66,
-   "model_center": 65.3,
+   "lead_days": 0,
+   "nws": 65,
+   "model_center": 62.7,
    "model_means": {
-    "gfs_seamless": 66.7,
-    "ecmwf_ifs025": 65.1,
-    "icon_seamless": 64.5,
-    "gem_seamless": 65.0,
-    "ensemble_raw": 61.4
+    "gfs_seamless": 64.5,
+    "ecmwf_ifs025": 60.1,
+    "icon_seamless": 62.8,
+    "gem_seamless": 63.5,
+    "ensemble_raw": 61.1
    },
-   "center": 65.5,
-   "sd": 1.39,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.96,
-     "ecmwf_ifs025": 3.34,
-     "icon_seamless": 2.15,
-     "gem_seamless": 1.09
-    },
-    "rmse": 1.26,
-    "n": 56,
-    "resid_mean": 0.0
-   },
+   "center": 63.3,
+   "sd": 2.2,
+   "observed_high": 50.0,
+   "observed_low": 48.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "62\u00b0 to 63\u00b0",
-    "yes_ask": 0.52
+    "bracket": "64\u00b0 to 65\u00b0",
+    "yes_ask": 0.48
    },
    "model_favorite": {
-    "bracket": "64\u00b0 to 65\u00b0",
-    "prob": 0.429
+    "bracket": "62\u00b0 to 63\u00b0",
+    "prob": 0.33
    },
    "brackets": [
     {
@@ -1916,18 +1796,18 @@
      "label": "61\u00b0 or below",
      "lo": null,
      "hi": 61,
-     "model_p": 0.002,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 1.0
+     "model_p": 0.207,
+     "yes_bid": 0.02,
+     "yes_ask": 0.03,
+     "no_ask": 0.98,
+     "volume": 121.68
     },
     {
      "ticker": "KXHIGHTEWR-26DEC14-B68.5",
      "label": "68\u00b0 to 69\u00b0",
      "lo": 68,
      "hi": 69,
-     "model_p": 0.071,
+     "model_p": 0.026,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1938,21 +1818,21 @@
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.422,
-     "yes_bid": 0.03,
+     "model_p": 0.13,
+     "yes_bid": 0.07,
      "yes_ask": 0.11,
-     "no_ask": 0.97,
-     "volume": 7.0
+     "no_ask": 0.93,
+     "volume": 53.0
     },
     {
      "ticker": "KXHIGHTEWR-26DEC14-B64.5",
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.429,
-     "yes_bid": 0.34,
-     "yes_ask": 0.47,
-     "no_ask": 0.66,
+     "model_p": 0.305,
+     "yes_bid": 0.42,
+     "yes_ask": 0.48,
+     "no_ask": 0.58,
      "volume": 12.0
     },
     {
@@ -1960,11 +1840,11 @@
      "label": "62\u00b0 to 63\u00b0",
      "lo": 62,
      "hi": 63,
-     "model_p": 0.074,
+     "model_p": 0.33,
      "yes_bid": 0.39,
-     "yes_ask": 0.52,
+     "yes_ask": 0.47,
      "no_ask": 0.61,
-     "volume": 122.0
+     "volume": 134.0
     }
    ]
   },
@@ -1974,39 +1854,29 @@
    "series": "KXHIGHTHOU",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 53,
-   "model_center": 57.6,
+   "lead_days": 0,
+   "nws": 52,
+   "model_center": 54.1,
    "model_means": {
-    "gfs_seamless": 55.9,
-    "ecmwf_ifs025": 56.7,
-    "icon_seamless": 57.5,
-    "gem_seamless": 60.4,
-    "ensemble_raw": 57.0
+    "gfs_seamless": 52.9,
+    "ecmwf_ifs025": 53.9,
+    "icon_seamless": 54.9,
+    "gem_seamless": 54.6,
+    "ensemble_raw": 55.5
    },
-   "center": 56.5,
-   "sd": 2.26,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "low",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.78,
-     "ecmwf_ifs025": 2.46,
-     "icon_seamless": 1.73,
-     "gem_seamless": 1.51
-    },
-    "rmse": 1.87,
-    "n": 52,
-    "resid_mean": -0.0
-   },
+   "center": 53.6,
+   "sd": 1.4,
+   "observed_high": 53.6,
+   "observed_low": 50.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "56\u00b0 or below",
-    "yes_ask": 0.79
+    "yes_ask": 0.96
    },
    "model_favorite": {
     "bracket": "56\u00b0 or below",
-    "prob": 0.506
+    "prob": 0.977
    },
    "brackets": [
     {
@@ -2018,62 +1888,62 @@
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1.0
+     "volume": 77.0
     },
     {
      "ticker": "KXHIGHTHOU-26DEC14-T57",
      "label": "56\u00b0 or below",
      "lo": null,
      "hi": 56,
-     "model_p": 0.506,
-     "yes_bid": 0.77,
-     "yes_ask": 0.79,
-     "no_ask": 0.23,
-     "volume": 543.13
+     "model_p": 0.977,
+     "yes_bid": 0.93,
+     "yes_ask": 0.96,
+     "no_ask": 0.07,
+     "volume": 1518.9
     },
     {
      "ticker": "KXHIGHTHOU-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.004,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 24.0
+     "volume": 100.0
     },
     {
      "ticker": "KXHIGHTHOU-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.034,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 52.0
+     "volume": 62.0
     },
     {
      "ticker": "KXHIGHTHOU-26DEC14-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.147,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 448.96
+     "volume": 791.96
     },
     {
      "ticker": "KXHIGHTHOU-26DEC14-B57.5",
      "label": "57\u00b0 to 58\u00b0",
      "lo": 57,
      "hi": 58,
-     "model_p": 0.309,
-     "yes_bid": 0.21,
-     "yes_ask": 0.23,
-     "no_ask": 0.79,
-     "volume": 1028.07
+     "model_p": 0.023,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 2566.3
     }
    ]
   },
@@ -2083,39 +1953,29 @@
    "series": "KXHIGHTLV",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 58,
-   "model_center": 58.6,
+   "model_center": 56.9,
    "model_means": {
-    "gfs_seamless": 58.8,
-    "ecmwf_ifs025": 58.8,
-    "icon_seamless": 58.1,
-    "gem_seamless": 58.7,
-    "ensemble_raw": 53.2
+    "gfs_seamless": 59.0,
+    "ecmwf_ifs025": 57.2,
+    "icon_seamless": 55.9,
+    "gem_seamless": 55.5,
+    "ensemble_raw": 52.7
    },
-   "center": 58.4,
-   "sd": 1.3,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -0.84,
-     "ecmwf_ifs025": 1.86,
-     "icon_seamless": 1.42,
-     "gem_seamless": 2.41
-    },
-    "rmse": 1.18,
-    "n": 51,
-    "resid_mean": -0.0
-   },
+   "center": 57.2,
+   "sd": 1.75,
+   "observed_high": 37.4,
+   "observed_low": 37.4,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "57\u00b0 to 58\u00b0",
-    "yes_ask": 0.7
+    "yes_ask": 0.69
    },
    "model_favorite": {
     "bracket": "57\u00b0 to 58\u00b0",
-    "prob": 0.451
+    "prob": 0.426
    },
    "brackets": [
     {
@@ -2134,11 +1994,11 @@
      "label": "56\u00b0 or below",
      "lo": null,
      "hi": 56,
-     "model_p": 0.067,
-     "yes_bid": 0.06,
-     "yes_ask": 0.08,
-     "no_ask": 0.94,
-     "volume": 268.63
+     "model_p": 0.35,
+     "yes_bid": 0.08,
+     "yes_ask": 0.09,
+     "no_ask": 0.92,
+     "volume": 524.7
     },
     {
      "ticker": "KXHIGHTLV-26DEC14-B63.5",
@@ -2156,33 +2016,33 @@
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.055,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 469.93
+     "model_p": 0.028,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 619.93
     },
     {
      "ticker": "KXHIGHTLV-26DEC14-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.425,
-     "yes_bid": 0.18,
-     "yes_ask": 0.21,
-     "no_ask": 0.82,
-     "volume": 141.0
+     "model_p": 0.196,
+     "yes_bid": 0.23,
+     "yes_ask": 0.24,
+     "no_ask": 0.77,
+     "volume": 787.19
     },
     {
      "ticker": "KXHIGHTLV-26DEC14-B57.5",
      "label": "57\u00b0 to 58\u00b0",
      "lo": 57,
      "hi": 58,
-     "model_p": 0.451,
-     "yes_bid": 0.69,
-     "yes_ask": 0.7,
-     "no_ask": 0.31,
-     "volume": 526.49
+     "model_p": 0.426,
+     "yes_bid": 0.67,
+     "yes_ask": 0.69,
+     "no_ask": 0.33,
+     "volume": 1055.63
     }
    ]
   },
@@ -2192,39 +2052,29 @@
    "series": "KXHIGHTMIN",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 31,
-   "model_center": 33.6,
+   "lead_days": 0,
+   "nws": 32,
+   "model_center": 31.9,
    "model_means": {
-    "gfs_seamless": 33.2,
-    "ecmwf_ifs025": 33.6,
-    "icon_seamless": 31.8,
-    "gem_seamless": 35.6,
-    "ensemble_raw": 29.3
+    "gfs_seamless": 33.1,
+    "ecmwf_ifs025": 29.7,
+    "icon_seamless": 30.2,
+    "gem_seamless": 34.6,
+    "ensemble_raw": 29.9
    },
-   "center": 32.9,
-   "sd": 2.13,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 31.9,
+   "sd": 2.45,
+   "observed_high": 28.4,
+   "observed_low": 24.1,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.76,
-     "ecmwf_ifs025": 2.15,
-     "icon_seamless": 2.1,
-     "gem_seamless": 1.63
-    },
-    "rmse": 1.94,
-    "n": 53,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "33\u00b0 to 34\u00b0",
-    "yes_ask": 0.5
+    "yes_ask": 0.53
    },
    "model_favorite": {
-    "bracket": "33\u00b0 to 34\u00b0",
-    "prob": 0.348
+    "bracket": "31\u00b0 to 32\u00b0",
+    "prob": 0.317
    },
    "brackets": [
     {
@@ -2232,66 +2082,66 @@
      "label": "37\u00b0 or above",
      "lo": 37,
      "hi": null,
-     "model_p": 0.047,
-     "yes_bid": 0.0,
-     "yes_ask": 0.01,
-     "no_ask": 1.0,
-     "volume": 1.0
+     "model_p": 0.031,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 1335.98
     },
     {
      "ticker": "KXHIGHTMIN-26DEC14-T29",
      "label": "28\u00b0 or below",
      "lo": null,
      "hi": 28,
-     "model_p": 0.019,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 848.55
+     "model_p": 0.069,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 1130.58
     },
     {
      "ticker": "KXHIGHTMIN-26DEC14-B35.5",
      "label": "35\u00b0 to 36\u00b0",
      "lo": 35,
      "hi": 36,
-     "model_p": 0.183,
-     "yes_bid": 0.18,
-     "yes_ask": 0.19,
-     "no_ask": 0.82,
-     "volume": 1136.0
+     "model_p": 0.117,
+     "yes_bid": 0.17,
+     "yes_ask": 0.18,
+     "no_ask": 0.83,
+     "volume": 1419.72
     },
     {
      "ticker": "KXHIGHTMIN-26DEC14-B33.5",
      "label": "33\u00b0 to 34\u00b0",
      "lo": 33,
      "hi": 34,
-     "model_p": 0.348,
-     "yes_bid": 0.49,
-     "yes_ask": 0.5,
-     "no_ask": 0.51,
-     "volume": 530.56
+     "model_p": 0.264,
+     "yes_bid": 0.52,
+     "yes_ask": 0.53,
+     "no_ask": 0.48,
+     "volume": 853.05
     },
     {
      "ticker": "KXHIGHTMIN-26DEC14-B31.5",
      "label": "31\u00b0 to 32\u00b0",
      "lo": 31,
      "hi": 32,
-     "model_p": 0.294,
-     "yes_bid": 0.24,
-     "yes_ask": 0.27,
-     "no_ask": 0.76,
-     "volume": 1359.78
+     "model_p": 0.317,
+     "yes_bid": 0.23,
+     "yes_ask": 0.24,
+     "no_ask": 0.77,
+     "volume": 1613.91
     },
     {
      "ticker": "KXHIGHTMIN-26DEC14-B29.5",
      "label": "29\u00b0 to 30\u00b0",
      "lo": 29,
      "hi": 30,
-     "model_p": 0.109,
-     "yes_bid": 0.05,
-     "yes_ask": 0.06,
-     "no_ask": 0.95,
-     "volume": 570.68
+     "model_p": 0.202,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 1230.22
     }
    ]
   },
@@ -2301,39 +2151,29 @@
    "series": "KXHIGHTNOLA",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 68,
-   "model_center": 67.8,
+   "model_center": 68.1,
    "model_means": {
-    "gfs_seamless": 66.7,
-    "ecmwf_ifs025": 69.3,
-    "icon_seamless": 68.3,
-    "gem_seamless": 67.0,
+    "gfs_seamless": 70.6,
+    "ecmwf_ifs025": 67.0,
+    "icon_seamless": 67.7,
+    "gem_seamless": 67.2,
     "ensemble_raw": 66.6
    },
-   "center": 67.9,
-   "sd": 1.44,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.57,
-     "ecmwf_ifs025": 2.78,
-     "icon_seamless": 1.78,
-     "gem_seamless": 1.81
-    },
-    "rmse": 1.31,
-    "n": 54,
-    "resid_mean": -0.0
-   },
+   "center": 68.1,
+   "sd": 1.8,
+   "observed_high": 64.9,
+   "observed_low": 64.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "67\u00b0 to 68\u00b0",
-    "yes_ask": 0.42
+    "bracket": "69\u00b0 to 70\u00b0",
+    "yes_ask": 0.45
    },
    "model_favorite": {
     "bracket": "67\u00b0 to 68\u00b0",
-    "prob": 0.499
+    "prob": 0.403
    },
    "brackets": [
     {
@@ -2341,7 +2181,7 @@
      "label": "73\u00b0 or above",
      "lo": 73,
      "hi": null,
-     "model_p": 0.001,
+     "model_p": 0.007,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2352,7 +2192,7 @@
      "label": "64\u00b0 or below",
      "lo": null,
      "hi": 64,
-     "model_p": 0.01,
+     "model_p": 0.018,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2363,44 +2203,44 @@
      "label": "71\u00b0 to 72\u00b0",
      "lo": 71,
      "hi": 72,
-     "model_p": 0.033,
-     "yes_bid": 0.07,
-     "yes_ask": 0.11,
-     "no_ask": 0.93,
-     "volume": 20.0
+     "model_p": 0.084,
+     "yes_bid": 0.08,
+     "yes_ask": 0.1,
+     "no_ask": 0.92,
+     "volume": 136.0
     },
     {
      "ticker": "KXHIGHTNOLA-26DEC14-B69.5",
      "label": "69\u00b0 to 70\u00b0",
      "lo": 69,
      "hi": 70,
-     "model_p": 0.295,
-     "yes_bid": 0.32,
-     "yes_ask": 0.38,
-     "no_ask": 0.68,
-     "volume": 50.0
+     "model_p": 0.322,
+     "yes_bid": 0.43,
+     "yes_ask": 0.45,
+     "no_ask": 0.57,
+     "volume": 258.54
     },
     {
      "ticker": "KXHIGHTNOLA-26DEC14-B67.5",
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.499,
-     "yes_bid": 0.39,
-     "yes_ask": 0.42,
-     "no_ask": 0.61,
-     "volume": 10.76
+     "model_p": 0.403,
+     "yes_bid": 0.32,
+     "yes_ask": 0.37,
+     "no_ask": 0.68,
+     "volume": 45.63
     },
     {
      "ticker": "KXHIGHTNOLA-26DEC14-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.163,
-     "yes_bid": 0.08,
-     "yes_ask": 0.16,
-     "no_ask": 0.92,
-     "volume": 24.06
+     "model_p": 0.166,
+     "yes_bid": 0.07,
+     "yes_ask": 0.11,
+     "no_ask": 0.93,
+     "volume": 59.06
     }
    ]
   },
@@ -2410,39 +2250,29 @@
    "series": "KXHIGHTOKC",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 48,
-   "model_center": 48.6,
+   "lead_days": 0,
+   "nws": 47,
+   "model_center": 46.5,
    "model_means": {
-    "gfs_seamless": 48.2,
-    "ecmwf_ifs025": 47.9,
-    "icon_seamless": 49.9,
-    "gem_seamless": 48.5,
-    "ensemble_raw": 46.4
+    "gfs_seamless": 46.2,
+    "ecmwf_ifs025": 46.0,
+    "icon_seamless": 46.6,
+    "gem_seamless": 47.0,
+    "ensemble_raw": 46.2
    },
-   "center": 48.5,
-   "sd": 2.17,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.95,
-     "ecmwf_ifs025": 2.35,
-     "icon_seamless": 1.77,
-     "gem_seamless": 1.01
-    },
-    "rmse": 1.97,
-    "n": 51,
-    "resid_mean": -0.0
-   },
+   "center": 46.6,
+   "sd": 1.4,
+   "observed_high": 37.4,
+   "observed_low": 33.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "47\u00b0 to 48\u00b0",
-    "yes_ask": 0.66
+    "yes_ask": 0.67
    },
    "model_favorite": {
     "bracket": "47\u00b0 to 48\u00b0",
-    "prob": 0.324
+    "prob": 0.439
    },
    "brackets": [
     {
@@ -2450,7 +2280,7 @@
      "label": "53\u00b0 or above",
      "lo": 53,
      "hi": null,
-     "model_p": 0.031,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2461,55 +2291,55 @@
      "label": "44\u00b0 or below",
      "lo": null,
      "hi": 44,
-     "model_p": 0.034,
+     "model_p": 0.068,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 524.0
+     "volume": 714.87
     },
     {
      "ticker": "KXHIGHTOKC-26DEC14-B51.5",
      "label": "51\u00b0 to 52\u00b0",
      "lo": 51,
      "hi": 52,
-     "model_p": 0.143,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 389.61
+     "model_p": 0.003,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 399.61
     },
     {
      "ticker": "KXHIGHTOKC-26DEC14-B49.5",
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.32,
-     "yes_bid": 0.21,
-     "yes_ask": 0.24,
-     "no_ask": 0.79,
-     "volume": 308.51
+     "model_p": 0.083,
+     "yes_bid": 0.27,
+     "yes_ask": 0.28,
+     "no_ask": 0.73,
+     "volume": 850.38
     },
     {
      "ticker": "KXHIGHTOKC-26DEC14-B47.5",
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.324,
-     "yes_bid": 0.64,
-     "yes_ask": 0.66,
-     "no_ask": 0.36,
-     "volume": 765.0
+     "model_p": 0.439,
+     "yes_bid": 0.66,
+     "yes_ask": 0.67,
+     "no_ask": 0.34,
+     "volume": 1127.98
     },
     {
      "ticker": "KXHIGHTOKC-26DEC14-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.149,
-     "yes_bid": 0.08,
+     "model_p": 0.407,
+     "yes_bid": 0.07,
      "yes_ask": 0.09,
-     "no_ask": 0.92,
-     "volume": 240.0
+     "no_ask": 0.93,
+     "volume": 506.95
     }
    ]
   },
@@ -2519,39 +2349,29 @@
    "series": "KXHIGHTPHX",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 64,
-   "model_center": 62.8,
+   "lead_days": 0,
+   "nws": 63,
+   "model_center": 60.5,
    "model_means": {
-    "gfs_seamless": 64.5,
-    "ecmwf_ifs025": 64.3,
-    "icon_seamless": 62.4,
-    "gem_seamless": 60.0,
-    "ensemble_raw": 58.4
+    "gfs_seamless": 63.3,
+    "ecmwf_ifs025": 61.4,
+    "icon_seamless": 59.6,
+    "gem_seamless": 57.9,
+    "ensemble_raw": 58.5
    },
-   "center": 63.1,
-   "sd": 2.27,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.83,
-     "ecmwf_ifs025": 3.08,
-     "icon_seamless": 2.71,
-     "gem_seamless": 2.5
-    },
-    "rmse": 1.53,
-    "n": 56,
-    "resid_mean": -0.0
-   },
+   "center": 61.2,
+   "sd": 2.7,
+   "observed_high": 48.2,
+   "observed_low": 44.6,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "63\u00b0 to 64\u00b0",
-    "yes_ask": 0.64
+    "yes_ask": 0.63
    },
    "model_favorite": {
-    "bracket": "63\u00b0 to 64\u00b0",
-    "prob": 0.336
+    "bracket": "60\u00b0 or below",
+    "prob": 0.403
    },
    "brackets": [
     {
@@ -2559,7 +2379,7 @@
      "label": "69\u00b0 or above",
      "lo": 69,
      "hi": null,
-     "model_p": 0.009,
+     "model_p": 0.003,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2570,18 +2390,18 @@
      "label": "60\u00b0 or below",
      "lo": null,
      "hi": 60,
-     "model_p": 0.125,
+     "model_p": 0.403,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 245.0
+     "volume": 1815.67
     },
     {
      "ticker": "KXHIGHTPHX-26DEC14-B67.5",
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.058,
+     "model_p": 0.021,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2592,33 +2412,33 @@
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.202,
-     "yes_bid": 0.02,
-     "yes_ask": 0.03,
-     "no_ask": 0.98,
-     "volume": 108.11
+     "model_p": 0.084,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 659.63
     },
     {
      "ticker": "KXHIGHTPHX-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.336,
-     "yes_bid": 0.63,
-     "yes_ask": 0.64,
-     "no_ask": 0.37,
-     "volume": 541.17
+     "model_p": 0.202,
+     "yes_bid": 0.62,
+     "yes_ask": 0.63,
+     "no_ask": 0.38,
+     "volume": 904.37
     },
     {
      "ticker": "KXHIGHTPHX-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.27,
-     "yes_bid": 0.36,
-     "yes_ask": 0.38,
-     "no_ask": 0.64,
-     "volume": 626.76
+     "model_p": 0.287,
+     "yes_bid": 0.34,
+     "yes_ask": 0.35,
+     "no_ask": 0.66,
+     "volume": 1821.74
     }
    ]
   },
@@ -2628,39 +2448,29 @@
    "series": "KXHIGHTSAN",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 72,
-   "model_center": 74.5,
+   "model_center": 73.5,
    "model_means": {
-    "gfs_seamless": 78.6,
-    "ecmwf_ifs025": 74.5,
-    "icon_seamless": 71.0,
-    "gem_seamless": 73.9,
-    "ensemble_raw": 72.7
+    "gfs_seamless": 76.2,
+    "ecmwf_ifs025": 75.9,
+    "icon_seamless": 70.0,
+    "gem_seamless": 71.9,
+    "ensemble_raw": 73.1
    },
-   "center": 73.9,
-   "sd": 3.82,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 73.1,
+   "sd": 3.1,
+   "observed_high": 48.2,
+   "observed_low": 44.6,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.12,
-     "ecmwf_ifs025": -0.75,
-     "icon_seamless": 0.69,
-     "gem_seamless": 1.71
-    },
-    "rmse": 1.69,
-    "n": 54,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "70\u00b0 to 71\u00b0",
-    "yes_ask": 0.46
+    "bracket": "72\u00b0 to 73\u00b0",
+    "yes_ask": 0.6
    },
    "model_favorite": {
-    "bracket": "74\u00b0 to 75\u00b0",
-    "prob": 0.204
+    "bracket": "72\u00b0 to 73\u00b0",
+    "prob": 0.248
    },
    "brackets": [
     {
@@ -2668,7 +2478,7 @@
      "label": "78\u00b0 or above",
      "lo": 78,
      "hi": null,
-     "model_p": 0.172,
+     "model_p": 0.079,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2679,18 +2489,18 @@
      "label": "69\u00b0 or below",
      "lo": null,
      "hi": 69,
-     "model_p": 0.125,
+     "model_p": 0.121,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 40.0
+     "volume": 397.5
     },
     {
      "ticker": "KXHIGHTSAN-26DEC14-B76.5",
      "label": "76\u00b0 to 77\u00b0",
      "lo": 76,
      "hi": 77,
-     "model_p": 0.164,
+     "model_p": 0.143,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2701,33 +2511,33 @@
      "label": "74\u00b0 to 75\u00b0",
      "lo": 74,
      "hi": 75,
-     "model_p": 0.204,
-     "yes_bid": 0.04,
-     "yes_ask": 0.16,
-     "no_ask": 0.96,
-     "volume": 44.0
+     "model_p": 0.23,
+     "yes_bid": 0.17,
+     "yes_ask": 0.21,
+     "no_ask": 0.83,
+     "volume": 49.9
     },
     {
      "ticker": "KXHIGHTSAN-26DEC14-B72.5",
      "label": "72\u00b0 to 73\u00b0",
      "lo": 72,
      "hi": 73,
-     "model_p": 0.194,
-     "yes_bid": 0.36,
-     "yes_ask": 0.41,
-     "no_ask": 0.64,
-     "volume": 484.55
+     "model_p": 0.248,
+     "yes_bid": 0.56,
+     "yes_ask": 0.6,
+     "no_ask": 0.44,
+     "volume": 645.19
     },
     {
      "ticker": "KXHIGHTSAN-26DEC14-B70.5",
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.141,
-     "yes_bid": 0.38,
-     "yes_ask": 0.46,
-     "no_ask": 0.62,
-     "volume": 997.0
+     "model_p": 0.179,
+     "yes_bid": 0.19,
+     "yes_ask": 0.2,
+     "no_ask": 0.81,
+     "volume": 1411.84
     }
    ]
   },
@@ -2737,39 +2547,29 @@
    "series": "KXHIGHTSATX",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 56,
-   "model_center": 56.3,
+   "lead_days": 0,
+   "nws": 55,
+   "model_center": 54.5,
    "model_means": {
-    "gfs_seamless": 57.0,
-    "ecmwf_ifs025": 56.3,
-    "icon_seamless": 56.9,
-    "gem_seamless": 55.1,
-    "ensemble_raw": 55.2
+    "gfs_seamless": 55.5,
+    "ecmwf_ifs025": 54.3,
+    "icon_seamless": 53.7,
+    "gem_seamless": 54.3,
+    "ensemble_raw": 55.0
    },
-   "center": 56.2,
-   "sd": 1.81,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.17,
-     "ecmwf_ifs025": 2.09,
-     "icon_seamless": 1.78,
-     "gem_seamless": 1.04
-    },
-    "rmse": 1.65,
-    "n": 51,
-    "resid_mean": -0.0
-   },
+   "center": 54.6,
+   "sd": 1.4,
+   "observed_high": 44.6,
+   "observed_low": 39.2,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "56\u00b0 to 57\u00b0",
-    "yes_ask": 0.71
+    "yes_ask": 0.74
    },
    "model_favorite": {
-    "bracket": "56\u00b0 to 57\u00b0",
-    "prob": 0.414
+    "bracket": "54\u00b0 to 55\u00b0",
+    "prob": 0.524
    },
    "brackets": [
     {
@@ -2777,7 +2577,7 @@
      "label": "62\u00b0 or above",
      "lo": 62,
      "hi": null,
-     "model_p": 0.002,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2788,18 +2588,18 @@
      "label": "53\u00b0 or below",
      "lo": null,
      "hi": 53,
-     "model_p": 0.066,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 377.0
+     "model_p": 0.219,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 397.37
     },
     {
      "ticker": "KXHIGHTSATX-26DEC14-B60.5",
      "label": "60\u00b0 to 61\u00b0",
      "lo": 60,
      "hi": 61,
-     "model_p": 0.034,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2810,33 +2610,33 @@
      "label": "58\u00b0 to 59\u00b0",
      "lo": 58,
      "hi": 59,
-     "model_p": 0.208,
-     "yes_bid": 0.12,
-     "yes_ask": 0.18,
-     "no_ask": 0.88,
-     "volume": 260.93
+     "model_p": 0.019,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 286.93
     },
     {
      "ticker": "KXHIGHTSATX-26DEC14-B56.5",
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.414,
-     "yes_bid": 0.67,
-     "yes_ask": 0.71,
-     "no_ask": 0.33,
-     "volume": 530.5
+     "model_p": 0.239,
+     "yes_bid": 0.73,
+     "yes_ask": 0.74,
+     "no_ask": 0.27,
+     "volume": 904.94
     },
     {
      "ticker": "KXHIGHTSATX-26DEC14-B54.5",
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.276,
-     "yes_bid": 0.12,
-     "yes_ask": 0.22,
-     "no_ask": 0.88,
-     "volume": 182.06
+     "model_p": 0.524,
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 528.84
     }
    ]
   },
@@ -2846,39 +2646,29 @@
    "series": "KXHIGHTSEA",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 53,
-   "model_center": 52.2,
+   "model_center": 50.6,
    "model_means": {
-    "gfs_seamless": 51.7,
-    "ecmwf_ifs025": 52.9,
-    "icon_seamless": 53.0,
-    "gem_seamless": 51.3,
+    "gfs_seamless": 49.3,
+    "ecmwf_ifs025": 51.5,
+    "icon_seamless": 51.6,
+    "gem_seamless": 50.1,
     "ensemble_raw": 50.5
    },
-   "center": 52.4,
-   "sd": 2.09,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.9,
-     "ecmwf_ifs025": 1.62,
-     "icon_seamless": 1.79,
-     "gem_seamless": 1.4
-    },
-    "rmse": 1.9,
-    "n": 54,
-    "resid_mean": 0.0
-   },
+   "center": 51.2,
+   "sd": 1.4,
+   "observed_high": 48.2,
+   "observed_low": 48.2,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "52\u00b0 to 53\u00b0",
-    "yes_ask": 0.67
+    "yes_ask": 0.61
    },
    "model_favorite": {
-    "bracket": "52\u00b0 to 53\u00b0",
-    "prob": 0.367
+    "bracket": "50\u00b0 to 51\u00b0",
+    "prob": 0.47
    },
    "brackets": [
     {
@@ -2886,7 +2676,7 @@
      "label": "58\u00b0 or above",
      "lo": 58,
      "hi": null,
-     "model_p": 0.008,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2897,7 +2687,7 @@
      "label": "49\u00b0 or below",
      "lo": null,
      "hi": 49,
-     "model_p": 0.081,
+     "model_p": 0.109,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2908,44 +2698,44 @@
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.063,
-     "yes_bid": 0.02,
-     "yes_ask": 0.03,
-     "no_ask": 0.98,
-     "volume": 94.03
+     "model_p": 0.001,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 388.22
     },
     {
      "ticker": "KXHIGHTSEA-26DEC14-B54.5",
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.232,
-     "yes_bid": 0.3,
-     "yes_ask": 0.31,
-     "no_ask": 0.7,
-     "volume": 139.0
+     "model_p": 0.051,
+     "yes_bid": 0.28,
+     "yes_ask": 0.29,
+     "no_ask": 0.72,
+     "volume": 248.81
     },
     {
      "ticker": "KXHIGHTSEA-26DEC14-B52.5",
      "label": "52\u00b0 to 53\u00b0",
      "lo": 52,
      "hi": 53,
-     "model_p": 0.367,
+     "model_p": 0.369,
      "yes_bid": 0.6,
-     "yes_ask": 0.67,
+     "yes_ask": 0.61,
      "no_ask": 0.4,
-     "volume": 716.0
+     "volume": 907.7
     },
     {
      "ticker": "KXHIGHTSEA-26DEC14-B50.5",
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.249,
-     "yes_bid": 0.04,
-     "yes_ask": 0.05,
-     "no_ask": 0.96,
-     "volume": 68.0
+     "model_p": 0.47,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 111.02
     }
    ]
   },
@@ -2955,39 +2745,29 @@
    "series": "KXHIGHTSFO",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
+   "lead_days": 0,
    "nws": 61,
-   "model_center": 63.3,
+   "model_center": 62.0,
    "model_means": {
-    "gfs_seamless": 65.0,
-    "ecmwf_ifs025": 61.2,
-    "icon_seamless": 63.6,
-    "gem_seamless": 63.4,
-    "ensemble_raw": 61.1
+    "gfs_seamless": 62.5,
+    "ecmwf_ifs025": 60.8,
+    "icon_seamless": 63.0,
+    "gem_seamless": 61.9,
+    "ensemble_raw": 61.7
    },
-   "center": 62.7,
-   "sd": 1.86,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 61.8,
+   "sd": 1.4,
+   "observed_high": 51.8,
+   "observed_low": 42.8,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.26,
-     "ecmwf_ifs025": 0.94,
-     "icon_seamless": 1.31,
-     "gem_seamless": 2.58
-    },
-    "rmse": 1.62,
-    "n": 56,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "61\u00b0 to 62\u00b0",
-    "yes_ask": 0.52
+    "yes_ask": 0.39
    },
    "model_favorite": {
-    "bracket": "63\u00b0 to 64\u00b0",
-    "prob": 0.378
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.516
    },
    "brackets": [
     {
@@ -2995,66 +2775,66 @@
      "label": "67\u00b0 or above",
      "lo": 67,
      "hi": null,
-     "model_p": 0.021,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 55.02
+     "volume": 57.02
     },
     {
      "ticker": "KXHIGHTSFO-26DEC14-T59",
      "label": "58\u00b0 or below",
      "lo": null,
      "hi": 58,
-     "model_p": 0.012,
-     "yes_bid": 0.04,
-     "yes_ask": 0.05,
-     "no_ask": 0.96,
-     "volume": 287.41
+     "model_p": 0.009,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 598.41
     },
     {
      "ticker": "KXHIGHTSFO-26DEC14-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.149,
-     "yes_bid": 0.0,
-     "yes_ask": 0.01,
-     "no_ask": 1.0,
-     "volume": 26.0
+     "model_p": 0.026,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 446.06
     },
     {
      "ticker": "KXHIGHTSFO-26DEC14-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.378,
-     "yes_bid": 0.12,
-     "yes_ask": 0.15,
-     "no_ask": 0.88,
-     "volume": 366.0
+     "model_p": 0.279,
+     "yes_bid": 0.18,
+     "yes_ask": 0.19,
+     "no_ask": 0.82,
+     "volume": 1113.78
     },
     {
      "ticker": "KXHIGHTSFO-26DEC14-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.336,
-     "yes_bid": 0.51,
-     "yes_ask": 0.52,
-     "no_ask": 0.49,
-     "volume": 437.06
+     "model_p": 0.516,
+     "yes_bid": 0.38,
+     "yes_ask": 0.39,
+     "no_ask": 0.62,
+     "volume": 1022.22
     },
     {
      "ticker": "KXHIGHTSFO-26DEC14-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.104,
+     "model_p": 0.169,
      "yes_bid": 0.31,
-     "yes_ask": 0.32,
+     "yes_ask": 0.33,
      "no_ask": 0.69,
-     "volume": 157.31
+     "volume": 1289.77
     }
    ]
   },
@@ -3064,39 +2844,29 @@
    "series": "KXHIGHTTTN",
    "date": "2026-12-14",
    "kind": "high",
-   "lead_days": 1,
-   "nws": 65,
-   "model_center": 65.4,
+   "lead_days": 0,
+   "nws": 64,
+   "model_center": 62.8,
    "model_means": {
-    "gfs_seamless": 67.3,
-    "ecmwf_ifs025": 64.2,
-    "icon_seamless": 65.2,
-    "gem_seamless": 64.9,
-    "ensemble_raw": 62.3
+    "gfs_seamless": 62.8,
+    "ecmwf_ifs025": 60.9,
+    "icon_seamless": 63.7,
+    "gem_seamless": 63.7,
+    "ensemble_raw": 62.0
    },
-   "center": 65.3,
-   "sd": 1.62,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.77,
-     "ecmwf_ifs025": 2.59,
-     "icon_seamless": 1.39,
-     "gem_seamless": 1.03
-    },
-    "rmse": 1.47,
-    "n": 56,
-    "resid_mean": -0.0
-   },
+   "center": 63.1,
+   "sd": 1.4,
+   "observed_high": 46.4,
+   "observed_low": 42.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "63\u00b0 to 64\u00b0",
-    "yes_ask": 0.62
+    "yes_ask": 0.64
    },
    "model_favorite": {
-    "bracket": "65\u00b0 to 66\u00b0",
-    "prob": 0.46
+    "bracket": "63\u00b0 to 64\u00b0",
+    "prob": 0.506
    },
    "brackets": [
     {
@@ -3104,7 +2874,7 @@
      "label": "69\u00b0 or above",
      "lo": 69,
      "hi": null,
-     "model_p": 0.024,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3115,7 +2885,7 @@
      "label": "60\u00b0 or below",
      "lo": null,
      "hi": 60,
-     "model_p": 0.002,
+     "model_p": 0.033,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3126,7 +2896,7 @@
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.205,
+     "model_p": 0.007,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3137,10 +2907,10 @@
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.46,
-     "yes_bid": 0.15,
-     "yes_ask": 0.25,
-     "no_ask": 0.85,
+     "model_p": 0.148,
+     "yes_bid": 0.23,
+     "yes_ask": 0.29,
+     "no_ask": 0.77,
      "volume": 17.0
     },
     {
@@ -3148,10 +2918,10 @@
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.269,
-     "yes_bid": 0.46,
-     "yes_ask": 0.62,
-     "no_ask": 0.54,
+     "model_p": 0.506,
+     "yes_bid": 0.51,
+     "yes_ask": 0.64,
+     "no_ask": 0.49,
      "volume": 1.0
     },
     {
@@ -3159,11 +2929,11 @@
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.04,
-     "yes_bid": 0.15,
-     "yes_ask": 0.25,
-     "no_ask": 0.85,
-     "volume": 11.0
+     "model_p": 0.306,
+     "yes_bid": 0.13,
+     "yes_ask": 0.15,
+     "no_ask": 0.87,
+     "volume": 26.76
     }
    ]
   },
@@ -3173,39 +2943,29 @@
    "series": "KXLOWTATL",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 57,
-   "model_center": 55.1,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 54.7,
    "model_means": {
-    "gfs_seamless": 55.0,
-    "ecmwf_ifs025": 53.6,
-    "icon_seamless": 51.9,
-    "gem_seamless": 60.0,
-    "ensemble_raw": 55.7
+    "gfs_seamless": 54.4,
+    "ecmwf_ifs025": 54.3,
+    "icon_seamless": 53.2,
+    "gem_seamless": 56.9,
+    "ensemble_raw": 54.9
    },
-   "center": 55.6,
-   "sd": 4.06,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 54.7,
+   "sd": 1.85,
+   "observed_high": 57.2,
+   "observed_low": 55.4,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.1,
-     "ecmwf_ifs025": 0.71,
-     "icon_seamless": 0.06,
-     "gem_seamless": 1.58
-    },
-    "rmse": 1.41,
-    "n": 49,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "55\u00b0 to 56\u00b0",
-    "yes_ask": 0.48
+    "yes_ask": 0.99
    },
    "model_favorite": {
-    "bracket": "52\u00b0 or below",
-    "prob": 0.224
+    "bracket": "55\u00b0 to 56\u00b0",
+    "prob": 0.453
    },
    "brackets": [
     {
@@ -3213,29 +2973,29 @@
      "label": "61\u00b0 or above",
      "lo": 61,
      "hi": null,
-     "model_p": 0.113,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 336.0
     },
     {
      "ticker": "KXLOWTATL-26DEC14-T53",
      "label": "52\u00b0 or below",
      "lo": null,
      "hi": 52,
-     "model_p": 0.224,
-     "yes_bid": 0.07,
-     "yes_ask": 0.14,
-     "no_ask": 0.93,
-     "volume": 208.0
+     "model_p": 0.14,
+     "yes_bid": 0.0,
+     "yes_ask": 0.05,
+     "no_ask": 1.0,
+     "volume": 320.01
     },
     {
      "ticker": "KXLOWTATL-26DEC14-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.123,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3246,33 +3006,33 @@
      "label": "57\u00b0 to 58\u00b0",
      "lo": 57,
      "hi": 58,
-     "model_p": 0.174,
-     "yes_bid": 0.05,
-     "yes_ask": 0.08,
-     "no_ask": 0.95,
-     "volume": 184.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 252.01
     },
     {
      "ticker": "KXLOWTATL-26DEC14-B55.5",
      "label": "55\u00b0 to 56\u00b0",
      "lo": 55,
      "hi": 56,
-     "model_p": 0.195,
-     "yes_bid": 0.31,
-     "yes_ask": 0.48,
-     "no_ask": 0.69,
-     "volume": 204.0
+     "model_p": 0.453,
+     "yes_bid": 0.96,
+     "yes_ask": 0.99,
+     "no_ask": 0.04,
+     "volume": 247.47
     },
     {
      "ticker": "KXLOWTATL-26DEC14-B53.5",
      "label": "53\u00b0 to 54\u00b0",
      "lo": 53,
      "hi": 54,
-     "model_p": 0.171,
-     "yes_bid": 0.38,
-     "yes_ask": 0.47,
-     "no_ask": 0.62,
-     "volume": 195.0
+     "model_p": 0.407,
+     "yes_bid": 0.02,
+     "yes_ask": 0.06,
+     "no_ask": 0.98,
+     "volume": 295.15
     }
    ]
   },
@@ -3282,39 +3042,29 @@
    "series": "KXLOWTAUS",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 34,
-   "model_center": 36.8,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 40.0,
    "model_means": {
-    "gfs_seamless": 35.5,
-    "ecmwf_ifs025": 37.0,
-    "icon_seamless": 36.9,
-    "gem_seamless": 37.6,
-    "ensemble_raw": 39.8
+    "gfs_seamless": 39.1,
+    "ecmwf_ifs025": 42.5,
+    "icon_seamless": 39.8,
+    "gem_seamless": 38.7,
+    "ensemble_raw": 40.4
    },
-   "center": 36.1,
-   "sd": 2.18,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 40.0,
+   "sd": 1.9,
+   "observed_high": 45.0,
+   "observed_low": 44.6,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -3.5,
-     "ecmwf_ifs025": -5.4,
-     "icon_seamless": -3.95,
-     "gem_seamless": -0.87
-    },
-    "rmse": 1.98,
-    "n": 47,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "34\u00b0 to 35\u00b0",
-    "yes_ask": 0.35
+    "yes_ask": 0.39
    },
    "model_favorite": {
-    "bracket": "36\u00b0 to 37\u00b0",
-    "prob": 0.348
+    "bracket": "40\u00b0 or above",
+    "prob": 0.609
    },
    "brackets": [
     {
@@ -3322,9 +3072,9 @@
      "label": "40\u00b0 or above",
      "lo": 40,
      "hi": null,
-     "model_p": 0.058,
+     "model_p": 0.609,
      "yes_bid": 0.01,
-     "yes_ask": 0.05,
+     "yes_ask": 0.04,
      "no_ask": 0.99,
      "volume": 26.0
     },
@@ -3333,55 +3083,55 @@
      "label": "31\u00b0 or below",
      "lo": null,
      "hi": 31,
-     "model_p": 0.018,
+     "model_p": 0.0,
      "yes_bid": 0.07,
      "yes_ask": 0.08,
      "no_ask": 0.93,
-     "volume": 132.0
+     "volume": 165.81
     },
     {
      "ticker": "KXLOWTAUS-26DEC14-B38.5",
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.199,
-     "yes_bid": 0.08,
-     "yes_ask": 0.11,
-     "no_ask": 0.92,
-     "volume": 27.0
+     "model_p": 0.299,
+     "yes_bid": 0.1,
+     "yes_ask": 0.17,
+     "no_ask": 0.9,
+     "volume": 78.66
     },
     {
      "ticker": "KXLOWTAUS-26DEC14-B36.5",
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.348,
-     "yes_bid": 0.21,
-     "yes_ask": 0.28,
-     "no_ask": 0.79,
-     "volume": 57.0
+     "model_p": 0.083,
+     "yes_bid": 0.2,
+     "yes_ask": 0.35,
+     "no_ask": 0.8,
+     "volume": 105.0
     },
     {
      "ticker": "KXLOWTAUS-26DEC14-B34.5",
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.277,
-     "yes_bid": 0.32,
-     "yes_ask": 0.35,
-     "no_ask": 0.68,
-     "volume": 34.91
+     "model_p": 0.008,
+     "yes_bid": 0.22,
+     "yes_ask": 0.39,
+     "no_ask": 0.78,
+     "volume": 35.91
     },
     {
      "ticker": "KXLOWTAUS-26DEC14-B32.5",
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.101,
-     "yes_bid": 0.12,
-     "yes_ask": 0.2,
-     "no_ask": 0.88,
-     "volume": 87.24
+     "model_p": 0.0,
+     "yes_bid": 0.14,
+     "yes_ask": 0.26,
+     "no_ask": 0.86,
+     "volume": 92.24
     }
    ]
   },
@@ -3391,39 +3141,29 @@
    "series": "KXLOWTBOS",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 43,
-   "model_center": 45.7,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 44.3,
    "model_means": {
-    "gfs_seamless": 47.5,
-    "ecmwf_ifs025": 42.8,
-    "icon_seamless": 47.0,
-    "gem_seamless": 45.7,
-    "ensemble_raw": 43.8
+    "gfs_seamless": 43.8,
+    "ecmwf_ifs025": 43.5,
+    "icon_seamless": 46.0,
+    "gem_seamless": 44.0,
+    "ensemble_raw": 45.1
    },
-   "center": 45.0,
-   "sd": 2.34,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 44.3,
+   "sd": 1.4,
+   "observed_high": 46.4,
+   "observed_low": 44.1,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 3.18,
-     "ecmwf_ifs025": 0.89,
-     "icon_seamless": 1.59,
-     "gem_seamless": 2.27
-    },
-    "rmse": 1.61,
-    "n": 46,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "44\u00b0 to 45\u00b0",
-    "yes_ask": 0.55
+    "bracket": "42\u00b0 to 43\u00b0",
+    "yes_ask": 0.99
    },
    "model_favorite": {
     "bracket": "44\u00b0 to 45\u00b0",
-    "prob": 0.322
+    "prob": 0.652
    },
    "brackets": [
     {
@@ -3431,66 +3171,66 @@
      "label": "48\u00b0 or above",
      "lo": 48,
      "hi": null,
-     "model_p": 0.148,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 112.39
     },
     {
      "ticker": "KXLOWTBOS-26DEC14-T40",
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.009,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 33.0
+     "volume": 142.39
     },
     {
      "ticker": "KXLOWTBOS-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.276,
-     "yes_bid": 0.12,
-     "yes_ask": 0.18,
-     "no_ask": 0.88,
-     "volume": 125.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 2857.77
     },
     {
      "ticker": "KXLOWTBOS-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.322,
-     "yes_bid": 0.52,
-     "yes_ask": 0.55,
-     "no_ask": 0.48,
-     "volume": 141.0
+     "model_p": 0.652,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 13697.04
     },
     {
      "ticker": "KXLOWTBOS-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.189,
-     "yes_bid": 0.2,
-     "yes_ask": 0.27,
-     "no_ask": 0.8,
-     "volume": 240.0
+     "model_p": 0.32,
+     "yes_bid": 0.96,
+     "yes_ask": 0.99,
+     "no_ask": 0.04,
+     "volume": 906.94
     },
     {
      "ticker": "KXLOWTBOS-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.056,
-     "yes_bid": 0.0,
-     "yes_ask": 0.02,
-     "no_ask": 1.0,
-     "volume": 90.0
+     "model_p": 0.027,
+     "yes_bid": 0.02,
+     "yes_ask": 0.04,
+     "no_ask": 0.98,
+     "volume": 438.15
     }
    ]
   },
@@ -3500,39 +3240,29 @@
    "series": "KXLOWTCHI",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 33,
-   "model_center": 31.8,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 31.1,
    "model_means": {
-    "gfs_seamless": 32.9,
-    "ecmwf_ifs025": 30.9,
-    "icon_seamless": 32.1,
-    "gem_seamless": 31.2,
-    "ensemble_raw": 30.9
+    "gfs_seamless": 31.5,
+    "ecmwf_ifs025": 31.8,
+    "icon_seamless": 31.3,
+    "gem_seamless": 30.0,
+    "ensemble_raw": 31.4
    },
-   "center": 32.1,
-   "sd": 1.65,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.74,
-     "ecmwf_ifs025": 0.27,
-     "icon_seamless": -0.49,
-     "gem_seamless": 2.31
-    },
-    "rmse": 1.5,
-    "n": 49,
-    "resid_mean": -0.0
-   },
+   "center": 31.1,
+   "sd": 1.4,
+   "observed_high": 35.6,
+   "observed_low": 33.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "30\u00b0 to 31\u00b0",
-    "yes_ask": 0.49
+    "bracket": "32\u00b0 to 33\u00b0",
+    "yes_ask": 0.67
    },
    "model_favorite": {
-    "bracket": "32\u00b0 to 33\u00b0",
-    "prob": 0.443
+    "bracket": "30\u00b0 to 31\u00b0",
+    "prob": 0.48
    },
    "brackets": [
     {
@@ -3540,11 +3270,11 @@
      "label": "34\u00b0 or above",
      "lo": 34,
      "hi": null,
-     "model_p": 0.196,
-     "yes_bid": 0.11,
-     "yes_ask": 0.18,
-     "no_ask": 0.89,
-     "volume": 173.0
+     "model_p": 0.046,
+     "yes_bid": 0.03,
+     "yes_ask": 0.1,
+     "no_ask": 0.97,
+     "volume": 189.35
     },
     {
      "ticker": "KXLOWTCHI-26DEC14-T26",
@@ -3562,42 +3292,42 @@
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.443,
-     "yes_bid": 0.32,
-     "yes_ask": 0.46,
-     "no_ask": 0.68,
-     "volume": 87.67
+     "model_p": 0.355,
+     "yes_bid": 0.38,
+     "yes_ask": 0.67,
+     "no_ask": 0.62,
+     "volume": 235.92
     },
     {
      "ticker": "KXLOWTCHI-26DEC14-B30.5",
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.303,
-     "yes_bid": 0.44,
-     "yes_ask": 0.49,
-     "no_ask": 0.56,
-     "volume": 372.0
+     "model_p": 0.48,
+     "yes_bid": 0.24,
+     "yes_ask": 0.47,
+     "no_ask": 0.76,
+     "volume": 456.87
     },
     {
      "ticker": "KXLOWTCHI-26DEC14-B28.5",
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.056,
-     "yes_bid": 0.04,
-     "yes_ask": 0.06,
-     "no_ask": 0.96,
-     "volume": 20.0
+     "model_p": 0.115,
+     "yes_bid": 0.06,
+     "yes_ask": 0.1,
+     "no_ask": 0.94,
+     "volume": 296.0
     },
     {
      "ticker": "KXLOWTCHI-26DEC14-B26.5",
      "label": "26\u00b0 to 27\u00b0",
      "lo": 26,
      "hi": 27,
-     "model_p": 0.003,
+     "model_p": 0.005,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 180.35
     }
@@ -3609,39 +3339,29 @@
    "series": "KXLOWTDAL",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 36,
-   "model_center": 38.1,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 36.9,
    "model_means": {
-    "gfs_seamless": 38.2,
-    "ecmwf_ifs025": 34.8,
-    "icon_seamless": 38.6,
-    "gem_seamless": 40.8,
+    "gfs_seamless": 36.9,
+    "ecmwf_ifs025": 38.1,
+    "icon_seamless": 37.9,
+    "gem_seamless": 34.8,
     "ensemble_raw": 38.1
    },
-   "center": 37.6,
-   "sd": 3.05,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 36.9,
+   "sd": 1.65,
+   "observed_high": 39.9,
+   "observed_low": 37.4,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.79,
-     "ecmwf_ifs025": -3.25,
-     "icon_seamless": -1.22,
-     "gem_seamless": 4.34
-    },
-    "rmse": 1.84,
-    "n": 49,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "37\u00b0 to 38\u00b0",
-    "yes_ask": 0.45
+    "yes_ask": 0.7
    },
    "model_favorite": {
-    "bracket": "39\u00b0 or above",
-    "prob": 0.38
+    "bracket": "37\u00b0 to 38\u00b0",
+    "prob": 0.52
    },
    "brackets": [
     {
@@ -3649,18 +3369,18 @@
      "label": "39\u00b0 or above",
      "lo": 39,
      "hi": null,
-     "model_p": 0.38,
-     "yes_bid": 0.1,
-     "yes_ask": 0.17,
-     "no_ask": 0.9,
-     "volume": 25.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 199.0
     },
     {
      "ticker": "KXLOWTDAL-26DEC14-T31",
      "label": "30\u00b0 or below",
      "lo": null,
      "hi": 30,
-     "model_p": 0.01,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3671,40 +3391,40 @@
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.257,
-     "yes_bid": 0.36,
-     "yes_ask": 0.45,
-     "no_ask": 0.64,
-     "volume": 62.0
+     "model_p": 0.52,
+     "yes_bid": 0.38,
+     "yes_ask": 0.7,
+     "no_ask": 0.62,
+     "volume": 99.0
     },
     {
      "ticker": "KXLOWTDAL-26DEC14-B35.5",
      "label": "35\u00b0 to 36\u00b0",
      "lo": 35,
      "hi": 36,
-     "model_p": 0.206,
-     "yes_bid": 0.34,
-     "yes_ask": 0.42,
-     "no_ask": 0.66,
-     "volume": 141.0
+     "model_p": 0.395,
+     "yes_bid": 0.21,
+     "yes_ask": 0.49,
+     "no_ask": 0.79,
+     "volume": 163.0
     },
     {
      "ticker": "KXLOWTDAL-26DEC14-B33.5",
      "label": "33\u00b0 to 34\u00b0",
      "lo": 33,
      "hi": 34,
-     "model_p": 0.109,
-     "yes_bid": 0.04,
-     "yes_ask": 0.06,
-     "no_ask": 0.96,
-     "volume": 63.0
+     "model_p": 0.081,
+     "yes_bid": 0.02,
+     "yes_ask": 0.07,
+     "no_ask": 0.98,
+     "volume": 64.0
     },
     {
      "ticker": "KXLOWTDAL-26DEC14-B31.5",
      "label": "31\u00b0 to 32\u00b0",
      "lo": 31,
      "hi": 32,
-     "model_p": 0.038,
+     "model_p": 0.004,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3718,39 +3438,29 @@
    "series": "KXLOWTDC",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 49,
-   "model_center": 50.4,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 50.0,
    "model_means": {
-    "gfs_seamless": 51.6,
-    "ecmwf_ifs025": 49.3,
-    "icon_seamless": 50.3,
-    "gem_seamless": 50.4,
-    "ensemble_raw": 48.6
+    "gfs_seamless": 50.3,
+    "ecmwf_ifs025": 50.2,
+    "icon_seamless": 50.5,
+    "gem_seamless": 48.8,
+    "ensemble_raw": 49.3
    },
-   "center": 50.1,
-   "sd": 1.21,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.94,
-     "ecmwf_ifs025": 1.01,
-     "icon_seamless": -0.48,
-     "gem_seamless": 0.53
-    },
-    "rmse": 1.1,
-    "n": 40,
-    "resid_mean": 0.0
-   },
+   "center": 50.0,
+   "sd": 1.4,
+   "observed_high": 50.0,
+   "observed_low": 48.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "50\u00b0 to 51\u00b0",
-    "yes_ask": 0.45
+    "bracket": "48\u00b0 to 49\u00b0",
+    "yes_ask": 0.98
    },
    "model_favorite": {
-    "bracket": "50\u00b0 to 51\u00b0",
-    "prob": 0.562
+    "bracket": "48\u00b0 to 49\u00b0",
+    "prob": 0.893
    },
    "brackets": [
     {
@@ -3758,11 +3468,11 @@
      "label": "52\u00b0 or above",
      "lo": 52,
      "hi": null,
-     "model_p": 0.118,
-     "yes_bid": 0.08,
-     "yes_ask": 0.09,
-     "no_ask": 0.92,
-     "volume": 106.03
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 317.01
     },
     {
      "ticker": "KXLOWTDC-26DEC14-T44",
@@ -3771,53 +3481,53 @@
      "hi": 43,
      "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.01,
+     "yes_ask": 0.02,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 332.5
     },
     {
      "ticker": "KXLOWTDC-26DEC14-B50.5",
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.562,
-     "yes_bid": 0.35,
-     "yes_ask": 0.45,
-     "no_ask": 0.65,
-     "volume": 59.59
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 2369.67
     },
     {
      "ticker": "KXLOWTDC-26DEC14-B48.5",
      "label": "48\u00b0 to 49\u00b0",
      "lo": 48,
      "hi": 49,
-     "model_p": 0.302,
-     "yes_bid": 0.41,
-     "yes_ask": 0.45,
-     "no_ask": 0.59,
-     "volume": 69.2
+     "model_p": 0.893,
+     "yes_bid": 0.96,
+     "yes_ask": 0.98,
+     "no_ask": 0.04,
+     "volume": 278.16
     },
     {
      "ticker": "KXLOWTDC-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.017,
-     "yes_bid": 0.15,
-     "yes_ask": 0.21,
-     "no_ask": 0.85,
-     "volume": 260.16
+     "model_p": 0.105,
+     "yes_bid": 0.02,
+     "yes_ask": 0.06,
+     "no_ask": 0.98,
+     "volume": 324.33
     },
     {
      "ticker": "KXLOWTDC-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.0,
+     "model_p": 0.002,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
-     "volume": 273.52
+     "volume": 435.58
     }
    ]
   },
@@ -3827,39 +3537,29 @@
    "series": "KXLOWTDEN",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 17,
-   "model_center": 20.2,
+   "lead_days": 0,
+   "nws": 18,
+   "model_center": 20.9,
    "model_means": {
-    "gfs_seamless": 23.4,
-    "ecmwf_ifs025": 19.7,
-    "icon_seamless": 18.2,
-    "gem_seamless": 19.4,
-    "ensemble_raw": 19.8
+    "gfs_seamless": 23.3,
+    "ecmwf_ifs025": 24.1,
+    "icon_seamless": 22.0,
+    "gem_seamless": 14.3,
+    "ensemble_raw": 20.2
    },
-   "center": 19.4,
-   "sd": 2.85,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "low",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.33,
-     "ecmwf_ifs025": -3.3,
-     "icon_seamless": -1.62,
-     "gem_seamless": 3.26
-    },
-    "rmse": 2.59,
-    "n": 45,
-    "resid_mean": 0.0
-   },
+   "center": 20.2,
+   "sd": 4.9,
+   "observed_high": 28.4,
+   "observed_low": 24.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "23\u00b0 or above",
-    "yes_ask": 0.31
+    "yes_ask": 0.44
    },
    "model_favorite": {
-    "bracket": "19\u00b0 to 20\u00b0",
-    "prob": 0.274
+    "bracket": "23\u00b0 or above",
+    "prob": 0.244
    },
    "brackets": [
     {
@@ -3867,21 +3567,21 @@
      "label": "23\u00b0 or above",
      "lo": 23,
      "hi": null,
-     "model_p": 0.136,
-     "yes_bid": 0.3,
-     "yes_ask": 0.31,
-     "no_ask": 0.7,
-     "volume": 161.95
+     "model_p": 0.244,
+     "yes_bid": 0.38,
+     "yes_ask": 0.44,
+     "no_ask": 0.62,
+     "volume": 213.95
     },
     {
      "ticker": "KXLOWTDEN-26DEC14-T15",
      "label": "14\u00b0 or below",
      "lo": null,
      "hi": 14,
-     "model_p": 0.044,
-     "yes_bid": 0.01,
+     "model_p": 0.136,
+     "yes_bid": 0.0,
      "yes_ask": 0.02,
-     "no_ask": 0.99,
+     "no_ask": 1.0,
      "volume": 2.0
     },
     {
@@ -3889,44 +3589,44 @@
      "label": "21\u00b0 to 22\u00b0",
      "lo": 21,
      "hi": 22,
-     "model_p": 0.21,
-     "yes_bid": 0.25,
-     "yes_ask": 0.31,
-     "no_ask": 0.75,
-     "volume": 19.01
+     "model_p": 0.173,
+     "yes_bid": 0.31,
+     "yes_ask": 0.39,
+     "no_ask": 0.69,
+     "volume": 20.01
     },
     {
      "ticker": "KXLOWTDEN-26DEC14-B19.5",
      "label": "19\u00b0 to 20\u00b0",
      "lo": 19,
      "hi": 20,
-     "model_p": 0.274,
-     "yes_bid": 0.23,
-     "yes_ask": 0.24,
-     "no_ask": 0.77,
-     "volume": 0.0
+     "model_p": 0.178,
+     "yes_bid": 0.18,
+     "yes_ask": 0.25,
+     "no_ask": 0.82,
+     "volume": 6.0
     },
     {
      "ticker": "KXLOWTDEN-26DEC14-B17.5",
      "label": "17\u00b0 to 18\u00b0",
      "lo": 17,
      "hi": 18,
-     "model_p": 0.223,
-     "yes_bid": 0.09,
-     "yes_ask": 0.1,
-     "no_ask": 0.91,
-     "volume": 11.07
+     "model_p": 0.155,
+     "yes_bid": 0.03,
+     "yes_ask": 0.08,
+     "no_ask": 0.97,
+     "volume": 112.07
     },
     {
      "ticker": "KXLOWTDEN-26DEC14-B15.5",
      "label": "15\u00b0 to 16\u00b0",
      "lo": 15,
      "hi": 16,
-     "model_p": 0.113,
-     "yes_bid": 0.01,
+     "model_p": 0.114,
+     "yes_bid": 0.0,
      "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 51.0
+     "no_ask": 1.0,
+     "volume": 56.0
     }
    ]
   },
@@ -3936,39 +3636,29 @@
    "series": "KXLOWTEWR",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 45,
-   "model_center": 44.3,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 45.0,
    "model_means": {
-    "gfs_seamless": 44.8,
-    "ecmwf_ifs025": 42.7,
-    "icon_seamless": 44.2,
-    "gem_seamless": 45.6,
-    "ensemble_raw": 45.4
+    "gfs_seamless": 45.4,
+    "ecmwf_ifs025": 45.2,
+    "icon_seamless": 45.0,
+    "gem_seamless": 44.4,
+    "ensemble_raw": 46.3
    },
-   "center": 44.5,
-   "sd": 1.74,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.64,
-     "ecmwf_ifs025": -0.42,
-     "icon_seamless": -0.61,
-     "gem_seamless": 1.15
-    },
-    "rmse": 1.58,
-    "n": 46,
-    "resid_mean": 0.0
-   },
+   "center": 45.0,
+   "sd": 1.4,
+   "observed_high": 50.0,
+   "observed_low": 48.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "46\u00b0 to 47\u00b0",
-    "yes_ask": 0.51
+    "yes_ask": 0.97
    },
    "model_favorite": {
     "bracket": "44\u00b0 to 45\u00b0",
-    "prob": 0.435
+    "prob": 0.498
    },
    "brackets": [
     {
@@ -3976,9 +3666,9 @@
      "label": "50\u00b0 or above",
      "lo": 50,
      "hi": null,
-     "model_p": 0.002,
+     "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 28.0
     },
@@ -3987,7 +3677,7 @@
      "label": "41\u00b0 or below",
      "lo": null,
      "hi": 41,
-     "model_p": 0.042,
+     "model_p": 0.006,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3998,40 +3688,40 @@
      "label": "48\u00b0 to 49\u00b0",
      "lo": 48,
      "hi": 49,
-     "model_p": 0.04,
-     "yes_bid": 0.14,
-     "yes_ask": 0.25,
-     "no_ask": 0.86,
-     "volume": 40.0
+     "model_p": 0.036,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 200.01
     },
     {
      "ticker": "KXLOWTEWR-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.241,
-     "yes_bid": 0.46,
-     "yes_ask": 0.51,
-     "no_ask": 0.54,
-     "volume": 0.0
+     "model_p": 0.324,
+     "yes_bid": 0.86,
+     "yes_ask": 0.97,
+     "no_ask": 0.14,
+     "volume": 19.0
     },
     {
      "ticker": "KXLOWTEWR-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.435,
-     "yes_bid": 0.17,
-     "yes_ask": 0.25,
-     "no_ask": 0.83,
-     "volume": 8.0
+     "model_p": 0.498,
+     "yes_bid": 0.05,
+     "yes_ask": 0.16,
+     "no_ask": 0.95,
+     "volume": 16.0
     },
     {
      "ticker": "KXLOWTEWR-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.24,
+     "model_p": 0.136,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -4045,39 +3735,29 @@
    "series": "KXLOWTHOU",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 43,
-   "model_center": 43.1,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 42.8,
    "model_means": {
-    "gfs_seamless": 41.0,
-    "ecmwf_ifs025": 43.9,
-    "icon_seamless": 44.1,
-    "gem_seamless": 43.5,
-    "ensemble_raw": 43.8
+    "gfs_seamless": 40.9,
+    "ecmwf_ifs025": 45.2,
+    "icon_seamless": 44.4,
+    "gem_seamless": 40.7,
+    "ensemble_raw": 43.9
    },
-   "center": 43.1,
-   "sd": 1.67,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.76,
-     "ecmwf_ifs025": -1.35,
-     "icon_seamless": -0.66,
-     "gem_seamless": 2.91
-    },
-    "rmse": 1.52,
-    "n": 55,
-    "resid_mean": -0.0
-   },
+   "center": 42.8,
+   "sd": 2.25,
+   "observed_high": 53.6,
+   "observed_low": 50.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "yes_ask": 0.52
+    "yes_ask": 0.55
    },
    "model_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "prob": 0.425
+    "prob": 0.34
    },
    "brackets": [
     {
@@ -4085,10 +3765,10 @@
      "label": "46\u00b0 or above",
      "lo": 46,
      "hi": null,
-     "model_p": 0.076,
-     "yes_bid": 0.0,
+     "model_p": 0.115,
+     "yes_bid": 0.01,
      "yes_ask": 0.03,
-     "no_ask": 1.0,
+     "no_ask": 0.99,
      "volume": 3.0
     },
     {
@@ -4096,9 +3776,9 @@
      "label": "37\u00b0 or below",
      "lo": null,
      "hi": 37,
-     "model_p": 0.0,
+     "model_p": 0.009,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 27.06
     },
@@ -4107,44 +3787,44 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.331,
-     "yes_bid": 0.18,
-     "yes_ask": 0.25,
-     "no_ask": 0.82,
-     "volume": 47.0
+     "model_p": 0.263,
+     "yes_bid": 0.17,
+     "yes_ask": 0.27,
+     "no_ask": 0.83,
+     "volume": 67.0
     },
     {
      "ticker": "KXLOWTHOU-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.425,
-     "yes_bid": 0.39,
-     "yes_ask": 0.52,
-     "no_ask": 0.61,
-     "volume": 29.0
+     "model_p": 0.34,
+     "yes_bid": 0.48,
+     "yes_ask": 0.55,
+     "no_ask": 0.52,
+     "volume": 35.0
     },
     {
      "ticker": "KXLOWTHOU-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.153,
-     "yes_bid": 0.18,
-     "yes_ask": 0.28,
-     "no_ask": 0.82,
-     "volume": 212.0
+     "model_p": 0.21,
+     "yes_bid": 0.21,
+     "yes_ask": 0.23,
+     "no_ask": 0.79,
+     "volume": 292.0
     },
     {
      "ticker": "KXLOWTHOU-26DEC14-B38.5",
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.015,
-     "yes_bid": 0.06,
-     "yes_ask": 0.08,
-     "no_ask": 0.94,
-     "volume": 26.0
+     "model_p": 0.062,
+     "yes_bid": 0.03,
+     "yes_ask": 0.04,
+     "no_ask": 0.97,
+     "volume": 62.0
     }
    ]
   },
@@ -4154,39 +3834,29 @@
    "series": "KXLOWTLAX",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 46,
-   "model_center": 46.7,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 42.2,
    "model_means": {
-    "gfs_seamless": 49.5,
-    "ecmwf_ifs025": 42.9,
-    "icon_seamless": 48.7,
-    "gem_seamless": 45.6,
-    "ensemble_raw": 48.0
+    "gfs_seamless": 46.3,
+    "ecmwf_ifs025": 41.2,
+    "icon_seamless": 46.6,
+    "gem_seamless": 34.6,
+    "ensemble_raw": 48.6
    },
-   "center": 46.5,
-   "sd": 3.34,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 42.2,
+   "sd": 6.0,
+   "observed_high": 55.4,
+   "observed_low": 51.8,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.55,
-     "ecmwf_ifs025": 2.58,
-     "icon_seamless": 1.76,
-     "gem_seamless": 11.89
-    },
-    "rmse": 2.03,
-    "n": 49,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "45\u00b0 to 46\u00b0",
-    "yes_ask": 0.5
+    "bracket": "47\u00b0 to 48\u00b0",
+    "yes_ask": 0.57
    },
    "model_favorite": {
-    "bracket": "47\u00b0 to 48\u00b0",
-    "prob": 0.226
+    "bracket": "42\u00b0 or below",
+    "prob": 0.537
    },
    "brackets": [
     {
@@ -4194,18 +3864,18 @@
      "label": "51\u00b0 or above",
      "lo": 51,
      "hi": null,
-     "model_p": 0.115,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 0.0
+     "model_p": 0.055,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 3.0
     },
     {
      "ticker": "KXLOWTLAX-26DEC14-T43",
      "label": "42\u00b0 or below",
      "lo": null,
      "hi": 42,
-     "model_p": 0.115,
+     "model_p": 0.537,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4216,10 +3886,10 @@
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.159,
-     "yes_bid": 0.07,
-     "yes_ask": 0.14,
-     "no_ask": 0.93,
+     "model_p": 0.065,
+     "yes_bid": 0.08,
+     "yes_ask": 0.17,
+     "no_ask": 0.92,
      "volume": 192.03
     },
     {
@@ -4227,33 +3897,33 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.226,
-     "yes_bid": 0.27,
-     "yes_ask": 0.37,
-     "no_ask": 0.73,
-     "volume": 173.0
+     "model_p": 0.092,
+     "yes_bid": 0.5,
+     "yes_ask": 0.57,
+     "no_ask": 0.5,
+     "volume": 423.11
     },
     {
      "ticker": "KXLOWTLAX-26DEC14-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.226,
-     "yes_bid": 0.41,
-     "yes_ask": 0.5,
-     "no_ask": 0.59,
-     "volume": 539.17
+     "model_p": 0.117,
+     "yes_bid": 0.17,
+     "yes_ask": 0.33,
+     "no_ask": 0.83,
+     "volume": 552.18
     },
     {
      "ticker": "KXLOWTLAX-26DEC14-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.159,
-     "yes_bid": 0.08,
-     "yes_ask": 0.1,
-     "no_ask": 0.92,
-     "volume": 221.6
+     "model_p": 0.133,
+     "yes_bid": 0.02,
+     "yes_ask": 0.09,
+     "no_ask": 0.98,
+     "volume": 298.85
     }
    ]
   },
@@ -4263,39 +3933,29 @@
    "series": "KXLOWTLV",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 37,
-   "model_center": 36.6,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 32.6,
    "model_means": {
-    "gfs_seamless": 36.7,
-    "ecmwf_ifs025": 37.2,
-    "icon_seamless": 37.3,
-    "gem_seamless": 35.1,
-    "ensemble_raw": 33.1
+    "gfs_seamless": 32.9,
+    "ecmwf_ifs025": 38.3,
+    "icon_seamless": 37.1,
+    "gem_seamless": 22.2,
+    "ensemble_raw": 33.0
    },
-   "center": 36.7,
-   "sd": 1.62,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.31,
-     "ecmwf_ifs025": -0.9,
-     "icon_seamless": 0.02,
-     "gem_seamless": 12.76
-    },
-    "rmse": 1.47,
-    "n": 41,
-    "resid_mean": -0.0
-   },
+   "center": 32.6,
+   "sd": 8.05,
+   "observed_high": 37.4,
+   "observed_low": 37.4,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "35\u00b0 to 36\u00b0",
-    "yes_ask": 0.58
+    "yes_ask": 0.73
    },
    "model_favorite": {
-    "bracket": "37\u00b0 to 38\u00b0",
-    "prob": 0.414
+    "bracket": "30\u00b0 or below",
+    "prob": 0.516
    },
    "brackets": [
     {
@@ -4303,66 +3963,66 @@
      "label": "39\u00b0 or above",
      "lo": 39,
      "hi": null,
-     "model_p": 0.13,
-     "yes_bid": 0.02,
-     "yes_ask": 0.06,
-     "no_ask": 0.98,
-     "volume": 5.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 259.75
     },
     {
      "ticker": "KXLOWTLV-26DEC14-T31",
      "label": "30\u00b0 or below",
      "lo": null,
      "hi": 30,
-     "model_p": 0.0,
+     "model_p": 0.516,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 3.75
     },
     {
      "ticker": "KXLOWTLV-26DEC14-B37.5",
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.414,
-     "yes_bid": 0.25,
-     "yes_ask": 0.3,
-     "no_ask": 0.75,
-     "volume": 57.0
+     "model_p": 0.107,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 139.75
     },
     {
      "ticker": "KXLOWTLV-26DEC14-B35.5",
      "label": "35\u00b0 to 36\u00b0",
      "lo": 35,
      "hi": 36,
-     "model_p": 0.367,
-     "yes_bid": 0.49,
-     "yes_ask": 0.58,
-     "no_ask": 0.51,
-     "volume": 234.26
+     "model_p": 0.121,
+     "yes_bid": 0.55,
+     "yes_ask": 0.73,
+     "no_ask": 0.45,
+     "volume": 236.01
     },
     {
      "ticker": "KXLOWTLV-26DEC14-B33.5",
      "label": "33\u00b0 to 34\u00b0",
      "lo": 33,
      "hi": 34,
-     "model_p": 0.084,
-     "yes_bid": 0.07,
-     "yes_ask": 0.15,
-     "no_ask": 0.93,
-     "volume": 56.0
+     "model_p": 0.128,
+     "yes_bid": 0.17,
+     "yes_ask": 0.39,
+     "no_ask": 0.83,
+     "volume": 336.44
     },
     {
      "ticker": "KXLOWTLV-26DEC14-B31.5",
      "label": "31\u00b0 to 32\u00b0",
      "lo": 31,
      "hi": 32,
-     "model_p": 0.005,
+     "model_p": 0.128,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 3.75
     }
    ]
   },
@@ -4372,39 +4032,29 @@
    "series": "KXLOWTMIA",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 76,
-   "model_center": 76.5,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 76.3,
    "model_means": {
-    "gfs_seamless": 77.0,
-    "ecmwf_ifs025": 72.4,
-    "icon_seamless": 77.6,
-    "gem_seamless": 79.1,
-    "ensemble_raw": 76.1
+    "gfs_seamless": 75.2,
+    "ecmwf_ifs025": 76.3,
+    "icon_seamless": 77.1,
+    "gem_seamless": 76.7,
+    "ensemble_raw": 76.4
    },
-   "center": 76.4,
-   "sd": 3.33,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 76.3,
+   "sd": 1.4,
+   "observed_high": 79.0,
+   "observed_low": 78.1,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 2.0,
-     "ecmwf_ifs025": 0.71,
-     "icon_seamless": 0.47,
-     "gem_seamless": 2.36
-    },
-    "rmse": 1.64,
-    "n": 49,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "77\u00b0 to 78\u00b0",
-    "yes_ask": 0.64
+    "yes_ask": 0.97
    },
    "model_favorite": {
-    "bracket": "79\u00b0 or above",
-    "prob": 0.262
+    "bracket": "75\u00b0 to 76\u00b0",
+    "prob": 0.459
    },
    "brackets": [
     {
@@ -4412,18 +4062,18 @@
      "label": "79\u00b0 or above",
      "lo": 79,
      "hi": null,
-     "model_p": 0.262,
-     "yes_bid": 0.03,
-     "yes_ask": 0.06,
-     "no_ask": 0.97,
-     "volume": 47.0
+     "model_p": 0.049,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 160.09
     },
     {
      "ticker": "KXLOWTMIA-26DEC14-T71",
      "label": "70\u00b0 or below",
      "lo": null,
      "hi": 70,
-     "model_p": 0.038,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4434,44 +4084,44 @@
      "label": "77\u00b0 to 78\u00b0",
      "lo": 77,
      "hi": 78,
-     "model_p": 0.224,
-     "yes_bid": 0.56,
-     "yes_ask": 0.64,
-     "no_ask": 0.44,
-     "volume": 557.5
+     "model_p": 0.395,
+     "yes_bid": 0.95,
+     "yes_ask": 0.97,
+     "no_ask": 0.05,
+     "volume": 780.18
     },
     {
      "ticker": "KXLOWTMIA-26DEC14-B75.5",
      "label": "75\u00b0 to 76\u00b0",
      "lo": 75,
      "hi": 76,
-     "model_p": 0.228,
-     "yes_bid": 0.19,
-     "yes_ask": 0.25,
-     "no_ask": 0.81,
-     "volume": 318.0
+     "model_p": 0.459,
+     "yes_bid": 0.04,
+     "yes_ask": 0.05,
+     "no_ask": 0.96,
+     "volume": 570.76
     },
     {
      "ticker": "KXLOWTMIA-26DEC14-B73.5",
      "label": "73\u00b0 to 74\u00b0",
      "lo": 73,
      "hi": 74,
-     "model_p": 0.164,
-     "yes_bid": 0.03,
-     "yes_ask": 0.07,
-     "no_ask": 0.97,
-     "volume": 60.06
+     "model_p": 0.094,
+     "yes_bid": 0.01,
+     "yes_ask": 0.04,
+     "no_ask": 0.99,
+     "volume": 332.35
     },
     {
      "ticker": "KXLOWTMIA-26DEC14-B71.5",
      "label": "71\u00b0 to 72\u00b0",
      "lo": 71,
      "hi": 72,
-     "model_p": 0.083,
+     "model_p": 0.003,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 43.0
+     "volume": 461.64
     }
    ]
   },
@@ -4481,39 +4131,29 @@
    "series": "KXLOWTMIN",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 20,
-   "model_center": 15.0,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 15.5,
    "model_means": {
-    "gfs_seamless": 15.2,
-    "ecmwf_ifs025": 15.3,
-    "icon_seamless": 15.4,
-    "gem_seamless": 14.0,
-    "ensemble_raw": 16.6
+    "gfs_seamless": 16.9,
+    "ecmwf_ifs025": 16.2,
+    "icon_seamless": 16.3,
+    "gem_seamless": 12.6,
+    "ensemble_raw": 16.5
    },
-   "center": 16.2,
-   "sd": 1.91,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "low",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.05,
-     "ecmwf_ifs025": -1.23,
-     "icon_seamless": -0.94,
-     "gem_seamless": 1.76
-    },
-    "rmse": 1.74,
-    "n": 42,
-    "resid_mean": -0.0
-   },
+   "center": 15.5,
+   "sd": 2.15,
+   "observed_high": 28.4,
+   "observed_low": 24.1,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "17\u00b0 to 18\u00b0",
-    "yes_ask": 0.42
+    "yes_ask": 0.37
    },
    "model_favorite": {
     "bracket": "15\u00b0 to 16\u00b0",
-    "prob": 0.374
+    "prob": 0.358
    },
    "brackets": [
     {
@@ -4521,18 +4161,18 @@
      "label": "19\u00b0 or above",
      "lo": 19,
      "hi": null,
-     "model_p": 0.117,
-     "yes_bid": 0.2,
-     "yes_ask": 0.3,
-     "no_ask": 0.8,
-     "volume": 254.0
+     "model_p": 0.081,
+     "yes_bid": 0.29,
+     "yes_ask": 0.35,
+     "no_ask": 0.71,
+     "volume": 300.0
     },
     {
      "ticker": "KXLOWTMIN-26DEC14-T11",
      "label": "10\u00b0 or below",
      "lo": null,
      "hi": 10,
-     "model_p": 0.001,
+     "model_p": 0.01,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4543,40 +4183,40 @@
      "label": "17\u00b0 to 18\u00b0",
      "lo": 17,
      "hi": 18,
-     "model_p": 0.325,
-     "yes_bid": 0.29,
-     "yes_ask": 0.42,
-     "no_ask": 0.71,
-     "volume": 41.0
+     "model_p": 0.239,
+     "yes_bid": 0.3,
+     "yes_ask": 0.37,
+     "no_ask": 0.7,
+     "volume": 71.0
     },
     {
      "ticker": "KXLOWTMIN-26DEC14-B15.5",
      "label": "15\u00b0 to 16\u00b0",
      "lo": 15,
      "hi": 16,
-     "model_p": 0.374,
-     "yes_bid": 0.27,
-     "yes_ask": 0.37,
-     "no_ask": 0.73,
-     "volume": 226.59
+     "model_p": 0.358,
+     "yes_bid": 0.22,
+     "yes_ask": 0.35,
+     "no_ask": 0.78,
+     "volume": 243.67
     },
     {
      "ticker": "KXLOWTMIN-26DEC14-B13.5",
      "label": "13\u00b0 to 14\u00b0",
      "lo": 13,
      "hi": 14,
-     "model_p": 0.158,
-     "yes_bid": 0.05,
-     "yes_ask": 0.14,
-     "no_ask": 0.95,
-     "volume": 212.98
+     "model_p": 0.239,
+     "yes_bid": 0.06,
+     "yes_ask": 0.08,
+     "no_ask": 0.94,
+     "volume": 213.98
     },
     {
      "ticker": "KXLOWTMIN-26DEC14-B11.5",
      "label": "11\u00b0 to 12\u00b0",
      "lo": 11,
      "hi": 12,
-     "model_p": 0.025,
+     "model_p": 0.071,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4590,39 +4230,29 @@
    "series": "KXLOWTNOLA",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 65,
-   "model_center": 48.7,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 49.7,
    "model_means": {
-    "gfs_seamless": 49.8,
-    "ecmwf_ifs025": 47.1,
-    "icon_seamless": 48.3,
-    "gem_seamless": 49.4,
-    "ensemble_raw": 48.9
+    "gfs_seamless": 49.9,
+    "ecmwf_ifs025": 51.3,
+    "icon_seamless": 50.3,
+    "gem_seamless": 47.4,
+    "ensemble_raw": 48.7
    },
-   "center": 52.8,
-   "sd": 2.02,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "low",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -0.28,
-     "ecmwf_ifs025": -3.65,
-     "icon_seamless": -1.56,
-     "gem_seamless": 0.89
-    },
-    "rmse": 1.84,
-    "n": 46,
-    "resid_mean": 0.0
-   },
+   "center": 49.7,
+   "sd": 1.95,
+   "observed_high": 64.9,
+   "observed_low": 64.0,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "47\u00b0 to 48\u00b0",
-    "yes_ask": 0.53
+    "bracket": "49\u00b0 or above",
+    "yes_ask": 0.5
    },
    "model_favorite": {
     "bracket": "49\u00b0 or above",
-    "prob": 0.982
+    "prob": 0.735
    },
    "brackets": [
     {
@@ -4630,11 +4260,11 @@
      "label": "49\u00b0 or above",
      "lo": 49,
      "hi": null,
-     "model_p": 0.982,
-     "yes_bid": 0.38,
-     "yes_ask": 0.4,
-     "no_ask": 0.62,
-     "volume": 111.0
+     "model_p": 0.735,
+     "yes_bid": 0.45,
+     "yes_ask": 0.5,
+     "no_ask": 0.55,
+     "volume": 266.1
     },
     {
      "ticker": "KXLOWTNOLA-26DEC14-T41",
@@ -4642,43 +4272,43 @@
      "lo": null,
      "hi": 40,
      "model_p": 0.0,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 27.0
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 50.0
     },
     {
      "ticker": "KXLOWTNOLA-26DEC14-B47.5",
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.017,
-     "yes_bid": 0.41,
-     "yes_ask": 0.53,
-     "no_ask": 0.59,
-     "volume": 240.82
+     "model_p": 0.216,
+     "yes_bid": 0.36,
+     "yes_ask": 0.38,
+     "no_ask": 0.64,
+     "volume": 268.34
     },
     {
      "ticker": "KXLOWTNOLA-26DEC14-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.001,
-     "yes_bid": 0.1,
+     "model_p": 0.045,
+     "yes_bid": 0.16,
      "yes_ask": 0.17,
-     "no_ask": 0.9,
-     "volume": 109.62
+     "no_ask": 0.84,
+     "volume": 142.2
     },
     {
      "ticker": "KXLOWTNOLA-26DEC14-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.0,
-     "yes_bid": 0.03,
-     "yes_ask": 0.06,
-     "no_ask": 0.97,
-     "volume": 48.0
+     "model_p": 0.004,
+     "yes_bid": 0.02,
+     "yes_ask": 0.03,
+     "no_ask": 0.98,
+     "volume": 94.03
     },
     {
      "ticker": "KXLOWTNOLA-26DEC14-B41.5",
@@ -4687,9 +4317,9 @@
      "hi": 42,
      "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 6.0
+     "volume": 15.0
     }
    ]
   },
@@ -4699,39 +4329,29 @@
    "series": "KXLOWTNYC",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 48,
-   "model_center": 48.2,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 46.7,
    "model_means": {
-    "gfs_seamless": 48.7,
-    "ecmwf_ifs025": 46.6,
-    "icon_seamless": 48.3,
-    "gem_seamless": 49.4,
-    "ensemble_raw": 44.5
+    "gfs_seamless": 46.3,
+    "ecmwf_ifs025": 46.1,
+    "icon_seamless": 47.8,
+    "gem_seamless": 46.5,
+    "ensemble_raw": 45.6
    },
-   "center": 48.2,
-   "sd": 2.34,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 5.36,
-     "ecmwf_ifs025": 2.75,
-     "icon_seamless": 0.17,
-     "gem_seamless": 3.45
-    },
-    "rmse": 2.13,
-    "n": 51,
-    "resid_mean": -0.0
-   },
+   "center": 46.7,
+   "sd": 1.4,
+   "observed_high": 53.1,
+   "observed_low": 51.1,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "48\u00b0 to 49\u00b0",
-    "yes_ask": 0.45
+    "bracket": "50\u00b0 to 51\u00b0",
+    "yes_ask": 0.79
    },
    "model_favorite": {
-    "bracket": "48\u00b0 to 49\u00b0",
-    "prob": 0.327
+    "bracket": "46\u00b0 to 47\u00b0",
+    "prob": 0.522
    },
    "brackets": [
     {
@@ -4739,66 +4359,66 @@
      "label": "54\u00b0 or above",
      "lo": 54,
      "hi": null,
-     "model_p": 0.012,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 16.0
+     "volume": 4198.25
     },
     {
      "ticker": "KXLOWTNYC-26DEC14-T46",
      "label": "45\u00b0 or below",
      "lo": null,
      "hi": 45,
-     "model_p": 0.127,
-     "yes_bid": 0.0,
-     "yes_ask": 0.01,
-     "no_ask": 1.0,
-     "volume": 2.0
+     "model_p": 0.201,
+     "yes_bid": 0.01,
+     "yes_ask": 0.03,
+     "no_ask": 0.99,
+     "volume": 675.26
     },
     {
      "ticker": "KXLOWTNYC-26DEC14-B52.5",
      "label": "52\u00b0 to 53\u00b0",
      "lo": 52,
      "hi": 53,
-     "model_p": 0.066,
-     "yes_bid": 0.05,
-     "yes_ask": 0.13,
-     "no_ask": 0.95,
-     "volume": 180.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 1791.87
     },
     {
      "ticker": "KXLOWTNYC-26DEC14-B50.5",
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.208,
-     "yes_bid": 0.35,
-     "yes_ask": 0.43,
-     "no_ask": 0.65,
-     "volume": 69.98
+     "model_p": 0.022,
+     "yes_bid": 0.61,
+     "yes_ask": 0.79,
+     "no_ask": 0.39,
+     "volume": 623.32
     },
     {
      "ticker": "KXLOWTNYC-26DEC14-B48.5",
      "label": "48\u00b0 to 49\u00b0",
      "lo": 48,
      "hi": 49,
-     "model_p": 0.327,
-     "yes_bid": 0.34,
-     "yes_ask": 0.45,
-     "no_ask": 0.66,
-     "volume": 127.04
+     "model_p": 0.256,
+     "yes_bid": 0.16,
+     "yes_ask": 0.34,
+     "no_ask": 0.84,
+     "volume": 632.1
     },
     {
      "ticker": "KXLOWTNYC-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.26,
-     "yes_bid": 0.02,
-     "yes_ask": 0.03,
-     "no_ask": 0.98,
-     "volume": 795.2
+     "model_p": 0.522,
+     "yes_bid": 0.01,
+     "yes_ask": 0.04,
+     "no_ask": 0.99,
+     "volume": 1444.7
     }
    ]
   },
@@ -4808,39 +4428,29 @@
    "series": "KXLOWTOKC",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 30,
-   "model_center": 30.4,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 31.6,
    "model_means": {
-    "gfs_seamless": 30.6,
-    "ecmwf_ifs025": 29.6,
-    "icon_seamless": 28.5,
-    "gem_seamless": 32.9,
-    "ensemble_raw": 32.3
+    "gfs_seamless": 31.7,
+    "ecmwf_ifs025": 33.8,
+    "icon_seamless": 31.1,
+    "gem_seamless": 29.8,
+    "ensemble_raw": 32.5
    },
-   "center": 30.3,
-   "sd": 2.19,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -1.54,
-     "ecmwf_ifs025": -4.24,
-     "icon_seamless": -1.82,
-     "gem_seamless": 0.97
-    },
-    "rmse": 1.98,
-    "n": 56,
-    "resid_mean": -0.0
-   },
+   "center": 31.6,
+   "sd": 2.0,
+   "observed_high": 37.4,
+   "observed_low": 33.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
-    "bracket": "30\u00b0 to 31\u00b0",
-    "yes_ask": 0.4
+    "bracket": "32\u00b0 to 33\u00b0",
+    "yes_ask": 0.53
    },
    "model_favorite": {
-    "bracket": "30\u00b0 to 31\u00b0",
-    "prob": 0.35
+    "bracket": "32\u00b0 to 33\u00b0",
+    "prob": 0.358
    },
    "brackets": [
     {
@@ -4848,18 +4458,18 @@
      "label": "34\u00b0 or above",
      "lo": 34,
      "hi": null,
-     "model_p": 0.071,
-     "yes_bid": 0.05,
-     "yes_ask": 0.06,
-     "no_ask": 0.95,
-     "volume": 98.06
+     "model_p": 0.149,
+     "yes_bid": 0.04,
+     "yes_ask": 0.13,
+     "no_ask": 0.96,
+     "volume": 109.06
     },
     {
      "ticker": "KXLOWTOKC-26DEC14-T26",
      "label": "25\u00b0 or below",
      "lo": null,
      "hi": 25,
-     "model_p": 0.015,
+     "model_p": 0.001,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4870,40 +4480,40 @@
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.218,
-     "yes_bid": 0.31,
-     "yes_ask": 0.38,
-     "no_ask": 0.69,
-     "volume": 37.0
+     "model_p": 0.358,
+     "yes_bid": 0.23,
+     "yes_ask": 0.53,
+     "no_ask": 0.77,
+     "volume": 38.0
     },
     {
      "ticker": "KXLOWTOKC-26DEC14-B30.5",
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.35,
-     "yes_bid": 0.33,
-     "yes_ask": 0.4,
-     "no_ask": 0.67,
-     "volume": 22.0
+     "model_p": 0.342,
+     "yes_bid": 0.34,
+     "yes_ask": 0.45,
+     "no_ask": 0.66,
+     "volume": 26.0
     },
     {
      "ticker": "KXLOWTOKC-26DEC14-B28.5",
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.259,
-     "yes_bid": 0.09,
-     "yes_ask": 0.13,
-     "no_ask": 0.91,
-     "volume": 42.0
+     "model_p": 0.13,
+     "yes_bid": 0.05,
+     "yes_ask": 0.17,
+     "no_ask": 0.95,
+     "volume": 44.0
     },
     {
      "ticker": "KXLOWTOKC-26DEC14-B26.5",
      "label": "26\u00b0 to 27\u00b0",
      "lo": 26,
      "hi": 27,
-     "model_p": 0.088,
+     "model_p": 0.02,
      "yes_bid": 0.01,
      "yes_ask": 0.04,
      "no_ask": 0.99,
@@ -4917,39 +4527,29 @@
    "series": "KXLOWTPHIL",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 46,
-   "model_center": 47.3,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 47.2,
    "model_means": {
-    "gfs_seamless": 48.3,
-    "ecmwf_ifs025": 47.7,
-    "icon_seamless": 46.8,
-    "gem_seamless": 46.6,
-    "ensemble_raw": 45.2
+    "gfs_seamless": 47.0,
+    "ecmwf_ifs025": 49.4,
+    "icon_seamless": 47.6,
+    "gem_seamless": 44.9,
+    "ensemble_raw": 46.0
    },
-   "center": 47.0,
-   "sd": 1.43,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 3.14,
-     "ecmwf_ifs025": 1.17,
-     "icon_seamless": -0.02,
-     "gem_seamless": -0.41
-    },
-    "rmse": 1.17,
-    "n": 36,
-    "resid_mean": 0.0
-   },
+   "center": 47.2,
+   "sd": 2.25,
+   "observed_high": 55.4,
+   "observed_low": 44.6,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "45\u00b0 to 46\u00b0",
-    "yes_ask": 0.51
+    "yes_ask": 0.99
    },
    "model_favorite": {
-    "bracket": "47\u00b0 to 48\u00b0",
-    "prob": 0.491
+    "bracket": "45\u00b0 to 46\u00b0",
+    "prob": 0.698
    },
    "brackets": [
     {
@@ -4957,66 +4557,66 @@
      "label": "51\u00b0 or above",
      "lo": 51,
      "hi": null,
-     "model_p": 0.007,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 140.0
+     "volume": 142.0
     },
     {
      "ticker": "KXLOWTPHIL-26DEC14-T43",
      "label": "42\u00b0 or below",
      "lo": null,
      "hi": 42,
-     "model_p": 0.001,
+     "model_p": 0.048,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 9.0
+     "volume": 198.03
     },
     {
      "ticker": "KXLOWTPHIL-26DEC14-B49.5",
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.141,
-     "yes_bid": 0.06,
-     "yes_ask": 0.07,
-     "no_ask": 0.94,
-     "volume": 189.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 552.34
     },
     {
      "ticker": "KXLOWTPHIL-26DEC14-B47.5",
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.491,
-     "yes_bid": 0.27,
-     "yes_ask": 0.42,
-     "no_ask": 0.73,
-     "volume": 51.06
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 763.13
     },
     {
      "ticker": "KXLOWTPHIL-26DEC14-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.321,
-     "yes_bid": 0.4,
-     "yes_ask": 0.51,
-     "no_ask": 0.6,
-     "volume": 322.48
+     "model_p": 0.698,
+     "yes_bid": 0.97,
+     "yes_ask": 0.99,
+     "no_ask": 0.03,
+     "volume": 1797.35
     },
     {
      "ticker": "KXLOWTPHIL-26DEC14-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.039,
-     "yes_bid": 0.09,
-     "yes_ask": 0.12,
-     "no_ask": 0.91,
-     "volume": 277.0
+     "model_p": 0.254,
+     "yes_bid": 0.02,
+     "yes_ask": 0.04,
+     "no_ask": 0.98,
+     "volume": 567.84
     }
    ]
   },
@@ -5026,39 +4626,29 @@
    "series": "KXLOWTPHX",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 38,
-   "model_center": 36.0,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 32.8,
    "model_means": {
-    "gfs_seamless": 37.1,
-    "ecmwf_ifs025": 38.1,
-    "icon_seamless": 37.1,
-    "gem_seamless": 31.5,
-    "ensemble_raw": 35.5
+    "gfs_seamless": 35.6,
+    "ecmwf_ifs025": 37.3,
+    "icon_seamless": 36.3,
+    "gem_seamless": 22.1,
+    "ensemble_raw": 35.4
    },
-   "center": 36.5,
-   "sd": 3.27,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 32.8,
+   "sd": 7.6,
+   "observed_high": 48.2,
+   "observed_low": 44.6,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 3.53,
-     "ecmwf_ifs025": 1.17,
-     "icon_seamless": 1.04,
-     "gem_seamless": 10.93
-    },
-    "rmse": 1.95,
-    "n": 27,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "38\u00b0 to 39\u00b0",
-    "yes_ask": 0.51
+    "bracket": "40\u00b0 or above",
+    "yes_ask": 0.75
    },
    "model_favorite": {
-    "bracket": "36\u00b0 to 37\u00b0",
-    "prob": 0.24
+    "bracket": "31\u00b0 or below",
+    "prob": 0.447
    },
    "brackets": [
     {
@@ -5066,20 +4656,20 @@
      "label": "40\u00b0 or above",
      "lo": 40,
      "hi": null,
-     "model_p": 0.178,
-     "yes_bid": 0.44,
-     "yes_ask": 0.5,
-     "no_ask": 0.56,
-     "volume": 223.99
+     "model_p": 0.16,
+     "yes_bid": 0.55,
+     "yes_ask": 0.75,
+     "no_ask": 0.45,
+     "volume": 257.24
     },
     {
      "ticker": "KXLOWTPHX-26DEC14-T32",
      "label": "31\u00b0 or below",
      "lo": null,
      "hi": 31,
-     "model_p": 0.064,
+     "model_p": 0.447,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 3.0
     },
@@ -5088,29 +4678,29 @@
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.2,
-     "yes_bid": 0.39,
-     "yes_ask": 0.51,
-     "no_ask": 0.61,
-     "volume": 362.06
+     "model_p": 0.082,
+     "yes_bid": 0.2,
+     "yes_ask": 0.41,
+     "no_ask": 0.8,
+     "volume": 368.6
     },
     {
      "ticker": "KXLOWTPHX-26DEC14-B36.5",
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.24,
-     "yes_bid": 0.07,
-     "yes_ask": 0.1,
-     "no_ask": 0.93,
-     "volume": 43.0
+     "model_p": 0.097,
+     "yes_bid": 0.01,
+     "yes_ask": 0.06,
+     "no_ask": 0.99,
+     "volume": 58.0
     },
     {
      "ticker": "KXLOWTPHX-26DEC14-B34.5",
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.201,
+     "model_p": 0.106,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5121,9 +4711,9 @@
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.117,
+     "model_p": 0.108,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 3.0
     }
@@ -5135,39 +4725,29 @@
    "series": "KXLOWTSAN",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 47,
-   "model_center": 45.3,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 43.9,
    "model_means": {
-    "gfs_seamless": 48.2,
-    "ecmwf_ifs025": 45.4,
-    "icon_seamless": 42.0,
-    "gem_seamless": 45.5,
-    "ensemble_raw": 47.3
+    "gfs_seamless": 48.3,
+    "ecmwf_ifs025": 45.5,
+    "icon_seamless": 40.6,
+    "gem_seamless": 41.2,
+    "ensemble_raw": 47.6
    },
-   "center": 45.7,
-   "sd": 3.1,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 43.9,
+   "sd": 3.85,
+   "observed_high": 48.2,
+   "observed_low": 44.6,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -1.15,
-     "ecmwf_ifs025": -0.67,
-     "icon_seamless": 1.34,
-     "gem_seamless": 5.17
-    },
-    "rmse": 2.05,
-    "n": 42,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "yes_ask": 0.48
+    "yes_ask": 0.81
    },
    "model_favorite": {
-    "bracket": "48\u00b0 or above",
-    "prob": 0.284
+    "bracket": "44\u00b0 to 45\u00b0",
+    "prob": 0.27
    },
    "brackets": [
     {
@@ -5175,9 +4755,9 @@
      "label": "48\u00b0 or above",
      "lo": 48,
      "hi": null,
-     "model_p": 0.284,
+     "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.1,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
      "volume": 25.0
     },
@@ -5186,9 +4766,9 @@
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.023,
+     "model_p": 0.169,
      "yes_bid": 0.0,
-     "yes_ask": 0.1,
+     "yes_ask": 0.03,
      "no_ask": 1.0,
      "volume": 28.0
     },
@@ -5197,44 +4777,44 @@
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.245,
-     "yes_bid": 0.04,
-     "yes_ask": 0.11,
-     "no_ask": 0.96,
-     "volume": 3.0
+     "model_p": 0.119,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 35.0
     },
     {
      "ticker": "KXLOWTSAN-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.234,
-     "yes_bid": 0.11,
-     "yes_ask": 0.18,
-     "no_ask": 0.89,
-     "volume": 125.0
+     "model_p": 0.27,
+     "yes_bid": 0.06,
+     "yes_ask": 0.32,
+     "no_ask": 0.94,
+     "volume": 295.37
     },
     {
      "ticker": "KXLOWTSAN-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.15,
-     "yes_bid": 0.44,
-     "yes_ask": 0.48,
-     "no_ask": 0.56,
-     "volume": 140.0
+     "model_p": 0.256,
+     "yes_bid": 0.17,
+     "yes_ask": 0.81,
+     "no_ask": 0.83,
+     "volume": 180.0
     },
     {
      "ticker": "KXLOWTSAN-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.064,
-     "yes_bid": 0.18,
-     "yes_ask": 0.25,
-     "no_ask": 0.82,
-     "volume": 101.0
+     "model_p": 0.187,
+     "yes_bid": 0.05,
+     "yes_ask": 0.57,
+     "no_ask": 0.95,
+     "volume": 188.0
     }
    ]
   },
@@ -5244,39 +4824,29 @@
    "series": "KXLOWTSATX",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 35,
-   "model_center": 37.6,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 39.3,
    "model_means": {
-    "gfs_seamless": 35.8,
-    "ecmwf_ifs025": 38.4,
-    "icon_seamless": 38.1,
-    "gem_seamless": 38.0,
-    "ensemble_raw": 40.0
+    "gfs_seamless": 37.9,
+    "ecmwf_ifs025": 42.1,
+    "icon_seamless": 39.9,
+    "gem_seamless": 37.4,
+    "ensemble_raw": 40.1
    },
-   "center": 36.9,
-   "sd": 2.25,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 39.3,
+   "sd": 2.35,
+   "observed_high": 44.6,
+   "observed_low": 39.2,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -0.26,
-     "ecmwf_ifs025": -3.16,
-     "icon_seamless": -1.74,
-     "gem_seamless": 0.18
-    },
-    "rmse": 2.05,
-    "n": 51,
-    "resid_mean": -0.0
-   },
+   "calibration": null,
    "market_favorite": {
-    "bracket": "36\u00b0 to 37\u00b0",
-    "yes_ask": 0.39
+    "bracket": "38\u00b0 to 39\u00b0",
+    "yes_ask": 0.68
    },
    "model_favorite": {
-    "bracket": "36\u00b0 to 37\u00b0",
-    "prob": 0.337
+    "bracket": "38\u00b0 to 39\u00b0",
+    "prob": 0.45
    },
    "brackets": [
     {
@@ -5284,18 +4854,18 @@
      "label": "40\u00b0 or above",
      "lo": 40,
      "hi": null,
-     "model_p": 0.128,
+     "model_p": 0.234,
      "yes_bid": 0.04,
-     "yes_ask": 0.07,
+     "yes_ask": 0.14,
      "no_ask": 0.96,
-     "volume": 104.0
+     "volume": 879.53
     },
     {
      "ticker": "KXLOWTSATX-26DEC14-T32",
      "label": "31\u00b0 or below",
      "lo": null,
      "hi": 31,
-     "model_p": 0.008,
+     "model_p": 0.001,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5306,44 +4876,44 @@
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.273,
-     "yes_bid": 0.31,
-     "yes_ask": 0.37,
-     "no_ask": 0.69,
-     "volume": 248.0
+     "model_p": 0.45,
+     "yes_bid": 0.25,
+     "yes_ask": 0.68,
+     "no_ask": 0.75,
+     "volume": 497.51
     },
     {
      "ticker": "KXLOWTSATX-26DEC14-B36.5",
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.337,
-     "yes_bid": 0.3,
-     "yes_ask": 0.39,
-     "no_ask": 0.7,
-     "volume": 62.0
+     "model_p": 0.241,
+     "yes_bid": 0.15,
+     "yes_ask": 0.45,
+     "no_ask": 0.85,
+     "volume": 84.0
     },
     {
      "ticker": "KXLOWTSATX-26DEC14-B34.5",
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.198,
-     "yes_bid": 0.15,
-     "yes_ask": 0.19,
-     "no_ask": 0.85,
-     "volume": 131.0
+     "model_p": 0.065,
+     "yes_bid": 0.09,
+     "yes_ask": 0.21,
+     "no_ask": 0.91,
+     "volume": 139.0
     },
     {
      "ticker": "KXLOWTSATX-26DEC14-B32.5",
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.056,
-     "yes_bid": 0.0,
-     "yes_ask": 0.02,
-     "no_ask": 1.0,
-     "volume": 5.0
+     "model_p": 0.009,
+     "yes_bid": 0.01,
+     "yes_ask": 0.03,
+     "no_ask": 0.99,
+     "volume": 81.52
     }
    ]
   },
@@ -5353,39 +4923,29 @@
    "series": "KXLOWTSEA",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 45,
-   "model_center": 45.0,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 45.4,
    "model_means": {
-    "gfs_seamless": 43.3,
+    "gfs_seamless": 42.6,
     "ecmwf_ifs025": 47.5,
-    "icon_seamless": 44.6,
-    "gem_seamless": 44.6,
-    "ensemble_raw": 45.9
+    "icon_seamless": 47.6,
+    "gem_seamless": 44.0,
+    "ensemble_raw": 46.0
    },
-   "center": 45.0,
-   "sd": 2.11,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 0.36,
-     "ecmwf_ifs025": -0.13,
-     "icon_seamless": -2.23,
-     "gem_seamless": 0.33
-    },
-    "rmse": 1.7,
-    "n": 46,
-    "resid_mean": -0.0
-   },
+   "center": 45.4,
+   "sd": 2.5,
+   "observed_high": 48.2,
+   "observed_low": 48.2,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "46\u00b0 to 47\u00b0",
-    "yes_ask": 0.51
+    "yes_ask": 0.57
    },
    "model_favorite": {
     "bracket": "44\u00b0 to 45\u00b0",
-    "prob": 0.356
+    "prob": 0.307
    },
    "brackets": [
     {
@@ -5393,66 +4953,66 @@
      "label": "48\u00b0 or above",
      "lo": 48,
      "hi": null,
-     "model_p": 0.116,
-     "yes_bid": 0.06,
-     "yes_ask": 0.09,
-     "no_ask": 0.94,
-     "volume": 1.0
+     "model_p": 0.16,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 121.31
     },
     {
      "ticker": "KXLOWTSEA-26DEC14-T40",
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.005,
+     "model_p": 0.009,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 5.0
     },
     {
      "ticker": "KXLOWTSEA-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.287,
-     "yes_bid": 0.46,
-     "yes_ask": 0.51,
-     "no_ask": 0.54,
-     "volume": 56.0
+     "model_p": 0.3,
+     "yes_bid": 0.56,
+     "yes_ask": 0.57,
+     "no_ask": 0.44,
+     "volume": 264.34
     },
     {
      "ticker": "KXLOWTSEA-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.356,
-     "yes_bid": 0.31,
-     "yes_ask": 0.38,
-     "no_ask": 0.69,
-     "volume": 80.0
+     "model_p": 0.307,
+     "yes_bid": 0.33,
+     "yes_ask": 0.36,
+     "no_ask": 0.67,
+     "volume": 205.01
     },
     {
      "ticker": "KXLOWTSEA-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.191,
-     "yes_bid": 0.02,
-     "yes_ask": 0.05,
-     "no_ask": 0.98,
-     "volume": 169.42
+     "model_p": 0.171,
+     "yes_bid": 0.04,
+     "yes_ask": 0.06,
+     "no_ask": 0.96,
+     "volume": 221.39
     },
     {
      "ticker": "KXLOWTSEA-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.044,
-     "yes_bid": 0.0,
-     "yes_ask": 0.03,
-     "no_ask": 1.0,
-     "volume": 422.44
+     "model_p": 0.052,
+     "yes_bid": 0.01,
+     "yes_ask": 0.02,
+     "no_ask": 0.99,
+     "volume": 426.44
     }
    ]
   },
@@ -5462,39 +5022,29 @@
    "series": "KXLOWTSFO",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 43,
-   "model_center": 45.1,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 44.6,
    "model_means": {
-    "gfs_seamless": 48.1,
-    "ecmwf_ifs025": 47.5,
-    "icon_seamless": 42.7,
-    "gem_seamless": 41.9,
-    "ensemble_raw": 46.4
+    "gfs_seamless": 45.3,
+    "ecmwf_ifs025": 47.3,
+    "icon_seamless": 45.5,
+    "gem_seamless": 40.4,
+    "ensemble_raw": 46.9
    },
-   "center": 44.5,
-   "sd": 3.09,
-   "observed_high": null,
-   "observed_low": null,
+   "center": 44.6,
+   "sd": 3.45,
+   "observed_high": 51.8,
+   "observed_low": 42.8,
    "confidence": "medium",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": 1.72,
-     "ecmwf_ifs025": -0.33,
-     "icon_seamless": -0.11,
-     "gem_seamless": 2.15
-    },
-    "rmse": 1.74,
-    "n": 56,
-    "resid_mean": 0.0
-   },
+   "calibration": null,
    "market_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "yes_ask": 0.58
+    "yes_ask": 0.77
    },
    "model_favorite": {
-    "bracket": "44\u00b0 to 45\u00b0",
-    "prob": 0.254
+    "bracket": "42\u00b0 to 43\u00b0",
+    "prob": 0.391
    },
    "brackets": [
     {
@@ -5502,66 +5052,66 @@
      "label": "48\u00b0 or above",
      "lo": 48,
      "hi": null,
-     "model_p": 0.169,
+     "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 2.0
+     "volume": 24.0
     },
     {
      "ticker": "KXLOWTSFO-26DEC14-T40",
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.051,
+     "model_p": 0.141,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
-     "volume": 3.0
+     "volume": 29.0
     },
     {
      "ticker": "KXLOWTSFO-26DEC14-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.209,
-     "yes_bid": 0.01,
-     "yes_ask": 0.03,
-     "no_ask": 0.99,
-     "volume": 20.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 48.0
     },
     {
      "ticker": "KXLOWTSFO-26DEC14-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.254,
-     "yes_bid": 0.19,
-     "yes_ask": 0.26,
-     "no_ask": 0.81,
-     "volume": 155.86
+     "model_p": 0.233,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 322.3
     },
     {
      "ticker": "KXLOWTSFO-26DEC14-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.206,
-     "yes_bid": 0.45,
-     "yes_ask": 0.58,
-     "no_ask": 0.55,
-     "volume": 224.0
+     "model_p": 0.391,
+     "yes_bid": 0.55,
+     "yes_ask": 0.77,
+     "no_ask": 0.45,
+     "volume": 260.0
     },
     {
      "ticker": "KXLOWTSFO-26DEC14-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.111,
-     "yes_bid": 0.14,
-     "yes_ask": 0.21,
-     "no_ask": 0.86,
-     "volume": 158.0
+     "model_p": 0.234,
+     "yes_bid": 0.18,
+     "yes_ask": 0.43,
+     "no_ask": 0.82,
+     "volume": 241.0
     }
    ]
   },
@@ -5571,39 +5121,29 @@
    "series": "KXLOWTTTN",
    "date": "2026-12-14",
    "kind": "low",
-   "lead_days": 1,
-   "nws": 41,
-   "model_center": 41.7,
+   "lead_days": 0,
+   "nws": null,
+   "model_center": 43.6,
    "model_means": {
-    "gfs_seamless": 42.5,
-    "ecmwf_ifs025": 41.5,
-    "icon_seamless": 42.4,
-    "gem_seamless": 40.6,
-    "ensemble_raw": 42.4
+    "gfs_seamless": 44.0,
+    "ecmwf_ifs025": 45.3,
+    "icon_seamless": 43.8,
+    "gem_seamless": 41.4,
+    "ensemble_raw": 43.5
    },
-   "center": 41.5,
-   "sd": 2.25,
-   "observed_high": null,
-   "observed_low": null,
-   "confidence": "high",
-   "calibration": {
-    "bias": {
-     "gfs_seamless": -1.34,
-     "ecmwf_ifs025": -3.23,
-     "icon_seamless": -1.13,
-     "gem_seamless": -0.49
-    },
-    "rmse": 2.05,
-    "n": 44,
-    "resid_mean": -0.0
-   },
+   "center": 43.6,
+   "sd": 1.95,
+   "observed_high": 46.4,
+   "observed_low": 42.8,
+   "confidence": "medium",
+   "calibration": null,
    "market_favorite": {
     "bracket": "43\u00b0 to 44\u00b0",
-    "yes_ask": 0.49
+    "yes_ask": 0.78
    },
    "model_favorite": {
-    "bracket": "41\u00b0 to 42\u00b0",
-    "prob": 0.343
+    "bracket": "43\u00b0 to 44\u00b0",
+    "prob": 0.581
    },
    "brackets": [
     {
@@ -5611,66 +5151,66 @@
      "label": "47\u00b0 or above",
      "lo": 47,
      "hi": null,
-     "model_p": 0.014,
+     "model_p": 0.0,
      "yes_bid": 0.0,
-     "yes_ask": 0.03,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 52.0
+     "volume": 77.25
     },
     {
      "ticker": "KXLOWTTTN-26DEC14-T39",
      "label": "38\u00b0 or below",
      "lo": null,
      "hi": 38,
-     "model_p": 0.088,
+     "model_p": 0.006,
      "yes_bid": 0.0,
-     "yes_ask": 0.02,
+     "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 2.0
+     "volume": 27.25
     },
     {
      "ticker": "KXLOWTTTN-26DEC14-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.081,
-     "yes_bid": 0.12,
-     "yes_ask": 0.22,
-     "no_ask": 0.88,
-     "volume": 0.0
+     "model_p": 0.0,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 93.15
     },
     {
      "ticker": "KXLOWTTTN-26DEC14-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.241,
-     "yes_bid": 0.35,
-     "yes_ask": 0.49,
-     "no_ask": 0.65,
-     "volume": 0.0
+     "model_p": 0.581,
+     "yes_bid": 0.69,
+     "yes_ask": 0.78,
+     "no_ask": 0.31,
+     "volume": 109.25
     },
     {
      "ticker": "KXLOWTTTN-26DEC14-B41.5",
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.343,
-     "yes_bid": 0.25,
-     "yes_ask": 0.34,
-     "no_ask": 0.75,
-     "volume": 48.0
+     "model_p": 0.338,
+     "yes_bid": 0.2,
+     "yes_ask": 0.29,
+     "no_ask": 0.8,
+     "volume": 193.11
     },
     {
      "ticker": "KXLOWTTTN-26DEC14-B39.5",
      "label": "39\u00b0 to 40\u00b0",
      "lo": 39,
      "hi": 40,
-     "model_p": 0.233,
-     "yes_bid": 0.02,
-     "yes_ask": 0.05,
-     "no_ask": 0.98,
-     "volume": 73.0
+     "model_p": 0.075,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 122.25
     }
    ]
   }
@@ -5682,35 +5222,134 @@
    "kind": "high",
    "bracket": "36\u00b0 to 37\u00b0",
    "side": "NO",
-   "model_prob": 0.708,
-   "market_price": 0.38
+   "model_prob": 0.793,
+   "market_price": 0.42
   },
   {
-   "city": "Atlanta",
+   "city": "Miami (MIA)",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "85\u00b0 to 86\u00b0",
+   "side": "NO",
+   "model_prob": 0.747,
+   "market_price": 0.41
+  },
+  {
+   "city": "Philadelphia",
    "date": "2026-12-14",
    "kind": "high",
    "bracket": "64\u00b0 to 65\u00b0",
    "side": "NO",
-   "model_prob": 0.962,
+   "model_prob": 0.671,
+   "market_price": 0.36
+  },
+  {
+   "city": "Dallas (DFW)",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "52\u00b0 to 53\u00b0",
+   "side": "NO",
+   "model_prob": 0.967,
    "market_price": 0.61
   },
   {
-   "city": "Newark",
+   "city": "Dallas (DFW)",
    "date": "2026-12-14",
    "kind": "high",
-   "bracket": "62\u00b0 to 63\u00b0",
-   "side": "NO",
-   "model_prob": 0.926,
-   "market_price": 0.61
+   "bracket": "48\u00b0 to 49\u00b0",
+   "side": "YES",
+   "model_prob": 0.504,
+   "market_price": 0.06
   },
   {
    "city": "Oklahoma City",
    "date": "2026-12-14",
    "kind": "high",
+   "bracket": "45\u00b0 to 46\u00b0",
+   "side": "YES",
+   "model_prob": 0.407,
+   "market_price": 0.09
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "63\u00b0 to 64\u00b0",
+   "side": "NO",
+   "model_prob": 0.798,
+   "market_price": 0.38
+  },
+  {
+   "city": "San Diego",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "72\u00b0 to 73\u00b0",
+   "side": "NO",
+   "model_prob": 0.752,
+   "market_price": 0.44
+  },
+  {
+   "city": "San Antonio",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "56\u00b0 to 57\u00b0",
+   "side": "NO",
+   "model_prob": 0.761,
+   "market_price": 0.27
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "date": "2026-12-14",
+   "kind": "high",
+   "bracket": "50\u00b0 to 51\u00b0",
+   "side": "YES",
+   "model_prob": 0.47,
+   "market_price": 0.04
+  },
+  {
+   "city": "Atlanta",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "55\u00b0 to 56\u00b0",
+   "side": "NO",
+   "model_prob": 0.547,
+   "market_price": 0.04
+  },
+  {
+   "city": "Atlanta",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "53\u00b0 to 54\u00b0",
+   "side": "YES",
+   "model_prob": 0.407,
+   "market_price": 0.06
+  },
+  {
+   "city": "Boston (Logan)",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "42\u00b0 to 43\u00b0",
+   "side": "NO",
+   "model_prob": 0.68,
+   "market_price": 0.04
+  },
+  {
+   "city": "Los Angeles (LAX)",
+   "date": "2026-12-14",
+   "kind": "low",
    "bracket": "47\u00b0 to 48\u00b0",
    "side": "NO",
-   "model_prob": 0.676,
-   "market_price": 0.36
+   "model_prob": 0.908,
+   "market_price": 0.5
+  },
+  {
+   "city": "Las Vegas",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "35\u00b0 to 36\u00b0",
+   "side": "NO",
+   "model_prob": 0.879,
+   "market_price": 0.45
   },
   {
    "city": "Miami (MIA)",
@@ -5718,29 +5357,48 @@
    "kind": "low",
    "bracket": "77\u00b0 to 78\u00b0",
    "side": "NO",
-   "model_prob": 0.776,
-   "market_price": 0.44
+   "model_prob": 0.605,
+   "market_price": 0.05
   },
   {
-   "city": "New Orleans (MSY)",
+   "city": "Miami (MIA)",
    "date": "2026-12-14",
    "kind": "low",
-   "bracket": "49\u00b0 or above",
+   "bracket": "75\u00b0 to 76\u00b0",
    "side": "YES",
-   "model_prob": 0.982,
-   "market_price": 0.4
+   "model_prob": 0.459,
+   "market_price": 0.05
   },
   {
-   "city": "New Orleans (MSY)",
+   "city": "New York (Central Park)",
    "date": "2026-12-14",
    "kind": "low",
-   "bracket": "47\u00b0 to 48\u00b0",
+   "bracket": "50\u00b0 to 51\u00b0",
    "side": "NO",
-   "model_prob": 0.983,
-   "market_price": 0.59
+   "model_prob": 0.978,
+   "market_price": 0.39
+  },
+  {
+   "city": "New York (Central Park)",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "46\u00b0 to 47\u00b0",
+   "side": "YES",
+   "model_prob": 0.522,
+   "market_price": 0.04
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-14",
+   "kind": "low",
+   "bracket": "40\u00b0 or above",
+   "side": "NO",
+   "model_prob": 0.84,
+   "market_price": 0.45
   }
  ],
  "notes": [
+  "skip KXHIGHTYSSY: unknown settlement station",
   "skip KXHIGHTZBAA: unknown settlement station",
   "skip KXHIGHTZSPD: unknown settlement station",
   "skip KXHIGHUS: unknown settlement station",
@@ -5779,8 +5437,7 @@
   "skip KXLOWTYSSY: unknown settlement station",
   "skip KXLOWTZBAA: unknown settlement station",
   "skip KXLOWTZSPD: unknown settlement station",
-  "552 open brackets across 23 stations",
-  "calibrated 46 station/kind pairs"
+  "276 open brackets across 23 stations"
  ],
  "config": {
   "bankroll_usd": 500,
