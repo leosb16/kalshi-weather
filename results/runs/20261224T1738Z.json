@@ -1,0 +1,3564 @@
+{
+ "run_utc": "2026-12-24T17:38:52Z",
+ "picks": [
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXHIGHTSATX",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSATX-26DEC25-B63.5",
+   "bracket": "63\u00b0 to 64\u00b0",
+   "side": "NO",
+   "model_prob": 0.86,
+   "market_price": 0.57,
+   "fee": 0.0172,
+   "edge_taker": 0.273,
+   "limit_price": 0.48,
+   "edge_maker": 0.38,
+   "roi_taker": 0.478,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 17,
+   "volume": 454.0,
+   "forecast_center": 60.6,
+   "nws": 61,
+   "model_center": 60.5,
+   "sd": 1.89,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXHIGHTHOU",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTHOU-26DEC25-B61.5",
+   "bracket": "61\u00b0 to 62\u00b0",
+   "side": "NO",
+   "model_prob": 0.656,
+   "market_price": 0.43,
+   "fee": 0.0172,
+   "edge_taker": 0.209,
+   "limit_price": 0.36,
+   "edge_maker": 0.296,
+   "roi_taker": 0.485,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 23,
+   "volume": 536.0,
+   "forecast_center": 60.8,
+   "nws": 61,
+   "model_center": 60.7,
+   "sd": 2.11,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXHIGHTSAN",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSAN-26DEC25-B64.5",
+   "bracket": "64\u00b0 to 65\u00b0",
+   "side": "NO",
+   "model_prob": 0.703,
+   "market_price": 0.47,
+   "fee": 0.0174,
+   "edge_taker": 0.215,
+   "limit_price": 0.41,
+   "edge_maker": 0.293,
+   "roi_taker": 0.458,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 21,
+   "volume": 332.0,
+   "forecast_center": 65.9,
+   "nws": 67,
+   "model_center": 65.6,
+   "sd": 2.07,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXHIGHCHI",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHCHI-26DEC25-T35",
+   "bracket": "34\u00b0 or below",
+   "side": "YES",
+   "model_prob": 0.321,
+   "market_price": 0.04,
+   "fee": 0.0027,
+   "edge_taker": 0.278,
+   "limit_price": 0.03,
+   "edge_maker": 0.291,
+   "roi_taker": 6.954,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 249,
+   "volume": 163.8,
+   "forecast_center": 35.3,
+   "nws": 36,
+   "model_center": 35.1,
+   "sd": 1.78,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXLOWTSAN",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTSAN-26DEC25-B39.5",
+   "bracket": "39\u00b0 to 40\u00b0",
+   "side": "NO",
+   "model_prob": 0.807,
+   "market_price": 0.68,
+   "fee": 0.0152,
+   "edge_taker": 0.112,
+   "limit_price": 0.52,
+   "edge_maker": 0.287,
+   "roi_taker": 0.165,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 14,
+   "volume": 192.0,
+   "forecast_center": 42.0,
+   "nws": 42,
+   "model_center": 42.0,
+   "sd": 2.46,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSEA-26DEC25-B49.5",
+   "bracket": "49\u00b0 to 50\u00b0",
+   "side": "NO",
+   "model_prob": 0.659,
+   "market_price": 0.46,
+   "fee": 0.0174,
+   "edge_taker": 0.181,
+   "limit_price": 0.41,
+   "edge_maker": 0.249,
+   "roi_taker": 0.395,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 21,
+   "volume": 732.0,
+   "forecast_center": 48.3,
+   "nws": 47,
+   "model_center": 48.8,
+   "sd": 1.85,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXHIGHTNOLA",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTNOLA-26DEC25-B53.5",
+   "bracket": "53\u00b0 to 54\u00b0",
+   "side": "NO",
+   "model_prob": 0.713,
+   "market_price": 0.57,
+   "fee": 0.0172,
+   "edge_taker": 0.125,
+   "limit_price": 0.48,
+   "edge_maker": 0.233,
+   "roi_taker": 0.22,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 17,
+   "volume": 275.0,
+   "forecast_center": 51.8,
+   "nws": 53,
+   "model_center": 51.4,
+   "sd": 1.65,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHAUS-26DEC25-B61.5",
+   "bracket": "61\u00b0 to 62\u00b0",
+   "side": "YES",
+   "model_prob": 0.397,
+   "market_price": 0.26,
+   "fee": 0.0135,
+   "edge_taker": 0.124,
+   "limit_price": 0.21,
+   "edge_maker": 0.187,
+   "roi_taker": 0.477,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 38,
+   "volume": 210.03,
+   "forecast_center": 61.8,
+   "nws": 62,
+   "model_center": 61.7,
+   "sd": 1.9,
+   "observed_high": null,
+   "observed_low": null
+  }
+ ],
+ "other_candidates": [
+  {
+   "city": "Washington (National)",
+   "station": "KDCA",
+   "series": "KXLOWTDC",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTDC-26DEC25-T33",
+   "bracket": "34\u00b0 or above",
+   "side": "YES",
+   "model_prob": 0.29,
+   "market_price": 0.19,
+   "fee": 0.0108,
+   "edge_taker": 0.089,
+   "limit_price": 0.14,
+   "edge_maker": 0.15,
+   "roi_taker": 0.467,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 52,
+   "volume": 84.68,
+   "forecast_center": 32.3,
+   "nws": 32,
+   "model_center": 32.4,
+   "sd": 2.19,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Atlanta",
+   "station": "KATL",
+   "series": "KXHIGHTATL",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTATL-26DEC25-B46.5",
+   "bracket": "46\u00b0 to 47\u00b0",
+   "side": "NO",
+   "model_prob": 0.818,
+   "market_price": 0.74,
+   "fee": 0.0135,
+   "edge_taker": 0.064,
+   "limit_price": 0.7,
+   "edge_maker": 0.118,
+   "roi_taker": 0.087,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 13,
+   "volume": 918.32,
+   "forecast_center": 43.9,
+   "nws": 45,
+   "model_center": 43.5,
+   "sd": 2.23,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSEA-26DEC25-B47.5",
+   "bracket": "47\u00b0 to 48\u00b0",
+   "side": "YES",
+   "model_prob": 0.377,
+   "market_price": 0.28,
+   "fee": 0.0141,
+   "edge_taker": 0.083,
+   "limit_price": 0.27,
+   "edge_maker": 0.107,
+   "roi_taker": 0.295,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 35,
+   "volume": 53.87,
+   "forecast_center": 48.3,
+   "nws": 47,
+   "model_center": 48.8,
+   "sd": 1.85,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Washington (National)",
+   "station": "KDCA",
+   "series": "KXLOWTDC",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTDC-26DEC25-B30.5",
+   "bracket": "30\u00b0 to 31\u00b0",
+   "side": "NO",
+   "model_prob": 0.742,
+   "market_price": 0.72,
+   "fee": 0.0141,
+   "edge_taker": 0.008,
+   "limit_price": 0.64,
+   "edge_maker": 0.102,
+   "roi_taker": 0.011,
+   "confidence": "high",
+   "suggested_stake_usd": 9.7,
+   "contracts": 13,
+   "volume": 131.86,
+   "forecast_center": 32.3,
+   "nws": 32,
+   "model_center": 32.4,
+   "sd": 2.19,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXHIGHTHOU",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTHOU-26DEC25-B63.5",
+   "bracket": "63\u00b0 to 64\u00b0",
+   "side": "YES",
+   "model_prob": 0.167,
+   "market_price": 0.12,
+   "fee": 0.0074,
+   "edge_taker": 0.04,
+   "limit_price": 0.07,
+   "edge_maker": 0.097,
+   "roi_taker": 0.331,
+   "confidence": "high",
+   "suggested_stake_usd": 6.69,
+   "contracts": 55,
+   "volume": 68.0,
+   "forecast_center": 60.8,
+   "nws": 61,
+   "model_center": 60.7,
+   "sd": 2.11,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXHIGHTSAN",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSAN-26DEC25-B66.5",
+   "bracket": "66\u00b0 to 67\u00b0",
+   "side": "NO",
+   "model_prob": 0.641,
+   "market_price": 0.67,
+   "fee": 0.0155,
+   "edge_taker": -0.044,
+   "limit_price": 0.55,
+   "edge_maker": 0.091,
+   "roi_taker": -0.066,
+   "confidence": "high",
+   "suggested_stake_usd": 0.0,
+   "contracts": 0,
+   "volume": 65.93,
+   "forecast_center": 65.9,
+   "nws": 67,
+   "model_center": 65.6,
+   "sd": 2.07,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXHIGHTSATX",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSATX-26DEC25-B61.5",
+   "bracket": "61\u00b0 to 62\u00b0",
+   "side": "NO",
+   "model_prob": 0.635,
+   "market_price": 0.63,
+   "fee": 0.0163,
+   "edge_taker": -0.012,
+   "limit_price": 0.55,
+   "edge_maker": 0.085,
+   "roi_taker": -0.018,
+   "confidence": "high",
+   "suggested_stake_usd": 1.62,
+   "contracts": 2,
+   "volume": 551.0,
+   "forecast_center": 60.6,
+   "nws": 61,
+   "model_center": 60.5,
+   "sd": 1.89,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Orlando",
+   "station": "KMCO",
+   "series": "KXHIGHTORL",
+   "date": "2026-12-24",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTORL-26DEC24-B79.5",
+   "bracket": "79\u00b0 to 80\u00b0",
+   "side": "NO",
+   "model_prob": 0.822,
+   "market_price": 0.91,
+   "fee": 0.0057,
+   "edge_taker": -0.094,
+   "limit_price": 0.14,
+   "edge_maker": 0.682,
+   "roi_taker": -0.103,
+   "confidence": "medium",
+   "suggested_stake_usd": 0.0,
+   "contracts": 0,
+   "volume": 151.36,
+   "forecast_center": 81.5,
+   "nws": 81,
+   "model_center": 81.6,
+   "sd": 2.15,
+   "observed_high": 80.6,
+   "observed_low": 73.4
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXLOWTPHIL",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTPHIL-26DEC25-T34",
+   "bracket": "35\u00b0 or above",
+   "side": "YES",
+   "model_prob": 0.464,
+   "market_price": 0.17,
+   "fee": 0.0099,
+   "edge_taker": 0.284,
+   "limit_price": 0.13,
+   "edge_maker": 0.334,
+   "roi_taker": 1.671,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 58,
+   "volume": 75.0,
+   "forecast_center": 34.4,
+   "nws": 36,
+   "model_center": 33.8,
+   "sd": 1.41,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXHIGHPHIL",
+   "date": "2026-12-24",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHPHIL-26DEC24-B65.5",
+   "bracket": "65\u00b0 to 66\u00b0",
+   "side": "YES",
+   "model_prob": 0.449,
+   "market_price": 0.18,
+   "fee": 0.0103,
+   "edge_taker": 0.258,
+   "limit_price": 0.12,
+   "edge_maker": 0.329,
+   "roi_taker": 1.436,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 55,
+   "volume": 2464.85,
+   "forecast_center": 65.3,
+   "nws": 67,
+   "model_center": 64.7,
+   "sd": 2.85,
+   "observed_high": 66.2,
+   "observed_low": 62.1
+  },
+  {
+   "city": "Oklahoma City",
+   "station": "KOKC",
+   "series": "KXHIGHTOKC",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTOKC-26DEC25-B55.5",
+   "bracket": "55\u00b0 to 56\u00b0",
+   "side": "NO",
+   "model_prob": 0.807,
+   "market_price": 0.54,
+   "fee": 0.0174,
+   "edge_taker": 0.25,
+   "limit_price": 0.48,
+   "edge_maker": 0.327,
+   "roi_taker": 0.462,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 18,
+   "volume": 210.08,
+   "forecast_center": 54.5,
+   "nws": 55,
+   "model_center": 54.3,
+   "sd": 3.96,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Dallas (DFW)",
+   "station": "KDFW",
+   "series": "KXHIGHTDAL",
+   "date": "2026-12-25",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTDAL-26DEC25-B61.5",
+   "bracket": "61\u00b0 to 62\u00b0",
+   "side": "NO",
+   "model_prob": 0.701,
+   "market_price": 0.43,
+   "fee": 0.0172,
+   "edge_taker": 0.253,
+   "limit_price": 0.39,
+   "edge_maker": 0.311,
+   "roi_taker": 0.59,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 23,
+   "volume": 76.0,
+   "forecast_center": 60.9,
+   "nws": 60,
+   "model_center": 61.2,
+   "sd": 2.53,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Trenton",
+   "station": "KTTN",
+   "series": "KXHIGHTTTN",
+   "date": "2026-12-24",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTTTN-26DEC24-B64.5",
+   "bracket": "64\u00b0 to 65\u00b0",
+   "side": "NO",
+   "model_prob": 0.569,
+   "market_price": 0.84,
+   "fee": 0.0094,
+   "edge_taker": -0.28,
+   "limit_price": 0.27,
+   "edge_maker": 0.299,
+   "roi_taker": -0.333,
+   "confidence": "medium",
+   "suggested_stake_usd": 0.0,
+   "contracts": 0,
+   "volume": 593.61,
+   "forecast_center": 65.6,
+   "nws": 67,
+   "model_center": 65.2,
+   "sd": 1.4,
+   "observed_high": 64.9,
+   "observed_low": 62.1
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXHIGHTSAN",
+   "date": "2026-12-24",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTSAN-26DEC24-B64.5",
+   "bracket": "64\u00b0 to 65\u00b0",
+   "side": "NO",
+   "model_prob": 0.661,
+   "market_price": 0.39,
+   "fee": 0.0167,
+   "edge_taker": 0.255,
+   "limit_price": 0.37,
+   "edge_maker": 0.291,
+   "roi_taker": 0.653,
+   "confidence": "medium",
+   "suggested_stake_usd": 10.0,
+   "contracts": 25,
+   "volume": 968.84,
+   "forecast_center": 65.4,
+   "nws": 66,
+   "model_center": 65.2,
+   "sd": 2.1,
+   "observed_high": 53.6,
+   "observed_low": 37.4
+  },
+  {
+   "city": "Trenton",
+   "station": "KTTN",
+   "series": "KXHIGHTTTN",
+   "date": "2026-12-24",
+   "lead_days": 0,
+   "kind": "high",
+   "ticker": "KXHIGHTTTN-26DEC24-B66.5",
+   "bracket": "66\u00b0 to 67\u00b0",
+   "side": "NO",
+   "model_prob": 0.526,
+   "market_price": 0.65,
+   "fee": 0.0159,
+   "edge_taker": -0.14,
+   "limit_price": 0.25,
+   "edge_maker": 0.276,
+   "roi_taker": -0.216,
+   "confidence": "medium",
+   "suggested_stake_usd": 0.0,
+   "contracts": 0,
+   "volume": 74.61,
+   "forecast_center": 65.6,
+   "nws": 67,
+   "model_center": 65.2,
+   "sd": 1.4,
+   "observed_high": 64.9,
+   "observed_low": 62.1
+  }
+ ],
+ "track_record": {
+  "settled": 732,
+  "wins": 302,
+  "expected_wins": 483.9,
+  "win_rate": 0.413,
+  "pnl_per_contract_total": -51.24,
+  "roi": -0.149,
+  "brier_model": 0.2714,
+  "brier_market": 0.2115,
+  "open": 22
+ },
+ "markets": [
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 56,
+   "model_center": 53.2,
+   "model_means": {
+    "gfs_seamless": 52.9,
+    "ecmwf_ifs025": 52.0,
+    "icon_seamless": 55.3,
+    "gem_seamless": 52.7,
+    "ensemble_raw": 53.1
+   },
+   "center": 53.9,
+   "sd": 1.65,
+   "observed_high": 42.8,
+   "observed_low": 27.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "54\u00b0 to 55\u00b0",
+    "yes_ask": 0.61
+   },
+   "model_favorite": {
+    "bracket": "54\u00b0 to 55\u00b0",
+    "prob": 0.431
+   }
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 62,
+   "model_center": 61.7,
+   "model_means": {
+    "gfs_seamless": 62.8,
+    "ecmwf_ifs025": 61.3,
+    "icon_seamless": 61.0,
+    "gem_seamless": 61.6,
+    "ensemble_raw": 60.2
+   },
+   "center": 61.8,
+   "sd": 1.9,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.87,
+     "ecmwf_ifs025": 2.48,
+     "icon_seamless": 2.04,
+     "gem_seamless": 1.32
+    },
+    "rmse": 1.73,
+    "n": 46,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "63\u00b0 to 64\u00b0",
+    "yes_ask": 0.62
+   },
+   "model_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.397
+   }
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXHIGHCHI",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 26,
+   "model_center": 26.1,
+   "model_means": {
+    "gfs_seamless": 26.5,
+    "ecmwf_ifs025": 26.5,
+    "icon_seamless": 26.4,
+    "gem_seamless": 25.2,
+    "ensemble_raw": 26.3
+   },
+   "center": 26.1,
+   "sd": 1.4,
+   "observed_high": 26.6,
+   "observed_low": 21.2,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "29\u00b0 or below",
+    "yes_ask": 1.0
+   },
+   "model_favorite": {
+    "bracket": "29\u00b0 or below",
+    "prob": 0.988
+   }
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXHIGHCHI",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 36,
+   "model_center": 35.1,
+   "model_means": {
+    "gfs_seamless": 34.6,
+    "ecmwf_ifs025": 37.5,
+    "icon_seamless": 34.3,
+    "gem_seamless": 34.0,
+    "ensemble_raw": 34.7
+   },
+   "center": 35.3,
+   "sd": 1.78,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.32,
+     "ecmwf_ifs025": 2.73,
+     "icon_seamless": 1.82,
+     "gem_seamless": 1.46
+    },
+    "rmse": 1.43,
+    "n": 52,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "37\u00b0 to 38\u00b0",
+    "yes_ask": 0.56
+   },
+   "model_favorite": {
+    "bracket": "35\u00b0 to 36\u00b0",
+    "prob": 0.423
+   }
+  },
+  {
+   "city": "Denver (DEN)",
+   "station": "KDEN",
+   "series": "KXHIGHDEN",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 42,
+   "model_center": 41.3,
+   "model_means": {
+    "gfs_seamless": 42.4,
+    "ecmwf_ifs025": 38.5,
+    "icon_seamless": 42.1,
+    "gem_seamless": 42.1,
+    "ensemble_raw": 39.5
+   },
+   "center": 41.5,
+   "sd": 1.95,
+   "observed_high": 33.8,
+   "observed_low": 8.6,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "44\u00b0 to 45\u00b0",
+    "yes_ask": 0.61
+   },
+   "model_favorite": {
+    "bracket": "40\u00b0 to 41\u00b0",
+    "prob": 0.351
+   }
+  },
+  {
+   "city": "Denver (DEN)",
+   "station": "KDEN",
+   "series": "KXHIGHDEN",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 52,
+   "model_center": 52.4,
+   "model_means": {
+    "gfs_seamless": 55.9,
+    "ecmwf_ifs025": 50.1,
+    "icon_seamless": 53.9,
+    "gem_seamless": 49.6,
+    "ensemble_raw": 47.8
+   },
+   "center": 52.3,
+   "sd": 3.13,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 1.27,
+     "ecmwf_ifs025": 1.21,
+     "icon_seamless": 1.58,
+     "gem_seamless": 1.31
+    },
+    "rmse": 1.89,
+    "n": 49,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "54\u00b0 to 55\u00b0",
+    "yes_ask": 0.37
+   },
+   "model_favorite": {
+    "bracket": "52\u00b0 to 53\u00b0",
+    "prob": 0.25
+   }
+  },
+  {
+   "city": "Los Angeles (LAX)",
+   "station": "KLAX",
+   "series": "KXHIGHLAX",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 66,
+   "model_center": 65.2,
+   "model_means": {
+    "gfs_seamless": 66.7,
+    "ecmwf_ifs025": 64.4,
+    "icon_seamless": 64.5,
+    "gem_seamless": 65.0,
+    "ensemble_raw": 62.8
+   },
+   "center": 65.4,
+   "sd": 1.4,
+   "observed_high": 55.4,
+   "observed_low": 44.6,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "yes_ask": 0.58
+   },
+   "model_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "prob": 0.447
+   }
+  },
+  {
+   "city": "Los Angeles (LAX)",
+   "station": "KLAX",
+   "series": "KXHIGHLAX",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 67,
+   "model_center": 64.4,
+   "model_means": {
+    "gfs_seamless": 64.2,
+    "ecmwf_ifs025": 65.8,
+    "icon_seamless": 63.8,
+    "gem_seamless": 64.0,
+    "ensemble_raw": 63.0
+   },
+   "center": 65.1,
+   "sd": 1.79,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.95,
+     "ecmwf_ifs025": 1.32,
+     "icon_seamless": -0.62,
+     "gem_seamless": 0.48
+    },
+    "rmse": 1.63,
+    "n": 54,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "66\u00b0 or below",
+    "yes_ask": 0.83
+   },
+   "model_favorite": {
+    "bracket": "66\u00b0 or below",
+    "prob": 0.787
+   }
+  },
+  {
+   "city": "Miami (MIA)",
+   "station": "KMIA",
+   "series": "KXHIGHMIA",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 86,
+   "model_center": 84.3,
+   "model_means": {
+    "gfs_seamless": 84.0,
+    "ecmwf_ifs025": 82.5,
+    "icon_seamless": 83.6,
+    "gem_seamless": 87.2,
+    "ensemble_raw": 84.2
+   },
+   "center": 84.7,
+   "sd": 2.35,
+   "observed_high": 86.0,
+   "observed_low": 77.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "85\u00b0 to 86\u00b0",
+    "yes_ask": 0.57
+   },
+   "model_favorite": {
+    "bracket": "85\u00b0 to 86\u00b0",
+    "prob": 0.58
+   }
+  },
+  {
+   "city": "Miami (MIA)",
+   "station": "KMIA",
+   "series": "KXHIGHMIA",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 62,
+   "model_center": 70.9,
+   "model_means": {
+    "gfs_seamless": 68.3,
+    "ecmwf_ifs025": 69.9,
+    "icon_seamless": 70.9,
+    "gem_seamless": 74.4,
+    "ensemble_raw": 69.6
+   },
+   "center": 68.7,
+   "sd": 3.07,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 3.09,
+     "ecmwf_ifs025": 3.08,
+     "icon_seamless": 1.7,
+     "gem_seamless": 1.53
+    },
+    "rmse": 1.51,
+    "n": 56,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "69\u00b0 to 70\u00b0",
+    "yes_ask": 0.32
+   },
+   "model_favorite": {
+    "bracket": "69\u00b0 to 70\u00b0",
+    "prob": 0.246
+   }
+  },
+  {
+   "city": "New York (Central Park)",
+   "station": "KNYC",
+   "series": "KXHIGHNY",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 64,
+   "model_center": 62.5,
+   "model_means": {
+    "gfs_seamless": 62.6,
+    "ecmwf_ifs025": 62.9,
+    "icon_seamless": 61.6,
+    "gem_seamless": 63.0,
+    "ensemble_raw": 61.8
+   },
+   "center": 62.9,
+   "sd": 1.4,
+   "observed_high": 63.0,
+   "observed_low": 59.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "62\u00b0 to 63\u00b0",
+    "yes_ask": 0.59
+   },
+   "model_favorite": {
+    "bracket": "62\u00b0 to 63\u00b0",
+    "prob": 0.604
+   }
+  },
+  {
+   "city": "New York (Central Park)",
+   "station": "KNYC",
+   "series": "KXHIGHNY",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 40,
+   "model_center": 55.4,
+   "model_means": {
+    "gfs_seamless": 56.1,
+    "ecmwf_ifs025": 54.2,
+    "icon_seamless": 53.2,
+    "gem_seamless": 58.1,
+    "ensemble_raw": 52.7
+   },
+   "center": 51.6,
+   "sd": 2.41,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.0,
+     "ecmwf_ifs025": 2.59,
+     "icon_seamless": 1.15,
+     "gem_seamless": 0.57
+    },
+    "rmse": 1.3,
+    "n": 49,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "53\u00b0 to 54\u00b0",
+    "yes_ask": 0.38
+   },
+   "model_favorite": {
+    "bracket": "50\u00b0 or below",
+    "prob": 0.331
+   }
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXHIGHPHIL",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 67,
+   "model_center": 64.7,
+   "model_means": {
+    "gfs_seamless": 66.6,
+    "ecmwf_ifs025": 66.1,
+    "icon_seamless": 65.3,
+    "gem_seamless": 60.9,
+    "ensemble_raw": 65.6
+   },
+   "center": 65.3,
+   "sd": 2.85,
+   "observed_high": 66.2,
+   "observed_low": 62.1,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "67\u00b0 to 68\u00b0",
+    "yes_ask": 0.86
+   },
+   "model_favorite": {
+    "bracket": "65\u00b0 to 66\u00b0",
+    "prob": 0.449
+   }
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXHIGHPHIL",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 39,
+   "model_center": 49.2,
+   "model_means": {
+    "gfs_seamless": 51.6,
+    "ecmwf_ifs025": 47.1,
+    "icon_seamless": 47.0,
+    "gem_seamless": 51.1,
+    "ensemble_raw": 44.8
+   },
+   "center": 46.7,
+   "sd": 2.3,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.78,
+     "ecmwf_ifs025": 2.4,
+     "icon_seamless": 1.69,
+     "gem_seamless": 2.64
+    },
+    "rmse": 1.22,
+    "n": 53,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "47\u00b0 to 48\u00b0",
+    "yes_ask": 0.42
+   },
+   "model_favorite": {
+    "bracket": "47\u00b0 to 48\u00b0",
+    "prob": 0.316
+   }
+  },
+  {
+   "city": "Atlanta",
+   "station": "KATL",
+   "series": "KXHIGHTATL",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 48,
+   "model_center": 63.6,
+   "model_means": {
+    "gfs_seamless": 63.6,
+    "ecmwf_ifs025": 62.8,
+    "icon_seamless": 64.3,
+    "gem_seamless": 63.8,
+    "ensemble_raw": 62.7
+   },
+   "center": 59.7,
+   "sd": 1.4,
+   "observed_high": 64.4,
+   "observed_low": 41.0,
+   "confidence": "low",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "63\u00b0 to 64\u00b0",
+    "yes_ask": 1.0
+   },
+   "model_favorite": {
+    "bracket": "63\u00b0 to 64\u00b0",
+    "prob": 0.986
+   }
+  },
+  {
+   "city": "Atlanta",
+   "station": "KATL",
+   "series": "KXHIGHTATL",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 45,
+   "model_center": 43.5,
+   "model_means": {
+    "gfs_seamless": 42.0,
+    "ecmwf_ifs025": 45.6,
+    "icon_seamless": 45.0,
+    "gem_seamless": 41.5,
+    "ensemble_raw": 42.4
+   },
+   "center": 43.9,
+   "sd": 2.23,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.31,
+     "ecmwf_ifs025": 2.63,
+     "icon_seamless": 2.16,
+     "gem_seamless": 2.38
+    },
+    "rmse": 2.03,
+    "n": 50,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "44\u00b0 to 45\u00b0",
+    "yes_ask": 0.68
+   },
+   "model_favorite": {
+    "bracket": "44\u00b0 to 45\u00b0",
+    "prob": 0.334
+   }
+  },
+  {
+   "city": "Boston (Logan)",
+   "station": "KBOS",
+   "series": "KXHIGHTBOS",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 64,
+   "model_center": 62.1,
+   "model_means": {
+    "gfs_seamless": 60.5,
+    "ecmwf_ifs025": 60.7,
+    "icon_seamless": 65.1,
+    "gem_seamless": 62.3,
+    "ensemble_raw": 61.9
+   },
+   "center": 62.6,
+   "sd": 2.3,
+   "observed_high": 60.8,
+   "observed_low": 51.8,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "62\u00b0 to 63\u00b0",
+    "yes_ask": 0.55
+   },
+   "model_favorite": {
+    "bracket": "62\u00b0 to 63\u00b0",
+    "prob": 0.368
+   }
+  },
+  {
+   "city": "Boston (Logan)",
+   "station": "KBOS",
+   "series": "KXHIGHTBOS",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 51,
+   "model_center": 64.4,
+   "model_means": {
+    "gfs_seamless": 63.6,
+    "ecmwf_ifs025": 63.8,
+    "icon_seamless": 66.5,
+    "gem_seamless": 63.6,
+    "ensemble_raw": 62.4
+   },
+   "center": 61.0,
+   "sd": 1.57,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.63,
+     "ecmwf_ifs025": 2.67,
+     "icon_seamless": 1.36,
+     "gem_seamless": 1.1
+    },
+    "rmse": 1.43,
+    "n": 54,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "63\u00b0 to 64\u00b0",
+    "yes_ask": 0.44
+   },
+   "model_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.456
+   }
+  },
+  {
+   "city": "Dallas (DFW)",
+   "station": "KDFW",
+   "series": "KXHIGHTDAL",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 46,
+   "model_center": 43.9,
+   "model_means": {
+    "gfs_seamless": 45.9,
+    "ecmwf_ifs025": 42.7,
+    "icon_seamless": 44.0,
+    "gem_seamless": 42.9,
+    "ensemble_raw": 44.4
+   },
+   "center": 44.4,
+   "sd": 1.6,
+   "observed_high": 36.0,
+   "observed_low": 28.9,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "46\u00b0 or below",
+    "yes_ask": 0.89
+   },
+   "model_favorite": {
+    "bracket": "46\u00b0 or below",
+    "prob": 0.905
+   }
+  },
+  {
+   "city": "Dallas (DFW)",
+   "station": "KDFW",
+   "series": "KXHIGHTDAL",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 60,
+   "model_center": 61.2,
+   "model_means": {
+    "gfs_seamless": 63.1,
+    "ecmwf_ifs025": 62.2,
+    "icon_seamless": 61.6,
+    "gem_seamless": 58.0,
+    "ensemble_raw": 58.7
+   },
+   "center": 60.9,
+   "sd": 2.53,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 3.11,
+     "ecmwf_ifs025": 3.71,
+     "icon_seamless": 2.67,
+     "gem_seamless": 1.84
+    },
+    "rmse": 1.54,
+    "n": 52,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "yes_ask": 0.62
+   },
+   "model_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.299
+   }
+  },
+  {
+   "city": "Washington (National)",
+   "station": "KDCA",
+   "series": "KXHIGHTDC",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 68,
+   "model_center": 66.3,
+   "model_means": {
+    "gfs_seamless": 67.5,
+    "ecmwf_ifs025": 68.0,
+    "icon_seamless": 66.0,
+    "gem_seamless": 63.6,
+    "ensemble_raw": 67.0
+   },
+   "center": 66.7,
+   "sd": 2.2,
+   "observed_high": 66.2,
+   "observed_low": 60.1,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "yes_ask": 0.84
+   },
+   "model_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "prob": 0.415
+   }
+  },
+  {
+   "city": "Washington (National)",
+   "station": "KDCA",
+   "series": "KXHIGHTDC",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 41,
+   "model_center": 43.8,
+   "model_means": {
+    "gfs_seamless": 44.5,
+    "ecmwf_ifs025": 43.9,
+    "icon_seamless": 43.9,
+    "gem_seamless": 43.0,
+    "ensemble_raw": 40.2
+   },
+   "center": 43.1,
+   "sd": 2.04,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.17,
+     "ecmwf_ifs025": 2.03,
+     "icon_seamless": 1.46,
+     "gem_seamless": 2.33
+    },
+    "rmse": 1.85,
+    "n": 55,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "43\u00b0 to 44\u00b0",
+    "yes_ask": 0.48
+   },
+   "model_favorite": {
+    "bracket": "43\u00b0 to 44\u00b0",
+    "prob": 0.371
+   }
+  },
+  {
+   "city": "Newark",
+   "station": "KEWR",
+   "series": "KXHIGHTEWR",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 66,
+   "model_center": 64.3,
+   "model_means": {
+    "gfs_seamless": 64.8,
+    "ecmwf_ifs025": 64.1,
+    "icon_seamless": 64.3,
+    "gem_seamless": 64.2,
+    "ensemble_raw": 62.8
+   },
+   "center": 64.8,
+   "sd": 1.4,
+   "observed_high": 64.4,
+   "observed_low": 59.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "yes_ask": 0.75
+   },
+   "model_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "prob": 0.546
+   }
+  },
+  {
+   "city": "Newark",
+   "station": "KEWR",
+   "series": "KXHIGHTEWR",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 40,
+   "model_center": 55.9,
+   "model_means": {
+    "gfs_seamless": 58.2,
+    "ecmwf_ifs025": 53.1,
+    "icon_seamless": 54.6,
+    "gem_seamless": 57.6,
+    "ensemble_raw": 51.7
+   },
+   "center": 51.9,
+   "sd": 2.55,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 3.11,
+     "ecmwf_ifs025": 3.41,
+     "icon_seamless": 2.35,
+     "gem_seamless": 1.28
+    },
+    "rmse": 1.23,
+    "n": 55,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "53\u00b0 to 54\u00b0",
+    "yes_ask": 0.41
+   },
+   "model_favorite": {
+    "bracket": "51\u00b0 to 52\u00b0",
+    "prob": 0.301
+   }
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXHIGHTHOU",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 50,
+   "model_center": 49.0,
+   "model_means": {
+    "gfs_seamless": 49.4,
+    "ecmwf_ifs025": 48.4,
+    "icon_seamless": 50.0,
+    "gem_seamless": 48.4,
+    "ensemble_raw": 48.8
+   },
+   "center": 49.3,
+   "sd": 1.4,
+   "observed_high": 44.6,
+   "observed_low": 37.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "51\u00b0 to 52\u00b0",
+    "yes_ask": 0.79
+   },
+   "model_favorite": {
+    "bracket": "49\u00b0 to 50\u00b0",
+    "prob": 0.52
+   }
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXHIGHTHOU",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 61,
+   "model_center": 60.7,
+   "model_means": {
+    "gfs_seamless": 61.1,
+    "ecmwf_ifs025": 59.5,
+    "icon_seamless": 62.0,
+    "gem_seamless": 60.2,
+    "ensemble_raw": 59.6
+   },
+   "center": 60.8,
+   "sd": 2.11,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 1.1,
+     "ecmwf_ifs025": 2.62,
+     "icon_seamless": 1.85,
+     "gem_seamless": 1.57
+    },
+    "rmse": 1.92,
+    "n": 49,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "yes_ask": 0.65
+   },
+   "model_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.344
+   }
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXHIGHTLV",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 48,
+   "model_center": 46.9,
+   "model_means": {
+    "gfs_seamless": 48.6,
+    "ecmwf_ifs025": 47.5,
+    "icon_seamless": 46.9,
+    "gem_seamless": 44.5,
+    "ensemble_raw": 44.2
+   },
+   "center": 47.2,
+   "sd": 2.05,
+   "observed_high": 37.4,
+   "observed_low": 30.0,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "46\u00b0 to 47\u00b0",
+    "yes_ask": 0.58
+   },
+   "model_favorite": {
+    "bracket": "46\u00b0 to 47\u00b0",
+    "prob": 0.357
+   }
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXHIGHTLV",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 53,
+   "model_center": 54.6,
+   "model_means": {
+    "gfs_seamless": 55.5,
+    "ecmwf_ifs025": 59.3,
+    "icon_seamless": 56.2,
+    "gem_seamless": 47.4,
+    "ensemble_raw": 49.2
+   },
+   "center": 54.2,
+   "sd": 5.98,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -0.91,
+     "ecmwf_ifs025": 1.72,
+     "icon_seamless": 1.42,
+     "gem_seamless": 2.96
+    },
+    "rmse": 1.18,
+    "n": 52,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "52\u00b0 to 53\u00b0",
+    "yes_ask": 0.4
+   },
+   "model_favorite": {
+    "bracket": "58\u00b0 or above",
+    "prob": 0.29
+   }
+  },
+  {
+   "city": "Minneapolis",
+   "station": "KMSP",
+   "series": "KXHIGHTMIN",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 17,
+   "model_center": 15.9,
+   "model_means": {
+    "gfs_seamless": 16.9,
+    "ecmwf_ifs025": 15.8,
+    "icon_seamless": 15.2,
+    "gem_seamless": 15.7,
+    "ensemble_raw": 15.6
+   },
+   "center": 16.2,
+   "sd": 1.4,
+   "observed_high": 15.8,
+   "observed_low": 12.2,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "16\u00b0 or below",
+    "yes_ask": 0.65
+   },
+   "model_favorite": {
+    "bracket": "16\u00b0 or below",
+    "prob": 0.538
+   }
+  },
+  {
+   "city": "Minneapolis",
+   "station": "KMSP",
+   "series": "KXHIGHTMIN",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 33,
+   "model_center": 31.9,
+   "model_means": {
+    "gfs_seamless": 33.0,
+    "ecmwf_ifs025": 34.8,
+    "icon_seamless": 33.2,
+    "gem_seamless": 26.5,
+    "ensemble_raw": 31.1
+   },
+   "center": 32.1,
+   "sd": 4.15,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.6,
+     "ecmwf_ifs025": 2.17,
+     "icon_seamless": 1.98,
+     "gem_seamless": 1.57
+    },
+    "rmse": 1.93,
+    "n": 52,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.4
+   },
+   "model_favorite": {
+    "bracket": "30\u00b0 or below",
+    "prob": 0.346
+   }
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXHIGHTNOLA",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 48,
+   "model_center": 48.8,
+   "model_means": {
+    "gfs_seamless": 47.3,
+    "ecmwf_ifs025": 49.9,
+    "icon_seamless": 49.6,
+    "gem_seamless": 48.5,
+    "ensemble_raw": 48.2
+   },
+   "center": 48.6,
+   "sd": 1.4,
+   "observed_high": 48.2,
+   "observed_low": 42.8,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "50\u00b0 to 51\u00b0",
+    "yes_ask": 0.63
+   },
+   "model_favorite": {
+    "bracket": "48\u00b0 to 49\u00b0",
+    "prob": 0.56
+   }
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXHIGHTNOLA",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 53,
+   "model_center": 51.4,
+   "model_means": {
+    "gfs_seamless": 50.1,
+    "ecmwf_ifs025": 52.4,
+    "icon_seamless": 52.4,
+    "gem_seamless": 50.8,
+    "ensemble_raw": 50.6
+   },
+   "center": 51.8,
+   "sd": 1.65,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.9,
+     "ecmwf_ifs025": 2.5,
+     "icon_seamless": 1.77,
+     "gem_seamless": 1.82
+    },
+    "rmse": 1.5,
+    "n": 53,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "53\u00b0 to 54\u00b0",
+    "yes_ask": 0.53
+   },
+   "model_favorite": {
+    "bracket": "51\u00b0 to 52\u00b0",
+    "prob": 0.448
+   }
+  },
+  {
+   "city": "Oklahoma City",
+   "station": "KOKC",
+   "series": "KXHIGHTOKC",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 42,
+   "model_center": 39.8,
+   "model_means": {
+    "gfs_seamless": 41.2,
+    "ecmwf_ifs025": 39.6,
+    "icon_seamless": 39.2,
+    "gem_seamless": 39.3,
+    "ensemble_raw": 40.4
+   },
+   "center": 40.4,
+   "sd": 1.4,
+   "observed_high": 32.0,
+   "observed_low": 19.4,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "42\u00b0 to 43\u00b0",
+    "yes_ask": 0.56
+   },
+   "model_favorite": {
+    "bracket": "41\u00b0 or below",
+    "prob": 0.79
+   }
+  },
+  {
+   "city": "Oklahoma City",
+   "station": "KOKC",
+   "series": "KXHIGHTOKC",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 55,
+   "model_center": 54.3,
+   "model_means": {
+    "gfs_seamless": 57.9,
+    "ecmwf_ifs025": 54.0,
+    "icon_seamless": 55.4,
+    "gem_seamless": 50.0,
+    "ensemble_raw": 52.5
+   },
+   "center": 54.5,
+   "sd": 3.96,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 1.62,
+     "ecmwf_ifs025": 2.22,
+     "icon_seamless": 1.44,
+     "gem_seamless": 0.59
+    },
+    "rmse": 1.9,
+    "n": 51,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "55\u00b0 to 56\u00b0",
+    "yes_ask": 0.53
+   },
+   "model_favorite": {
+    "bracket": "52\u00b0 or below",
+    "prob": 0.306
+   }
+  },
+  {
+   "city": "Orlando",
+   "station": "KMCO",
+   "series": "KXHIGHTORL",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 81,
+   "model_center": 81.6,
+   "model_means": {
+    "gfs_seamless": 80.2,
+    "ecmwf_ifs025": 79.7,
+    "icon_seamless": 82.6,
+    "gem_seamless": 84.0,
+    "ensemble_raw": 80.4
+   },
+   "center": 81.5,
+   "sd": 2.15,
+   "observed_high": 80.6,
+   "observed_low": 73.4,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "85\u00b0 or above",
+    "yes_ask": 0.91
+   },
+   "model_favorite": {
+    "bracket": "81\u00b0 to 82\u00b0",
+    "prob": 0.437
+   }
+  },
+  {
+   "city": "Orlando",
+   "station": "KMCO",
+   "series": "KXHIGHTORL",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 50,
+   "model_center": 52.5,
+   "model_means": {
+    "gfs_seamless": 52.4,
+    "ecmwf_ifs025": 51.7,
+    "icon_seamless": 52.7,
+    "gem_seamless": 53.1,
+    "ensemble_raw": 52.8
+   },
+   "center": 51.9,
+   "sd": 2.0,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "54\u00b0 to 55\u00b0",
+    "yes_ask": 0.63
+   },
+   "model_favorite": {
+    "bracket": "52\u00b0 to 53\u00b0",
+    "prob": 0.365
+   }
+  },
+  {
+   "city": "Phoenix",
+   "station": "KPHX",
+   "series": "KXHIGHTPHX",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 57,
+   "model_center": 54.9,
+   "model_means": {
+    "gfs_seamless": 56.1,
+    "ecmwf_ifs025": 55.0,
+    "icon_seamless": 55.0,
+    "gem_seamless": 53.6,
+    "ensemble_raw": 53.1
+   },
+   "center": 55.4,
+   "sd": 1.4,
+   "observed_high": 44.6,
+   "observed_low": 35.6,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "57\u00b0 to 58\u00b0",
+    "yes_ask": 0.64
+   },
+   "model_favorite": {
+    "bracket": "55\u00b0 to 56\u00b0",
+    "prob": 0.525
+   }
+  },
+  {
+   "city": "Phoenix",
+   "station": "KPHX",
+   "series": "KXHIGHTPHX",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 64,
+   "model_center": 64.6,
+   "model_means": {
+    "gfs_seamless": 66.7,
+    "ecmwf_ifs025": 66.3,
+    "icon_seamless": 64.2,
+    "gem_seamless": 61.2,
+    "ensemble_raw": 59.2
+   },
+   "center": 64.5,
+   "sd": 2.72,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.48,
+     "ecmwf_ifs025": 3.03,
+     "icon_seamless": 2.75,
+     "gem_seamless": 2.75
+    },
+    "rmse": 1.5,
+    "n": 56,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "yes_ask": 0.53
+   },
+   "model_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "prob": 0.287
+   }
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXHIGHTSAN",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 66,
+   "model_center": 65.2,
+   "model_means": {
+    "gfs_seamless": 64.2,
+    "ecmwf_ifs025": 67.2,
+    "icon_seamless": 66.2,
+    "gem_seamless": 63.0,
+    "ensemble_raw": 65.7
+   },
+   "center": 65.4,
+   "sd": 2.1,
+   "observed_high": 53.6,
+   "observed_low": 37.4,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "yes_ask": 0.64
+   },
+   "model_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "prob": 0.339
+   }
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXHIGHTSAN",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 67,
+   "model_center": 65.6,
+   "model_means": {
+    "gfs_seamless": 66.1,
+    "ecmwf_ifs025": 65.0,
+    "icon_seamless": 65.7,
+    "gem_seamless": 65.5,
+    "ensemble_raw": 64.9
+   },
+   "center": 65.9,
+   "sd": 2.07,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.99,
+     "ecmwf_ifs025": -0.75,
+     "icon_seamless": 0.59,
+     "gem_seamless": 1.39
+    },
+    "rmse": 1.88,
+    "n": 53,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "64\u00b0 to 65\u00b0",
+    "yes_ask": 0.6
+   },
+   "model_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "prob": 0.359
+   }
+  },
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXHIGHTSATX",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 56,
+   "model_center": 55.4,
+   "model_means": {
+    "gfs_seamless": 55.2,
+    "ecmwf_ifs025": 54.7,
+    "icon_seamless": 55.5,
+    "gem_seamless": 56.3,
+    "ensemble_raw": 54.6
+   },
+   "center": 55.6,
+   "sd": 1.4,
+   "observed_high": 44.6,
+   "observed_low": 28.4,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "55\u00b0 to 56\u00b0",
+    "yes_ask": 0.68
+   },
+   "model_favorite": {
+    "bracket": "55\u00b0 to 56\u00b0",
+    "prob": 0.524
+   }
+  },
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXHIGHTSATX",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 61,
+   "model_center": 60.5,
+   "model_means": {
+    "gfs_seamless": 62.0,
+    "ecmwf_ifs025": 59.9,
+    "icon_seamless": 61.1,
+    "gem_seamless": 59.0,
+    "ensemble_raw": 59.4
+   },
+   "center": 60.6,
+   "sd": 1.89,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.52,
+     "ecmwf_ifs025": 2.46,
+     "icon_seamless": 1.97,
+     "gem_seamless": 1.03
+    },
+    "rmse": 1.72,
+    "n": 47,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "63\u00b0 to 64\u00b0",
+    "yes_ask": 0.53
+   },
+   "model_favorite": {
+    "bracket": "61\u00b0 to 62\u00b0",
+    "prob": 0.365
+   }
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 46,
+   "model_center": 45.9,
+   "model_means": {
+    "gfs_seamless": 45.7,
+    "ecmwf_ifs025": 45.4,
+    "icon_seamless": 47.1,
+    "gem_seamless": 45.3,
+    "ensemble_raw": 44.7
+   },
+   "center": 45.9,
+   "sd": 1.4,
+   "observed_high": 48.0,
+   "observed_low": 42.8,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "48\u00b0 to 49\u00b0",
+    "yes_ask": 0.98
+   },
+   "model_favorite": {
+    "bracket": "46\u00b0 to 47\u00b0",
+    "prob": 0.62
+   }
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXHIGHTSEA",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 47,
+   "model_center": 48.8,
+   "model_means": {
+    "gfs_seamless": 46.5,
+    "ecmwf_ifs025": 50.2,
+    "icon_seamless": 49.2,
+    "gem_seamless": 49.1,
+    "ensemble_raw": 46.4
+   },
+   "center": 48.3,
+   "sd": 1.85,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.27,
+     "ecmwf_ifs025": 1.57,
+     "icon_seamless": 1.11,
+     "gem_seamless": 1.55
+    },
+    "rmse": 1.64,
+    "n": 53,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "49\u00b0 to 50\u00b0",
+    "yes_ask": 0.6
+   },
+   "model_favorite": {
+    "bracket": "47\u00b0 to 48\u00b0",
+    "prob": 0.377
+   }
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXHIGHTSFO",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 59,
+   "model_center": 57.9,
+   "model_means": {
+    "gfs_seamless": 57.1,
+    "ecmwf_ifs025": 58.9,
+    "icon_seamless": 56.5,
+    "gem_seamless": 59.2,
+    "ensemble_raw": 58.2
+   },
+   "center": 58.2,
+   "sd": 1.4,
+   "observed_high": 46.9,
+   "observed_low": 42.8,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "58\u00b0 to 59\u00b0",
+    "yes_ask": 0.52
+   },
+   "model_favorite": {
+    "bracket": "58\u00b0 to 59\u00b0",
+    "prob": 0.514
+   }
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXHIGHTSFO",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 59,
+   "model_center": 59.2,
+   "model_means": {
+    "gfs_seamless": 58.2,
+    "ecmwf_ifs025": 59.9,
+    "icon_seamless": 60.3,
+    "gem_seamless": 58.2,
+    "ensemble_raw": 59.5
+   },
+   "center": 59.1,
+   "sd": 1.54,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 1.34,
+     "ecmwf_ifs025": 1.15,
+     "icon_seamless": 1.17,
+     "gem_seamless": 2.1
+    },
+    "rmse": 1.4,
+    "n": 54,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "59\u00b0 to 60\u00b0",
+    "yes_ask": 0.48
+   },
+   "model_favorite": {
+    "bracket": "59\u00b0 to 60\u00b0",
+    "prob": 0.472
+   }
+  },
+  {
+   "city": "Trenton",
+   "station": "KTTN",
+   "series": "KXHIGHTTTN",
+   "date": "2026-12-24",
+   "kind": "high",
+   "lead_days": 0,
+   "nws": 67,
+   "model_center": 65.2,
+   "model_means": {
+    "gfs_seamless": 65.9,
+    "ecmwf_ifs025": 63.8,
+    "icon_seamless": 65.6,
+    "gem_seamless": 65.3,
+    "ensemble_raw": 64.3
+   },
+   "center": 65.6,
+   "sd": 1.4,
+   "observed_high": 64.9,
+   "observed_low": 62.1,
+   "confidence": "medium",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "yes_ask": 0.76
+   },
+   "model_favorite": {
+    "bracket": "66\u00b0 to 67\u00b0",
+    "prob": 0.474
+   }
+  },
+  {
+   "city": "Trenton",
+   "station": "KTTN",
+   "series": "KXHIGHTTTN",
+   "date": "2026-12-25",
+   "kind": "high",
+   "lead_days": 1,
+   "nws": 37,
+   "model_center": 48.8,
+   "model_means": {
+    "gfs_seamless": 51.7,
+    "ecmwf_ifs025": 46.9,
+    "icon_seamless": 46.6,
+    "gem_seamless": 49.9,
+    "ensemble_raw": 45.9
+   },
+   "center": 45.8,
+   "sd": 2.56,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.49,
+     "ecmwf_ifs025": 2.51,
+     "icon_seamless": 1.28,
+     "gem_seamless": 0.91
+    },
+    "rmse": 1.5,
+    "n": 54,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "49\u00b0 to 50\u00b0",
+    "yes_ask": 0.37
+   },
+   "model_favorite": {
+    "bracket": "45\u00b0 to 46\u00b0",
+    "prob": 0.302
+   }
+  },
+  {
+   "city": "Atlanta",
+   "station": "KATL",
+   "series": "KXLOWTATL",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 26,
+   "model_center": 28.0,
+   "model_means": {
+    "gfs_seamless": 31.1,
+    "ecmwf_ifs025": 28.0,
+    "icon_seamless": 26.2,
+    "gem_seamless": 26.7,
+    "ensemble_raw": 26.1
+   },
+   "center": 27.5,
+   "sd": 2.45,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.77,
+     "ecmwf_ifs025": 0.48,
+     "icon_seamless": -0.32,
+     "gem_seamless": 2.1
+    },
+    "rmse": 1.26,
+    "n": 49,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "26\u00b0 to 27\u00b0",
+    "yes_ask": 0.47
+   },
+   "model_favorite": {
+    "bracket": "26\u00b0 to 27\u00b0",
+    "prob": 0.294
+   }
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXLOWTAUS",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 23,
+   "model_center": 26.9,
+   "model_means": {
+    "gfs_seamless": 27.6,
+    "ecmwf_ifs025": 29.1,
+    "icon_seamless": 27.5,
+    "gem_seamless": 23.5,
+    "ensemble_raw": 32.7
+   },
+   "center": 25.9,
+   "sd": 2.8,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -3.64,
+     "ecmwf_ifs025": -5.31,
+     "icon_seamless": -4.17,
+     "gem_seamless": -1.02
+    },
+    "rmse": 2.05,
+    "n": 41,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "21\u00b0 or below",
+    "yes_ask": 0.42
+   },
+   "model_favorite": {
+    "bracket": "26\u00b0 to 27\u00b0",
+    "prob": 0.273
+   }
+  },
+  {
+   "city": "Boston (Logan)",
+   "station": "KBOS",
+   "series": "KXLOWTBOS",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 43,
+   "model_center": 34.6,
+   "model_means": {
+    "gfs_seamless": 35.3,
+    "ecmwf_ifs025": 34.0,
+    "icon_seamless": 34.7,
+    "gem_seamless": 34.2,
+    "ensemble_raw": 32.8
+   },
+   "center": 36.7,
+   "sd": 1.87,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.74,
+     "ecmwf_ifs025": 1.0,
+     "icon_seamless": 1.16,
+     "gem_seamless": 2.51
+    },
+    "rmse": 1.7,
+    "n": 44,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.46
+   },
+   "model_favorite": {
+    "bracket": "37\u00b0 to 38\u00b0",
+    "prob": 0.372
+   }
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXLOWTCHI",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 22,
+   "model_center": 19.3,
+   "model_means": {
+    "gfs_seamless": 17.3,
+    "ecmwf_ifs025": 20.4,
+    "icon_seamless": 18.8,
+    "gem_seamless": 20.7,
+    "ensemble_raw": 19.4
+   },
+   "center": 20.0,
+   "sd": 1.71,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.13,
+     "ecmwf_ifs025": 0.17,
+     "icon_seamless": -0.88,
+     "gem_seamless": 2.2
+    },
+    "rmse": 1.55,
+    "n": 46,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "20\u00b0 to 21\u00b0",
+    "yes_ask": 0.55
+   },
+   "model_favorite": {
+    "bracket": "20\u00b0 to 21\u00b0",
+    "prob": 0.424
+   }
+  },
+  {
+   "city": "Dallas (DFW)",
+   "station": "KDFW",
+   "series": "KXLOWTDAL",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 29,
+   "model_center": 33.1,
+   "model_means": {
+    "gfs_seamless": 32.2,
+    "ecmwf_ifs025": 32.9,
+    "icon_seamless": 34.0,
+    "gem_seamless": 33.4,
+    "ensemble_raw": 35.2
+   },
+   "center": 32.1,
+   "sd": 1.81,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.39,
+     "ecmwf_ifs025": -3.3,
+     "icon_seamless": -1.39,
+     "gem_seamless": 3.62
+    },
+    "rmse": 1.65,
+    "n": 48,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "30\u00b0 to 31\u00b0",
+    "yes_ask": 0.46
+   },
+   "model_favorite": {
+    "bracket": "32\u00b0 to 33\u00b0",
+    "prob": 0.409
+   }
+  },
+  {
+   "city": "Washington (National)",
+   "station": "KDCA",
+   "series": "KXLOWTDC",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 32,
+   "model_center": 32.4,
+   "model_means": {
+    "gfs_seamless": 34.9,
+    "ecmwf_ifs025": 31.7,
+    "icon_seamless": 32.5,
+    "gem_seamless": 30.5,
+    "ensemble_raw": 30.1
+   },
+   "center": 32.3,
+   "sd": 2.19,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 3.07,
+     "ecmwf_ifs025": 1.0,
+     "icon_seamless": -0.74,
+     "gem_seamless": 0.99
+    },
+    "rmse": 1.0,
+    "n": 38,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "32\u00b0 to 33\u00b0",
+    "yes_ask": 0.42
+   },
+   "model_favorite": {
+    "bracket": "32\u00b0 to 33\u00b0",
+    "prob": 0.35
+   }
+  },
+  {
+   "city": "Denver (DEN)",
+   "station": "KDEN",
+   "series": "KXLOWTDEN",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 25,
+   "model_center": 27.2,
+   "model_means": {
+    "gfs_seamless": 25.2,
+    "ecmwf_ifs025": 27.0,
+    "icon_seamless": 28.0,
+    "gem_seamless": 28.6,
+    "ensemble_raw": 27.3
+   },
+   "center": 26.6,
+   "sd": 2.73,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.07,
+     "ecmwf_ifs025": -3.5,
+     "icon_seamless": -2.23,
+     "gem_seamless": 3.1
+    },
+    "rmse": 2.48,
+    "n": 44,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "29\u00b0 or above",
+    "yes_ask": 0.58
+   },
+   "model_favorite": {
+    "bracket": "27\u00b0 to 28\u00b0",
+    "prob": 0.273
+   }
+  },
+  {
+   "city": "Newark",
+   "station": "KEWR",
+   "series": "KXLOWTEWR",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 38,
+   "model_center": 33.1,
+   "model_means": {
+    "gfs_seamless": 34.9,
+    "ecmwf_ifs025": 32.5,
+    "icon_seamless": 32.4,
+    "gem_seamless": 32.6,
+    "ensemble_raw": 32.5
+   },
+   "center": 34.3,
+   "sd": 1.94,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.71,
+     "ecmwf_ifs025": -0.13,
+     "icon_seamless": -0.46,
+     "gem_seamless": 1.6
+    },
+    "rmse": 1.76,
+    "n": 45,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.51
+   },
+   "model_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "prob": 0.363
+   }
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXLOWTHOU",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 30,
+   "model_center": 33.3,
+   "model_means": {
+    "gfs_seamless": 32.9,
+    "ecmwf_ifs025": 35.4,
+    "icon_seamless": 36.5,
+    "gem_seamless": 28.3,
+    "ensemble_raw": 35.5
+   },
+   "center": 32.5,
+   "sd": 4.12,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.73,
+     "ecmwf_ifs025": -1.14,
+     "icon_seamless": -0.75,
+     "gem_seamless": 2.8
+    },
+    "rmse": 1.54,
+    "n": 51,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.54
+   },
+   "model_favorite": {
+    "bracket": "35\u00b0 or above",
+    "prob": 0.311
+   }
+  },
+  {
+   "city": "Los Angeles (LAX)",
+   "station": "KLAX",
+   "series": "KXLOWTLAX",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 46,
+   "model_center": 42.9,
+   "model_means": {
+    "gfs_seamless": 44.5,
+    "ecmwf_ifs025": 42.2,
+    "icon_seamless": 44.0,
+    "gem_seamless": 41.0,
+    "ensemble_raw": 45.2
+   },
+   "center": 43.7,
+   "sd": 2.27,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.38,
+     "ecmwf_ifs025": 3.31,
+     "icon_seamless": 2.29,
+     "gem_seamless": 12.04
+    },
+    "rmse": 2.06,
+    "n": 50,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "44\u00b0 to 45\u00b0",
+    "yes_ask": 0.44
+   },
+   "model_favorite": {
+    "bracket": "44\u00b0 to 45\u00b0",
+    "prob": 0.322
+   }
+  },
+  {
+   "city": "Las Vegas",
+   "station": "KLAS",
+   "series": "KXLOWTLV",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 33,
+   "model_center": 31.6,
+   "model_means": {
+    "gfs_seamless": 33.5,
+    "ecmwf_ifs025": 33.0,
+    "icon_seamless": 31.6,
+    "gem_seamless": 28.1,
+    "ensemble_raw": 30.0
+   },
+   "center": 31.9,
+   "sd": 2.74,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.05,
+     "ecmwf_ifs025": -1.23,
+     "icon_seamless": -0.08,
+     "gem_seamless": 13.07
+    },
+    "rmse": 1.6,
+    "n": 45,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "31\u00b0 to 32\u00b0",
+    "yes_ask": 0.49
+   },
+   "model_favorite": {
+    "bracket": "31\u00b0 to 32\u00b0",
+    "prob": 0.282
+   }
+  },
+  {
+   "city": "Miami (MIA)",
+   "station": "KMIA",
+   "series": "KXLOWTMIA",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 56,
+   "model_center": 52.2,
+   "model_means": {
+    "gfs_seamless": 48.0,
+    "ecmwf_ifs025": 54.0,
+    "icon_seamless": 54.2,
+    "gem_seamless": 52.8,
+    "ensemble_raw": 54.0
+   },
+   "center": 53.2,
+   "sd": 3.1,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.17,
+     "ecmwf_ifs025": 0.43,
+     "icon_seamless": 0.47,
+     "gem_seamless": 2.3
+    },
+    "rmse": 1.57,
+    "n": 45,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "53\u00b0 to 54\u00b0",
+    "yes_ask": 0.41
+   },
+   "model_favorite": {
+    "bracket": "53\u00b0 to 54\u00b0",
+    "prob": 0.252
+   }
+  },
+  {
+   "city": "Minneapolis",
+   "station": "KMSP",
+   "series": "KXLOWTMIN",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 8,
+   "model_center": 6.0,
+   "model_means": {
+    "gfs_seamless": 6.8,
+    "ecmwf_ifs025": 6.8,
+    "icon_seamless": 6.3,
+    "gem_seamless": 4.1,
+    "ensemble_raw": 6.9
+   },
+   "center": 6.5,
+   "sd": 1.74,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -0.75,
+     "ecmwf_ifs025": -1.0,
+     "icon_seamless": -1.26,
+     "gem_seamless": 2.1
+    },
+    "rmse": 1.58,
+    "n": 40,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "7\u00b0 to 8\u00b0",
+    "yes_ask": 0.44
+   },
+   "model_favorite": {
+    "bracket": "7\u00b0 to 8\u00b0",
+    "prob": 0.377
+   }
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXLOWTNOLA",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 33,
+   "model_center": 32.7,
+   "model_means": {
+    "gfs_seamless": 33.2,
+    "ecmwf_ifs025": 36.8,
+    "icon_seamless": 31.4,
+    "gem_seamless": 29.4,
+    "ensemble_raw": 34.3
+   },
+   "center": 32.8,
+   "sd": 3.71,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -0.12,
+     "ecmwf_ifs025": -3.66,
+     "icon_seamless": -1.73,
+     "gem_seamless": 1.52
+    },
+    "rmse": 1.67,
+    "n": 45,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "31\u00b0 to 32\u00b0",
+    "yes_ask": 0.41
+   },
+   "model_favorite": {
+    "bracket": "35\u00b0 or above",
+    "prob": 0.321
+   }
+  },
+  {
+   "city": "New York (Central Park)",
+   "station": "KNYC",
+   "series": "KXLOWTNYC",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 40,
+   "model_center": 35.5,
+   "model_means": {
+    "gfs_seamless": 37.0,
+    "ecmwf_ifs025": 35.4,
+    "icon_seamless": 34.6,
+    "gem_seamless": 34.9,
+    "ensemble_raw": 32.0
+   },
+   "center": 36.6,
+   "sd": 2.66,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 5.12,
+     "ecmwf_ifs025": 2.84,
+     "icon_seamless": 0.34,
+     "gem_seamless": 4.03
+    },
+    "rmse": 2.42,
+    "n": 50,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.52
+   },
+   "model_favorite": {
+    "bracket": "37\u00b0 to 38\u00b0",
+    "prob": 0.278
+   }
+  },
+  {
+   "city": "Oklahoma City",
+   "station": "KOKC",
+   "series": "KXLOWTOKC",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 25,
+   "model_center": 25.5,
+   "model_means": {
+    "gfs_seamless": 26.2,
+    "ecmwf_ifs025": 28.1,
+    "icon_seamless": 26.7,
+    "gem_seamless": 20.9,
+    "ensemble_raw": 31.1
+   },
+   "center": 25.4,
+   "sd": 3.63,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -1.92,
+     "ecmwf_ifs025": -4.47,
+     "icon_seamless": -2.07,
+     "gem_seamless": 0.58
+    },
+    "rmse": 2.11,
+    "n": 53,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "25\u00b0 to 26\u00b0",
+    "yes_ask": 0.39
+   },
+   "model_favorite": {
+    "bracket": "25\u00b0 to 26\u00b0",
+    "prob": 0.217
+   }
+  },
+  {
+   "city": "Orlando",
+   "station": "KMCO",
+   "series": "KXLOWTORL",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 44,
+   "model_center": 40.6,
+   "model_means": {
+    "gfs_seamless": 39.3,
+    "ecmwf_ifs025": 43.1,
+    "icon_seamless": 42.6,
+    "gem_seamless": 37.5,
+    "ensemble_raw": 42.1
+   },
+   "center": 41.5,
+   "sd": 2.8,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": null,
+   "market_favorite": {
+    "bracket": "42\u00b0 to 43\u00b0",
+    "yes_ask": 0.6
+   },
+   "model_favorite": {
+    "bracket": "40\u00b0 to 41\u00b0",
+    "prob": 0.263
+   }
+  },
+  {
+   "city": "Philadelphia",
+   "station": "KPHL",
+   "series": "KXLOWTPHIL",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 36,
+   "model_center": 33.8,
+   "model_means": {
+    "gfs_seamless": 34.8,
+    "ecmwf_ifs025": 33.6,
+    "icon_seamless": 33.8,
+    "gem_seamless": 33.2,
+    "ensemble_raw": 31.3
+   },
+   "center": 34.4,
+   "sd": 1.41,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 2.79,
+     "ecmwf_ifs025": 0.78,
+     "icon_seamless": -0.41,
+     "gem_seamless": -0.34
+    },
+    "rmse": 1.28,
+    "n": 35,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "33\u00b0 to 34\u00b0",
+    "yes_ask": 0.52
+   },
+   "model_favorite": {
+    "bracket": "35\u00b0 or above",
+    "prob": 0.464
+   }
+  },
+  {
+   "city": "Phoenix",
+   "station": "KPHX",
+   "series": "KXLOWTPHX",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 34,
+   "model_center": 34.1,
+   "model_means": {
+    "gfs_seamless": 34.4,
+    "ecmwf_ifs025": 35.7,
+    "icon_seamless": 36.5,
+    "gem_seamless": 29.8,
+    "ensemble_raw": 33.1
+   },
+   "center": 34.1,
+   "sd": 3.32,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 3.38,
+     "ecmwf_ifs025": 0.78,
+     "icon_seamless": 1.59,
+     "gem_seamless": 12.74
+    },
+    "rmse": 2.0,
+    "n": 25,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "37\u00b0 or above",
+    "yes_ask": 0.73
+   },
+   "model_favorite": {
+    "bracket": "37\u00b0 or above",
+    "prob": 0.233
+   }
+  },
+  {
+   "city": "San Diego",
+   "station": "KSAN",
+   "series": "KXLOWTSAN",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 42,
+   "model_center": 42.0,
+   "model_means": {
+    "gfs_seamless": 42.0,
+    "ecmwf_ifs025": 44.7,
+    "icon_seamless": 39.8,
+    "gem_seamless": 41.6,
+    "ensemble_raw": 44.1
+   },
+   "center": 42.0,
+   "sd": 2.46,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -2.13,
+     "ecmwf_ifs025": -1.17,
+     "icon_seamless": 2.0,
+     "gem_seamless": 4.27
+    },
+    "rmse": 2.17,
+    "n": 43,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "39\u00b0 to 40\u00b0",
+    "yes_ask": 0.49
+   },
+   "model_favorite": {
+    "bracket": "41\u00b0 to 42\u00b0",
+    "prob": 0.309
+   }
+  },
+  {
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXLOWTSATX",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 28,
+   "model_center": 30.4,
+   "model_means": {
+    "gfs_seamless": 30.7,
+    "ecmwf_ifs025": 29.7,
+    "icon_seamless": 33.7,
+    "gem_seamless": 27.5,
+    "ensemble_raw": 33.5
+   },
+   "center": 29.8,
+   "sd": 3.08,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "medium",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -0.79,
+     "ecmwf_ifs025": -3.54,
+     "icon_seamless": -2.04,
+     "gem_seamless": -0.3
+    },
+    "rmse": 1.99,
+    "n": 49,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "26\u00b0 to 27\u00b0",
+    "yes_ask": 0.43
+   },
+   "model_favorite": {
+    "bracket": "32\u00b0 or above",
+    "prob": 0.289
+   }
+  },
+  {
+   "city": "Seattle (Sea-Tac)",
+   "station": "KSEA",
+   "series": "KXLOWTSEA",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 40,
+   "model_center": 36.5,
+   "model_means": {
+    "gfs_seamless": 37.0,
+    "ecmwf_ifs025": 39.1,
+    "icon_seamless": 36.1,
+    "gem_seamless": 33.9,
+    "ensemble_raw": 38.5
+   },
+   "center": 37.4,
+   "sd": 2.61,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 0.88,
+     "ecmwf_ifs025": 0.1,
+     "icon_seamless": -2.28,
+     "gem_seamless": 0.58
+    },
+    "rmse": 1.68,
+    "n": 45,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "38\u00b0 to 39\u00b0",
+    "yes_ask": 0.55
+   },
+   "model_favorite": {
+    "bracket": "36\u00b0 to 37\u00b0",
+    "prob": 0.282
+   }
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXLOWTSFO",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 49,
+   "model_center": 50.3,
+   "model_means": {
+    "gfs_seamless": 51.5,
+    "ecmwf_ifs025": 49.7,
+    "icon_seamless": 49.2,
+    "gem_seamless": 50.9,
+    "ensemble_raw": 52.4
+   },
+   "center": 50.0,
+   "sd": 1.68,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "high",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": 1.01,
+     "ecmwf_ifs025": -0.55,
+     "icon_seamless": -0.44,
+     "gem_seamless": 2.08
+    },
+    "rmse": 1.53,
+    "n": 56,
+    "resid_mean": -0.0
+   },
+   "market_favorite": {
+    "bracket": "49\u00b0 to 50\u00b0",
+    "yes_ask": 0.57
+   },
+   "model_favorite": {
+    "bracket": "49\u00b0 to 50\u00b0",
+    "prob": 0.432
+   }
+  },
+  {
+   "city": "Trenton",
+   "station": "KTTN",
+   "series": "KXLOWTTTN",
+   "date": "2026-12-25",
+   "kind": "low",
+   "lead_days": 1,
+   "nws": 34,
+   "model_center": 29.3,
+   "model_means": {
+    "gfs_seamless": 30.3,
+    "ecmwf_ifs025": 29.1,
+    "icon_seamless": 30.0,
+    "gem_seamless": 27.9,
+    "ensemble_raw": 30.9
+   },
+   "center": 30.5,
+   "sd": 2.29,
+   "observed_high": null,
+   "observed_low": null,
+   "confidence": "low",
+   "calibration": {
+    "bias": {
+     "gfs_seamless": -1.36,
+     "ecmwf_ifs025": -3.06,
+     "icon_seamless": -1.41,
+     "gem_seamless": 0.0
+    },
+    "rmse": 2.08,
+    "n": 41,
+    "resid_mean": 0.0
+   },
+   "market_favorite": {
+    "bracket": "31\u00b0 to 32\u00b0",
+    "yes_ask": 0.49
+   },
+   "model_favorite": {
+    "bracket": "31\u00b0 to 32\u00b0",
+    "prob": 0.309
+   }
+  }
+ ],
+ "model_vs_market_too_far_apart": [
+  {
+   "city": "Austin (Bergstrom)",
+   "date": "2026-12-25",
+   "kind": "high",
+   "bracket": "63\u00b0 to 64\u00b0",
+   "side": "NO",
+   "model_prob": 0.726,
+   "market_price": 0.39
+  },
+  {
+   "city": "Chicago (Midway)",
+   "date": "2026-12-25",
+   "kind": "high",
+   "bracket": "37\u00b0 to 38\u00b0",
+   "side": "NO",
+   "model_prob": 0.782,
+   "market_price": 0.46
+  },
+  {
+   "city": "Denver (DEN)",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "44\u00b0 to 45\u00b0",
+   "side": "NO",
+   "model_prob": 0.872,
+   "market_price": 0.4
+  },
+  {
+   "city": "Philadelphia",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "67\u00b0 to 68\u00b0",
+   "side": "NO",
+   "model_prob": 0.663,
+   "market_price": 0.18
+  },
+  {
+   "city": "Atlanta",
+   "date": "2026-12-25",
+   "kind": "high",
+   "bracket": "44\u00b0 to 45\u00b0",
+   "side": "NO",
+   "model_prob": 0.666,
+   "market_price": 0.33
+  },
+  {
+   "city": "Washington (National)",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "66\u00b0 to 67\u00b0",
+   "side": "NO",
+   "model_prob": 0.585,
+   "market_price": 0.27
+  },
+  {
+   "city": "Houston (Hobby)",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "51\u00b0 to 52\u00b0",
+   "side": "NO",
+   "model_prob": 0.818,
+   "market_price": 0.23
+  },
+  {
+   "city": "Houston (Hobby)",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "49\u00b0 to 50\u00b0",
+   "side": "YES",
+   "model_prob": 0.52,
+   "market_price": 0.18
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "50\u00b0 to 51\u00b0",
+   "side": "NO",
+   "model_prob": 0.738,
+   "market_price": 0.41
+  },
+  {
+   "city": "Oklahoma City",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "41\u00b0 or below",
+   "side": "YES",
+   "model_prob": 0.79,
+   "market_price": 0.34
+  },
+  {
+   "city": "Oklahoma City",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "42\u00b0 to 43\u00b0",
+   "side": "NO",
+   "model_prob": 0.803,
+   "market_price": 0.45
+  },
+  {
+   "city": "Orlando",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "79\u00b0 to 80\u00b0",
+   "side": "YES",
+   "model_prob": 0.178,
+   "market_price": 0.87
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "57\u00b0 to 58\u00b0",
+   "side": "NO",
+   "model_prob": 0.789,
+   "market_price": 0.38
+  },
+  {
+   "city": "Trenton",
+   "date": "2026-12-24",
+   "kind": "high",
+   "bracket": "64\u00b0 to 65\u00b0",
+   "side": "YES",
+   "model_prob": 0.431,
+   "market_price": 0.74
+  },
+  {
+   "city": "Phoenix",
+   "date": "2026-12-25",
+   "kind": "low",
+   "bracket": "37\u00b0 or above",
+   "side": "NO",
+   "model_prob": 0.767,
+   "market_price": 0.43
+  }
+ ],
+ "notes": [
+  "skip KXHIGHTZBAA: unknown settlement station",
+  "skip KXHIGHTZSPD: unknown settlement station",
+  "skip KXHIGHUS: unknown settlement station",
+  "skip KXLOWCEBBR: unknown settlement station",
+  "skip KXLOWCEDDB: unknown settlement station",
+  "skip KXLOWCEGLL: unknown settlement station",
+  "skip KXLOWCEHAM: unknown settlement station",
+  "skip KXLOWCLSGG: unknown settlement station",
+  "skip KXLOWCLTFM: unknown settlement station",
+  "skip KXLOWCMMMX: unknown settlement station",
+  "skip KXLOWCRJTT: unknown settlement station",
+  "skip KXLOWCRKSI: unknown settlement station",
+  "skip KXLOWCSBGR: unknown settlement station",
+  "skip KXLOWCVHHH: unknown settlement station",
+  "skip KXLOWTCYYZ: unknown settlement station",
+  "skip KXLOWTEBBR: unknown settlement station",
+  "skip KXLOWTEDDB: unknown settlement station",
+  "skip KXLOWTEDDF: unknown settlement station",
+  "skip KXLOWTEGLL: unknown settlement station",
+  "skip KXLOWTEHAM: unknown settlement station",
+  "skip KXLOWTKSAN: unknown settlement station",
+  "skip KXLOWTLFPG: unknown settlement station",
+  "skip KXLOWTLSGG: unknown settlement station",
+  "skip KXLOWTLSSG: unknown settlement station",
+  "skip KXLOWTLTFM: unknown settlement station",
+  "skip KXLOWTMEM: unknown settlement station",
+  "skip KXLOWTMMMX: unknown settlement station",
+  "skip KXLOWTOMDB: unknown settlement station",
+  "skip KXLOWTPERIOD: unknown settlement station",
+  "skip KXLOWTRJTT: unknown settlement station",
+  "skip KXLOWTRKSI: unknown settlement station",
+  "skip KXLOWTSBGR: unknown settlement station",
+  "skip KXLOWTSDF: unknown settlement station",
+  "skip KXLOWTVABB: unknown settlement station",
+  "skip KXLOWTVHHH: unknown settlement station",
+  "skip KXLOWTWSSS: unknown settlement station",
+  "skip KXLOWTYSSY: unknown settlement station",
+  "skip KXLOWTZBAA: unknown settlement station",
+  "skip KXLOWTZSPD: unknown settlement station",
+  "576 open brackets across 24 stations"
+ ],
+ "config": {
+  "bankroll_usd": 500,
+  "max_bet_fraction": 0.02,
+  "kelly_multiplier": 0.25,
+  "min_edge_taker": 0.05,
+  "min_edge_maker": 0.07,
+  "min_price": 0.04,
+  "max_price": 0.95,
+  "min_volume_contracts": 50,
+  "max_picks": 8,
+  "days_ahead": 2,
+  "ensemble_models": [
+   "gfs025",
+   "ecmwf_ifs025",
+   "icon_seamless",
+   "gem_global"
+  ],
+  "nws_weight": 0.25,
+  "sd_floor_by_lead_days": [
+   1.4,
+   2.0,
+   2.6,
+   3.2
+  ],
+  "same_day_cutoff_high": 0.55,
+  "same_day_cutoff_low": 0.25,
+  "max_model_market_gap": 0.3,
+  "calibration_days": 60
+ }
+}
