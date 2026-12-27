@@ -27,6 +27,7 @@ import urllib.parse
 import urllib.request
 
 from stations import STATIONS, TICKER_HINTS
+import setups
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 RESULTS = os.path.join(ROOT, "results")
@@ -37,6 +38,7 @@ UA = "kalshi-weather-research (github actions)"
 
 CFG = json.load(open(os.path.join(ROOT, "config.json")))
 LOG = []
+POOL = []  # every tradable (bracket, side) option this run, for setups.py
 
 
 def log(msg):
@@ -594,6 +596,11 @@ def analyze():
                 bid = yb if side == "YES" else (None if ya is None else round(1 - ya, 2))
                 maker_px = None if bid is None else round(min(bid + 0.01, px - 0.01), 2)
                 maker_edge = None if maker_px is None or maker_px <= 0 else pw - maker_px
+                mkt_yes = mid if mid is not None else (ya if ya is not None else 1 - na)
+                POOL.append({"series": st, "date": day.isoformat(), "lead": lead, "kind": kind,
+                             "city": name, "ticker": m["ticker"], "bracket": label, "side": side,
+                             "pw": pw, "px": px, "mkt": mkt_yes if side == "YES" else 1 - mkt_yes,
+                             "maker_edge": maker_edge, "conf": conf})
                 ok = taker_edge >= CFG["min_edge_taker"] or (maker_edge or 0) >= CFG["min_edge_maker"]
                 if not ok:
                     continue
@@ -762,15 +769,26 @@ def export_dashboard_csv(out):
 
 def main():
     settle_picks()
+    try:
+        setups.settle_setups(RESULTS, lambda t: get_json(f"{KALSHI}/markets/{t}").get("market", {}),
+                             fee_per_contract, log)
+    except Exception as e:  # noqa: BLE001
+        log(f"settle setups failed: {e}")
     now, picks, candidates, cities, snaps, suspicious = analyze()
     log_picks(now, picks)
+    try:
+        log(f"setups: {setups.log_setups(RESULTS, now, POOL, CFG, fee_per_contract)} new paper picks")
+        setup_summary = setups.summary(RESULTS)
+    except Exception as e:  # noqa: BLE001
+        log(f"setups failed: {e}")
+        setup_summary = None
     append_csv(os.path.join(RESULTS, "snapshots.csv"),
                ["run_utc", "series", "date", "lead", "ticker", "bracket", "model_p",
                 "yes_bid", "yes_ask", "mid", "volume"], snaps)
     out = {
         "run_utc": now.isoformat() + "Z", "picks": picks,
         "other_candidates": candidates[len(picks):len(picks) + 15],
-        "track_record": track_record(), "markets": cities,
+        "track_record": track_record(), "setups": setup_summary, "markets": cities,
         "model_vs_market_too_far_apart": suspicious[:20],
         "notes": LOG[-40:], "config": {k: CFG[k] for k in CFG if k != "known_series"},
     }
