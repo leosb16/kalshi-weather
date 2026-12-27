@@ -1,0 +1,110 @@
+{
+ "experiment_start": "2026-12-27",
+ "setups": [
+  {
+   "setup": "A Current",
+   "rules": {
+    "min_lead": 0,
+    "blend": 1.0,
+    "rule": "current",
+    "max_gap": 0.3,
+    "max_picks": 8
+   },
+   "picks": 8,
+   "settled": 0,
+   "open": 8,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "B Next-day only",
+   "rules": {
+    "min_lead": 1,
+    "blend": 1.0,
+    "rule": "current",
+    "max_gap": 0.3,
+    "max_picks": 8
+   },
+   "picks": 8,
+   "settled": 0,
+   "open": 8,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "C Next-day + 50/50",
+   "rules": {
+    "min_lead": 1,
+    "blend": 0.5,
+    "rule": "taker",
+    "min_edge": 0.05,
+    "max_gap": 0.3,
+    "max_picks": 8
+   },
+   "picks": 8,
+   "settled": 0,
+   "open": 8,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "D Next-day + 25/75",
+   "rules": {
+    "min_lead": 1,
+    "blend": 0.25,
+    "rule": "taker",
+    "min_edge": 0.02,
+    "max_gap": 0.3,
+    "max_picks": 8
+   },
+   "picks": 8,
+   "settled": 0,
+   "open": 8,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "E Next-day + 15c gap",
+   "rules": {
+    "min_lead": 1,
+    "blend": 1.0,
+    "rule": "current",
+    "max_gap": 0.15,
+    "max_picks": 8
+   },
+   "picks": 8,
+   "settled": 0,
+   "open": 8,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "F Selective (top 3)",
+   "rules": {
+    "min_lead": 1,
+    "blend": 0.5,
+    "rule": "taker",
+    "min_edge": 0.08,
+    "max_gap": 0.3,
+    "max_picks": 3
+   },
+   "picks": 3,
+   "settled": 0,
+   "open": 3,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  }
+ ]
+}
