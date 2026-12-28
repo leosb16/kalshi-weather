@@ -1,17 +1,12 @@
 {
- "experiment_start": "2026-12-27",
+ "experiment_start": "2026-12-28",
  "setups": [
   {
-   "setup": "A Current",
-   "rules": {
-    "min_lead": 0,
-    "blend": 1.0,
-    "rule": "current",
-    "max_gap": 0.3,
-    "max_picks": 8
-   },
+   "setup": "A Baseline (bot as is)",
+   "approach": "current bot, same-day and next-day, model probability, market orders",
    "picks": 8,
    "settled": 0,
+   "unfilled": 0,
    "open": 8,
    "wins": 0,
    "win_rate": null,
@@ -19,16 +14,11 @@
    "roi": null
   },
   {
-   "setup": "B Next-day only",
-   "rules": {
-    "min_lead": 1,
-    "blend": 1.0,
-    "rule": "current",
-    "max_gap": 0.3,
-    "max_picks": 8
-   },
+   "setup": "B Market blend",
+   "approach": "next-day, 50% model + 50% market price, edge >= 5c, market orders",
    "picks": 8,
    "settled": 0,
+   "unfilled": 0,
    "open": 8,
    "wins": 0,
    "win_rate": null,
@@ -36,17 +26,11 @@
    "roi": null
   },
   {
-   "setup": "C Next-day + 50/50",
-   "rules": {
-    "min_lead": 1,
-    "blend": 0.5,
-    "rule": "taker",
-    "min_edge": 0.05,
-    "max_gap": 0.3,
-    "max_picks": 8
-   },
+   "setup": "C NWS forecast only",
+   "approach": "next-day, probability from the official NWS forecast alone, edge >= 5c",
    "picks": 8,
    "settled": 0,
+   "unfilled": 0,
    "open": 8,
    "wins": 0,
    "win_rate": null,
@@ -54,17 +38,11 @@
    "roi": null
   },
   {
-   "setup": "D Next-day + 25/75",
-   "rules": {
-    "min_lead": 1,
-    "blend": 0.25,
-    "rule": "taker",
-    "min_edge": 0.02,
-    "max_gap": 0.3,
-    "max_picks": 8
-   },
+   "setup": "D Ensemble only",
+   "approach": "next-day, probability straight from ~140 raw ensemble members, edge >= 5c",
    "picks": 8,
    "settled": 0,
+   "unfilled": 0,
    "open": 8,
    "wins": 0,
    "win_rate": null,
@@ -72,16 +50,11 @@
    "roi": null
   },
   {
-   "setup": "E Next-day + 15c gap",
-   "rules": {
-    "min_lead": 1,
-    "blend": 1.0,
-    "rule": "current",
-    "max_gap": 0.15,
-    "max_picks": 8
-   },
+   "setup": "E Limit orders",
+   "approach": "next-day, bot's model, buy only with a limit order at the bid + 1c",
    "picks": 8,
    "settled": 0,
+   "unfilled": 0,
    "open": 8,
    "wins": 0,
    "win_rate": null,
@@ -89,18 +62,24 @@
    "roi": null
   },
   {
-   "setup": "F Selective (top 3)",
-   "rules": {
-    "min_lead": 1,
-    "blend": 0.5,
-    "rule": "taker",
-    "min_edge": 0.08,
-    "max_gap": 0.3,
-    "max_picks": 3
-   },
+   "setup": "F Fade longshots",
+   "approach": "next-day, buy NO on brackets priced <= 15c YES when the model gives under half that",
    "picks": 3,
    "settled": 0,
+   "unfilled": 0,
    "open": 3,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_per_contract_total": 0,
+   "roi": null
+  },
+  {
+   "setup": "G Back the favorite",
+   "approach": "next-day, buy YES on the market's favorite bracket when the model agrees, price <= 60c",
+   "picks": 0,
+   "settled": 0,
+   "unfilled": 0,
+   "open": 0,
    "wins": 0,
    "win_rate": null,
    "pnl_per_contract_total": 0,
