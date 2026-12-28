@@ -135,13 +135,14 @@ out2 = json.load(open(os.path.join(tmp, "latest.json")))
 print("track record:", out2["track_record"])
 assert out2["track_record"]["settled"] == len(out["picks"])
 assert out2["track_record"]["wins"] == len(out["picks"])
-# Paper-trade setups: all six reported; "A Current" mirrors the main picks.
+# Paper-trade setups: all seven reported; "A Current" mirrors the main picks.
 sm = {x["setup"]: x for x in out2["setups"]["setups"]}
 print("setups:", {k: (v["picks"], v["settled"], v["wins"]) for k, v in sm.items()})
-assert len(sm) == 6
+assert len(sm) == 7
+assert not [n for n in out2["notes"] if "setup" in n and "failed" in n], out2["notes"]
 tr = out2["track_record"]
-assert sm["A Current"]["picks"] == tr["settled"] + tr["open"]
-assert sm["A Current"]["settled"] == tr["settled"]
+assert sm["A Baseline (bot as is)"]["picks"] == tr["settled"] + tr["open"]
+assert sm["A Baseline (bot as is)"]["settled"] == tr["settled"]
 assert all(v["settled"] <= v["picks"] for v in sm.values())
 shutil.rmtree(tmp)
 print("ALL TESTS PASSED")

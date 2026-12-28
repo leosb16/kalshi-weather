@@ -571,6 +571,9 @@ def analyze():
             if not br:
                 continue
             p = prob_bracket(shifted, kernel, br[0], br[1], f_obs, c_obs)
+            # Alternative forecasts for the setups experiment (setups.py).
+            p_nws = None if nws is None else prob_bracket([(nws, 1.0)], sd, br[0], br[1], f_obs, c_obs)
+            p_ens = prob_bracket(members, 1.0, br[0], br[1], f_obs, c_obs) if len(members) >= 10 else None
             ya, yb = price(m, "yes_ask"), price(m, "yes_bid")
             na = price(m, "no_ask")
             if na is None and yb is not None:
@@ -600,7 +603,10 @@ def analyze():
                 POOL.append({"series": st, "date": day.isoformat(), "lead": lead, "kind": kind,
                              "city": name, "ticker": m["ticker"], "bracket": label, "side": side,
                              "pw": pw, "px": px, "mkt": mkt_yes if side == "YES" else 1 - mkt_yes,
-                             "maker_edge": maker_edge, "conf": conf})
+                             "maker_edge": maker_edge, "maker_px": maker_px, "conf": conf,
+                             "pw_nws": None if p_nws is None else (p_nws if side == "YES" else 1 - p_nws),
+                             "pw_ens": None if p_ens is None else (p_ens if side == "YES" else 1 - p_ens),
+                             "mkt_fav": False, "model_top": False})
                 ok = taker_edge >= CFG["min_edge_taker"] or (maker_edge or 0) >= CFG["min_edge_maker"]
                 if not ok:
                     continue
@@ -630,6 +636,10 @@ def analyze():
                 })
         fav = max(rows, key=lambda r: r["yes_ask"] or 0) if rows else None
         top = max(rows, key=lambda r: r["model_p"]) if rows else None
+        for o in POOL:
+            if o["series"] == st and o["date"] == day.isoformat():
+                o["mkt_fav"] = bool(fav) and o["ticker"] == fav["ticker"]
+                o["model_top"] = bool(top) and o["ticker"] == top["ticker"]
         cities.append({
             "city": name, "station": icao, "series": st, "date": day.isoformat(), "kind": kind,
             "lead_days": lead, "nws": nws, "model_center": round(model_center, 1),

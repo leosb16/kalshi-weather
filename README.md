@@ -19,18 +19,20 @@ picks. Use limit orders, small stakes, and confirm the market's settlement stati
 Settings: `config.json` (bankroll, minimum edge, price limits, models).
 Run manually: Actions tab → "Kalshi weather analysis" → Run workflow.
 
-## Setup comparison (paper trade, 2026-12-27 to ~2027-01-27)
+## Setup comparison (paper trade, 2026-12-28 to ~2027-01-27)
 
-`setups.py` runs six pick rules side by side on the same data each run and grades each one
-at Kalshi settlement (one contract at the ask, after fees). Picks: `results/setup_picks.csv`;
-scoreboard: `results/setups_summary.json` (also in `latest.json` under `"setups"`).
-The main picks in `picks.csv` are unchanged and equal setup A.
+`setups.py` runs seven different approaches side by side on the same data each run and grades
+each one at Kalshi settlement (one contract per pick, after fees). Picks:
+`results/setup_picks.csv`; scoreboard: `results/setups_summary.json` (also in `latest.json`
+under `"setups"`). The main picks in `picks.csv` are unchanged and equal setup A.
+(`setup_picks_trial1.csv` is a first, superseded version of the experiment.)
 
-| Setup | Rules |
+| Setup | Approach |
 |---|---|
-| A Current | today's bot as is |
-| B Next-day only | A, but no same-day markets |
-| C Next-day + 50/50 | next-day; probability = 50% model + 50% market mid; edge after fees >= 5c |
-| D Next-day + 25/75 | next-day; 25% model + 75% market; edge >= 2c |
-| E Next-day + 15c gap | B, but skip when model and price differ by more than 15c |
-| F Selective (top 3) | next-day; 50/50 blend; edge >= 8c; at most 3 picks per run |
+| A Baseline | the bot as is (same-day and next-day, model probability, market orders) |
+| B Market blend | next-day; 50% model + 50% market price; edge >= 5c |
+| C NWS forecast only | next-day; probability from the official NWS forecast alone |
+| D Ensemble only | next-day; probability straight from the raw ensemble members |
+| E Limit orders | next-day; bot's model; buys only with a limit at bid + 1c (fill estimated from snapshots) |
+| F Fade longshots | next-day; buy NO on brackets priced <= 15c YES when the model gives under half that |
+| G Back the favorite | next-day; buy YES on the market favorite when the model agrees, price <= 60c |
