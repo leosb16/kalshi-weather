@@ -1,72 +1,72 @@
 setup,run_utc,date,lead_days,kind,city,ticker,bracket,side,prob_used,market_price,exec,limit_price,edge,status,filled,result,pnl_per_contract
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.757,0.51,taker,,0.23,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Minneapolis,KXLOWTMIN-26DEC28-T26,27° or above,NO,0.333,0.15,taker,,0.174,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.333,0.11,taker,,0.216,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.688,0.42,taker,,0.251,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B43.5,43° to 44°,YES,0.496,0.25,taker,,0.233,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B38.5,38° to 39°,NO,0.792,0.53,taker,,0.244,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.682,0.48,taker,,0.184,open,yes,,
-A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Atlanta,KXLOWTATL-26DEC28-B34.5,34° to 35°,YES,0.508,0.29,taker,,0.204,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Seattle (Sea-Tac),KXHIGHTSEA-26DEC28-T53,54° or above,NO,0.605,0.38,taker,,0.208,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.387,0.18,taker,,0.197,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.561,0.37,taker,,0.174,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.526,0.35,taker,,0.16,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Oklahoma City,KXHIGHTOKC-26DEC28-B53.5,53° to 54°,NO,0.451,0.29,taker,,0.147,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,low,Las Vegas,KXLOWTLV-26DEC28-B37.5,37° to 38°,NO,0.611,0.45,taker,,0.144,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,San Antonio,KXHIGHTSATX-26DEC28-B66.5,66° to 67°,NO,0.529,0.37,taker,,0.143,open,yes,,
-B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-T50,49° or below,NO,0.778,0.62,taker,,0.141,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,low,Phoenix,KXLOWTPHX-26DEC28-T44,45° or above,NO,0.972,0.68,taker,,0.277,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Dallas (DFW),KXHIGHTDAL-26DEC28-B58.5,58° to 59°,YES,0.314,0.04,taker,,0.272,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.818,0.54,taker,,0.261,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.37,0.11,taker,,0.253,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-B50.5,50° to 51°,NO,0.84,0.58,taker,,0.243,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Atlanta,KXHIGHTATL-26DEC28-B50.5,50° to 51°,NO,0.725,0.47,taker,,0.238,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,New York (Central Park),KXHIGHNY-26DEC28-T48,47° or below,NO,0.634,0.38,taker,,0.238,open,yes,,
-C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.733,0.48,taker,,0.235,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B30.5,30° to 31°,NO,0.974,0.68,taker,,0.278,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Atlanta,KXHIGHTATL-26DEC28-B48.5,48° to 49°,YES,0.415,0.14,taker,,0.267,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B74.5,74° to 75°,NO,0.963,0.69,taker,,0.258,open,yes,,
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.757,0.51,taker,,0.23,settled,yes,WIN,0.473
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Minneapolis,KXLOWTMIN-26DEC28-T26,27° or above,NO,0.333,0.15,taker,,0.174,settled,yes,LOSS,-0.159
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.333,0.11,taker,,0.216,settled,yes,LOSS,-0.117
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.688,0.42,taker,,0.251,settled,yes,WIN,0.563
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B43.5,43° to 44°,YES,0.496,0.25,taker,,0.233,settled,yes,LOSS,-0.263
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B38.5,38° to 39°,NO,0.792,0.53,taker,,0.244,settled,yes,WIN,0.453
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.682,0.48,taker,,0.184,settled,yes,LOSS,-0.497
+A Baseline (bot as is),2026-12-28T00:03:04,2026-12-28,1,low,Atlanta,KXLOWTATL-26DEC28-B34.5,34° to 35°,YES,0.508,0.29,taker,,0.204,settled,yes,WIN,0.696
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Seattle (Sea-Tac),KXHIGHTSEA-26DEC28-T53,54° or above,NO,0.605,0.38,taker,,0.208,settled,yes,LOSS,-0.396
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.387,0.18,taker,,0.197,settled,yes,LOSS,-0.190
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.561,0.37,taker,,0.174,settled,yes,LOSS,-0.386
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.526,0.35,taker,,0.16,settled,yes,LOSS,-0.366
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Oklahoma City,KXHIGHTOKC-26DEC28-B53.5,53° to 54°,NO,0.451,0.29,taker,,0.147,settled,yes,LOSS,-0.304
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,low,Las Vegas,KXLOWTLV-26DEC28-B37.5,37° to 38°,NO,0.611,0.45,taker,,0.144,settled,yes,LOSS,-0.467
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,San Antonio,KXHIGHTSATX-26DEC28-B66.5,66° to 67°,NO,0.529,0.37,taker,,0.143,settled,yes,WIN,0.614
+B Market blend,2026-12-28T00:03:04,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-T50,49° or below,NO,0.778,0.62,taker,,0.141,settled,yes,WIN,0.364
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,low,Phoenix,KXLOWTPHX-26DEC28-T44,45° or above,NO,0.972,0.68,taker,,0.277,settled,yes,WIN,0.305
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Dallas (DFW),KXHIGHTDAL-26DEC28-B58.5,58° to 59°,YES,0.314,0.04,taker,,0.272,settled,yes,LOSS,-0.043
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.818,0.54,taker,,0.261,settled,yes,WIN,0.443
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.37,0.11,taker,,0.253,settled,yes,LOSS,-0.117
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-B50.5,50° to 51°,NO,0.84,0.58,taker,,0.243,settled,yes,LOSS,-0.597
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Atlanta,KXHIGHTATL-26DEC28-B50.5,50° to 51°,NO,0.725,0.47,taker,,0.238,settled,yes,WIN,0.513
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,New York (Central Park),KXHIGHNY-26DEC28-T48,47° or below,NO,0.634,0.38,taker,,0.238,settled,yes,LOSS,-0.396
+C NWS forecast only,2026-12-28T00:03:04,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.733,0.48,taker,,0.235,settled,yes,LOSS,-0.497
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B30.5,30° to 31°,NO,0.974,0.68,taker,,0.278,settled,yes,WIN,0.305
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Atlanta,KXHIGHTATL-26DEC28-B48.5,48° to 49°,YES,0.415,0.14,taker,,0.267,settled,yes,WIN,0.852
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B74.5,74° to 75°,NO,0.963,0.69,taker,,0.258,settled,yes,LOSS,-0.705
 D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,low,San Diego,KXLOWTSAN-26DEC28-B46.5,46° to 47°,NO,0.921,0.65,taker,,0.255,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B36.5,36° to 37°,NO,0.9,0.63,taker,,0.254,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Washington (National),KXHIGHTDC-26DEC28-B46.5,46° to 47°,NO,0.876,0.62,taker,,0.239,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,low,Houston (Hobby),KXLOWTHOU-26DEC28-B40.5,40° to 41°,NO,0.819,0.58,taker,,0.222,open,yes,,
-D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.606,0.37,taker,,0.22,open,yes,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.757,0.51,maker,0.41,0.343,open,,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Newark,KXHIGHTEWR-26DEC28-T48,47° or below,NO,0.605,0.51,maker,0.27,0.332,open,,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.833,0.54,maker,0.51,0.319,open,,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,Minneapolis,KXLOWTMIN-26DEC28-T26,27° or above,NO,0.333,0.15,maker,0.05,0.282,open,yes,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.333,0.11,maker,0.05,0.282,open,,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Trenton,KXHIGHTTTN-26DEC28-B46.5,46° to 47°,NO,0.83,0.64,maker,0.55,0.276,open,,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.688,0.42,maker,0.41,0.274,open,yes,,
-E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B43.5,43° to 44°,YES,0.496,0.25,maker,0.22,0.273,open,,,
-F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-T41,40° or below,NO,0.977,0.9,taker,,0.07,open,yes,,
-F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,low,Boston (Logan),KXLOWTBOS-26DEC28-T40,39° or below,NO,0.968,0.92,taker,,0.042,open,yes,,
-F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,low,Oklahoma City,KXLOWTOKC-26DEC28-B27.5,27° to 28°,NO,0.954,0.91,taker,,0.038,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.674,0.38,taker,,0.277,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.743,0.46,taker,,0.265,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.42,0.14,taker,,0.272,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-B30.5,30° to 31°,YES,0.305,0.06,taker,,0.241,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-B50.5,50° to 51°,NO,0.794,0.56,taker,,0.217,open,yes,,
-A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.737,0.52,taker,,0.2,open,yes,,
-B Market blend,2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-T28,27° or below,NO,0.578,0.34,taker,,0.222,open,yes,,
-B Market blend,2026-12-28T02:43:13,2026-12-28,1,low,Denver (DEN),KXLOWTDEN-26DEC28-T18,17° or below,NO,0.636,0.45,taker,,0.169,open,yes,,
-B Market blend,2026-12-28T02:43:13,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.544,0.39,taker,,0.138,open,yes,,
-C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-B30.5,30° to 31°,YES,0.307,0.06,taker,,0.243,open,yes,,
-C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.388,0.14,taker,,0.24,open,yes,,
-C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B34.5,34° to 35°,YES,0.289,0.05,taker,,0.235,open,yes,,
-C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.683,0.44,taker,,0.226,open,yes,,
-D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Houston (Hobby),KXLOWTHOU-26DEC28-T41,42° or above,YES,0.509,0.21,taker,,0.288,open,yes,,
-D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.736,0.44,taker,,0.278,open,yes,,
-D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B32.5,32° to 33°,NO,0.859,0.57,taker,,0.271,open,yes,,
-D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,San Francisco (SFO),KXLOWTSFO-26DEC28-B49.5,49° to 50°,NO,0.778,0.5,taker,,0.26,open,yes,,
-D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Las Vegas,KXLOWTLV-26DEC28-T38,39° or above,YES,0.525,0.26,taker,,0.252,open,yes,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.674,0.38,maker,0.37,0.3,open,,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,low,Chicago (Midway),KXLOWTCHI-26DEC28-T31,32° or above,YES,0.325,0.04,maker,0.03,0.295,open,,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B38.5,38° to 39°,NO,0.814,0.59,maker,0.52,0.289,open,,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.42,0.14,maker,0.13,0.288,open,,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.743,0.46,maker,0.45,0.288,open,,,
-E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.719,0.44,maker,0.43,0.284,open,,,
-G Back the favorite,2026-12-28T02:43:13,2026-12-28,1,high,San Francisco (SFO),KXHIGHTSFO-26DEC28-B59.5,59° to 60°,YES,0.49,0.39,taker,,0.084,open,yes,,
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B36.5,36° to 37°,NO,0.9,0.63,taker,,0.254,settled,yes,LOSS,-0.646
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Washington (National),KXHIGHTDC-26DEC28-B46.5,46° to 47°,NO,0.876,0.62,taker,,0.239,settled,yes,LOSS,-0.636
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,low,Houston (Hobby),KXLOWTHOU-26DEC28-B40.5,40° to 41°,NO,0.819,0.58,taker,,0.222,settled,yes,LOSS,-0.597
+D Ensemble only,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.606,0.37,taker,,0.22,settled,yes,LOSS,-0.386
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.757,0.51,maker,0.41,0.343,unfilled,,,
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Newark,KXHIGHTEWR-26DEC28-T48,47° or below,NO,0.605,0.51,maker,0.27,0.332,unfilled,,,
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.833,0.54,maker,0.51,0.319,unfilled,,,
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,Minneapolis,KXLOWTMIN-26DEC28-T26,27° or above,NO,0.333,0.15,maker,0.05,0.282,settled,yes,LOSS,-0.051
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B34.5,34° to 35°,YES,0.333,0.11,maker,0.05,0.282,unfilled,,,
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Trenton,KXHIGHTTTN-26DEC28-B46.5,46° to 47°,NO,0.83,0.64,maker,0.55,0.276,unfilled,,,
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.688,0.42,maker,0.41,0.274,settled,yes,WIN,0.586
+E Limit orders,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B43.5,43° to 44°,YES,0.496,0.25,maker,0.22,0.273,unfilled,,,
+F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-T41,40° or below,NO,0.977,0.9,taker,,0.07,settled,yes,WIN,0.094
+F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,low,Boston (Logan),KXLOWTBOS-26DEC28-T40,39° or below,NO,0.968,0.92,taker,,0.042,settled,yes,WIN,0.075
+F Fade longshots,2026-12-28T00:03:04,2026-12-28,1,low,Oklahoma City,KXLOWTOKC-26DEC28-B27.5,27° to 28°,NO,0.954,0.91,taker,,0.038,settled,yes,WIN,0.084
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.674,0.38,taker,,0.277,settled,yes,LOSS,-0.396
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.743,0.46,taker,,0.265,settled,yes,LOSS,-0.477
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.42,0.14,taker,,0.272,settled,yes,LOSS,-0.148
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-B30.5,30° to 31°,YES,0.305,0.06,taker,,0.241,settled,yes,LOSS,-0.064
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Boston (Logan),KXHIGHTBOS-26DEC28-B50.5,50° to 51°,NO,0.794,0.56,taker,,0.217,settled,yes,LOSS,-0.577
+A Baseline (bot as is),2026-12-28T02:43:13,2026-12-28,1,high,Philadelphia,KXHIGHPHIL-26DEC28-B47.5,47° to 48°,NO,0.737,0.52,taker,,0.2,settled,yes,WIN,0.463
+B Market blend,2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-T28,27° or below,NO,0.578,0.34,taker,,0.222,settled,yes,LOSS,-0.356
+B Market blend,2026-12-28T02:43:13,2026-12-28,1,low,Denver (DEN),KXLOWTDEN-26DEC28-T18,17° or below,NO,0.636,0.45,taker,,0.169,settled,yes,LOSS,-0.467
+B Market blend,2026-12-28T02:43:13,2026-12-28,1,high,Phoenix,KXHIGHTPHX-26DEC28-B72.5,72° to 73°,NO,0.544,0.39,taker,,0.138,settled,yes,WIN,0.593
+C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC28-B30.5,30° to 31°,YES,0.307,0.06,taker,,0.243,settled,yes,LOSS,-0.064
+C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.388,0.14,taker,,0.24,settled,yes,LOSS,-0.148
+C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B34.5,34° to 35°,YES,0.289,0.05,taker,,0.235,settled,yes,LOSS,-0.053
+C NWS forecast only,2026-12-28T02:43:13,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.683,0.44,taker,,0.226,settled,yes,WIN,0.543
+D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Houston (Hobby),KXLOWTHOU-26DEC28-T41,42° or above,YES,0.509,0.21,taker,,0.288,settled,yes,LOSS,-0.222
+D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Trenton,KXLOWTTTN-26DEC28-B40.5,40° to 41°,NO,0.736,0.44,taker,,0.278,settled,yes,WIN,0.543
+D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,San Antonio,KXLOWTSATX-26DEC28-B32.5,32° to 33°,NO,0.859,0.57,taker,,0.271,settled,yes,LOSS,-0.587
+D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,San Francisco (SFO),KXLOWTSFO-26DEC28-B49.5,49° to 50°,NO,0.778,0.5,taker,,0.26,settled,yes,LOSS,-0.517
+D Ensemble only,2026-12-28T02:43:13,2026-12-28,1,low,Las Vegas,KXLOWTLV-26DEC28-T38,39° or above,YES,0.525,0.26,taker,,0.252,settled,yes,LOSS,-0.273
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Houston (Hobby),KXHIGHTHOU-26DEC28-B64.5,64° to 65°,NO,0.674,0.38,maker,0.37,0.3,unfilled,,,
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,low,Chicago (Midway),KXLOWTCHI-26DEC28-T31,32° or above,YES,0.325,0.04,maker,0.03,0.295,unfilled,,,
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Minneapolis,KXHIGHTMIN-26DEC28-B38.5,38° to 39°,NO,0.814,0.59,maker,0.52,0.289,unfilled,,,
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC28-T55,54° or below,YES,0.42,0.14,maker,0.13,0.288,unfilled,,,
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Chicago (Midway),KXHIGHCHI-26DEC28-B41.5,41° to 42°,NO,0.743,0.46,maker,0.45,0.288,unfilled,,,
+E Limit orders,2026-12-28T02:43:13,2026-12-28,1,high,Las Vegas,KXHIGHTLV-26DEC28-B55.5,55° to 56°,NO,0.719,0.44,maker,0.43,0.284,unfilled,,,
+G Back the favorite,2026-12-28T02:43:13,2026-12-28,1,high,San Francisco (SFO),KXHIGHTSFO-26DEC28-B59.5,59° to 60°,YES,0.49,0.39,taker,,0.084,settled,yes,LOSS,-0.407
 A Baseline (bot as is),2026-12-28T21:26:42,2026-12-29,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC29-B60.5,60° to 61°,NO,0.629,0.33,taker,,0.283,open,yes,,
 A Baseline (bot as is),2026-12-28T21:26:42,2026-12-29,1,high,Houston (Hobby),KXHIGHTHOU-26DEC29-B61.5,61° to 62°,NO,0.636,0.34,taker,,0.281,open,yes,,
 A Baseline (bot as is),2026-12-28T21:26:42,2026-12-29,1,high,Miami (MIA),KXHIGHMIA-26DEC29-T66,65° or below,NO,0.677,0.39,taker,,0.27,open,yes,,
@@ -100,7 +100,7 @@ D Ensemble only,2026-12-28T21:26:42,2026-12-29,1,high,Las Vegas,KXHIGHTLV-26DEC2
 D Ensemble only,2026-12-28T21:26:42,2026-12-29,1,low,Washington (National),KXLOWTDC-26DEC29-B37.5,37° to 38°,YES,0.411,0.17,taker,,0.231,open,yes,,
 D Ensemble only,2026-12-28T21:26:42,2026-12-29,1,low,Philadelphia,KXLOWTPHIL-26DEC29-B40.5,40° to 41°,NO,0.756,0.51,taker,,0.228,open,yes,,
 E Limit orders,2026-12-28T21:26:42,2026-12-29,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC29-B60.5,60° to 61°,NO,0.629,0.33,maker,0.32,0.305,open,,,
-E Limit orders,2026-12-28T21:26:42,2026-12-29,1,high,Houston (Hobby),KXHIGHTHOU-26DEC29-B61.5,61° to 62°,NO,0.636,0.34,maker,0.33,0.303,open,,,
+E Limit orders,2026-12-28T21:26:42,2026-12-29,1,high,Houston (Hobby),KXHIGHTHOU-26DEC29-B61.5,61° to 62°,NO,0.636,0.34,maker,0.33,0.303,open,yes,,
 E Limit orders,2026-12-28T21:26:42,2026-12-29,1,high,Miami (MIA),KXHIGHMIA-26DEC29-T66,65° or below,NO,0.677,0.39,maker,0.38,0.293,open,,,
 E Limit orders,2026-12-28T21:26:42,2026-12-29,1,low,Oklahoma City,KXLOWTOKC-26DEC29-B24.5,24° to 25°,NO,0.806,0.55,maker,0.51,0.291,open,,,
 E Limit orders,2026-12-28T21:26:42,2026-12-29,1,low,Houston (Hobby),KXLOWTHOU-26DEC29-T40,41° or above,NO,0.831,0.55,maker,0.54,0.287,open,,,
@@ -139,3 +139,44 @@ E Limit orders,2026-12-29T04:35:28,2026-12-29,1,low,Washington (National),KXLOWT
 E Limit orders,2026-12-29T04:35:28,2026-12-29,1,high,Phoenix,KXHIGHTPHX-26DEC29-B67.5,67° to 68°,NO,0.579,0.33,maker,0.31,0.265,open,,,
 E Limit orders,2026-12-29T04:35:28,2026-12-29,1,high,San Antonio,KXHIGHTSATX-26DEC29-B59.5,59° to 60°,NO,0.663,0.44,maker,0.4,0.259,open,,,
 F Fade longshots,2026-12-29T04:35:28,2026-12-29,1,low,New Orleans (MSY),KXLOWTNOLA-26DEC29-B34.5,34° to 35°,NO,0.964,0.9,taker,,0.058,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,Trenton,KXHIGHTTTN-26DEC30-B41.5,41° to 42°,YES,0.443,0.15,taker,,0.284,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,New York (Central Park),KXHIGHNY-26DEC30-B44.5,44° to 45°,NO,0.761,0.49,taker,,0.254,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,Philadelphia,KXHIGHPHIL-26DEC30-B43.5,43° to 44°,YES,0.45,0.21,taker,,0.229,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,low,Washington (National),KXLOWTDC-26DEC30-B33.5,33° to 34°,YES,0.413,0.18,taker,,0.223,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,San Francisco (SFO),KXHIGHTSFO-26DEC30-B56.5,56° to 57°,YES,0.277,0.04,taker,,0.235,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,low,San Diego,KXLOWTSAN-26DEC30-T56,57° or above,NO,0.657,0.42,taker,,0.22,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,Miami (MIA),KXHIGHMIA-26DEC30-B71.5,71° to 72°,YES,0.327,0.09,taker,,0.231,open,yes,,
+A Baseline (bot as is),2026-12-29T18:43:40,2026-12-30,1,high,Washington (National),KXHIGHTDC-26DEC30-B46.5,46° to 47°,YES,0.39,0.18,taker,,0.2,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,low,Minneapolis,KXLOWTMIN-26DEC30-T26,27° or above,NO,0.279,0.1,taker,,0.173,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,high,Miami (MIA),KXHIGHMIA-26DEC30-T67,66° or below,NO,0.785,0.61,taker,,0.159,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,high,Washington (National),KXHIGHTDC-26DEC30-B48.5,48° to 49°,NO,0.557,0.39,taker,,0.15,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,high,Oklahoma City,KXHIGHTOKC-26DEC30-B58.5,58° to 59°,NO,0.537,0.39,taker,,0.13,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,high,San Francisco (SFO),KXHIGHTSFO-26DEC30-B60.5,60° to 61°,NO,0.627,0.48,taker,,0.13,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,low,Miami (MIA),KXLOWTMIA-26DEC30-T53,54° or above,NO,0.298,0.16,taker,,0.129,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,low,Dallas (DFW),KXLOWTDAL-26DEC30-T40,41° or above,NO,0.604,0.46,taker,,0.127,open,yes,,
+B Market blend,2026-12-29T18:43:40,2026-12-30,1,high,Newark,KXHIGHTEWR-26DEC30-B45.5,45° to 46°,NO,0.515,0.38,taker,,0.119,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,Philadelphia,KXHIGHPHIL-26DEC30-B43.5,43° to 44°,YES,0.49,0.21,taker,,0.268,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,Miami (MIA),KXHIGHMIA-26DEC30-T67,66° or below,NO,0.885,0.61,taker,,0.259,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,low,New Orleans (MSY),KXLOWTNOLA-26DEC30-T42,43° or above,NO,0.915,0.64,taker,,0.258,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,New York (Central Park),KXHIGHNY-26DEC30-B40.5,40° to 41°,YES,0.322,0.07,taker,,0.247,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,Houston (Hobby),KXHIGHTHOU-26DEC30-B63.5,63° to 64°,NO,0.707,0.48,taker,,0.21,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,Denver (DEN),KXHIGHDEN-26DEC30-B57.5,57° to 58°,NO,0.899,0.68,taker,,0.204,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,high,Los Angeles (LAX),KXHIGHLAX-26DEC30-B63.5,63° to 64°,NO,0.695,0.48,taker,,0.197,open,yes,,
+C NWS forecast only,2026-12-29T18:43:40,2026-12-30,1,low,Austin (Bergstrom),KXLOWTAUS-26DEC30-T28,27° or below,YES,0.247,0.05,taker,,0.194,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,New Orleans (MSY),KXHIGHTNOLA-26DEC30-B58.5,58° to 59°,NO,0.765,0.47,taker,,0.278,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,Denver (DEN),KXHIGHDEN-26DEC30-B57.5,57° to 58°,NO,0.973,0.68,taker,,0.278,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,Atlanta,KXHIGHTATL-26DEC30-B50.5,50° to 51°,NO,0.774,0.49,taker,,0.267,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,New York (Central Park),KXHIGHNY-26DEC30-B40.5,40° to 41°,YES,0.339,0.07,taker,,0.264,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,Seattle (Sea-Tac),KXHIGHTSEA-26DEC30-T45,44° or below,YES,0.307,0.05,taker,,0.254,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,Minneapolis,KXHIGHTMIN-26DEC30-B32.5,32° to 33°,YES,0.358,0.1,taker,,0.252,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,high,Houston (Hobby),KXHIGHTHOU-26DEC30-B65.5,65° to 66°,NO,0.898,0.64,taker,,0.242,open,yes,,
+D Ensemble only,2026-12-29T18:43:40,2026-12-30,1,low,New York (Central Park),KXLOWTNYC-26DEC30-B34.5,34° to 35°,NO,0.806,0.55,taker,,0.239,open,yes,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,high,Trenton,KXHIGHTTTN-26DEC30-B41.5,41° to 42°,YES,0.443,0.15,maker,0.07,0.371,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,low,Houston (Hobby),KXLOWTHOU-26DEC30-T42,43° or above,NO,0.66,0.42,maker,0.34,0.316,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,high,Philadelphia,KXHIGHPHIL-26DEC30-B43.5,43° to 44°,YES,0.45,0.21,maker,0.17,0.278,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,high,New York (Central Park),KXHIGHNY-26DEC30-B44.5,44° to 45°,NO,0.761,0.49,maker,0.48,0.277,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,low,Washington (National),KXLOWTDC-26DEC30-B33.5,33° to 34°,YES,0.413,0.18,maker,0.14,0.271,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,high,San Francisco (SFO),KXHIGHTSFO-26DEC30-B56.5,56° to 57°,YES,0.277,0.04,maker,0.03,0.247,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,high,Miami (MIA),KXHIGHMIA-26DEC30-B71.5,71° to 72°,YES,0.327,0.09,maker,0.08,0.246,open,,,
+E Limit orders,2026-12-29T18:43:40,2026-12-30,1,low,San Diego,KXLOWTSAN-26DEC30-T56,57° or above,NO,0.657,0.42,maker,0.41,0.243,open,,,
+F Fade longshots,2026-12-29T18:43:40,2026-12-30,1,high,Philadelphia,KXHIGHPHIL-26DEC30-B47.5,47° to 48°,NO,0.939,0.86,taker,,0.071,open,yes,,
