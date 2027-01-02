@@ -1,9 +1,34 @@
 {
- "run_utc": "2027-01-02T03:12:55Z",
+ "run_utc": "2027-01-02T03:23:11Z",
  "market_open": false,
- "market_status": "outside market hours (22:12 ET)",
+ "market_status": "outside market hours (22:23 ET)",
  "quotes_timestamp": null,
  "experiment_start": "2027-01-04",
+ "macro": {
+  "score": 2,
+  "readings": {
+   "vix": {
+    "score": 1,
+    "reading": "VIX 16.8 vs 50d avg 21.2"
+   },
+   "credit": {
+    "score": -1,
+    "reading": "high-yield spread 3.56% vs 50d avg 3.52%"
+   },
+   "conditions": {
+    "score": 1,
+    "reading": "financial conditions index -0.46 (4 wks ago -0.42)"
+   },
+   "rates": {
+    "score": 0,
+    "reading": "10y yield 5.06% (+0bp in 20d), 10y-2y +0.23"
+   },
+   "breadth": {
+    "score": 1,
+    "reading": "equal-weight vs S&P (RSP/SPY) above its 50d avg"
+   }
+  }
+ },
  "rules": {
   "dte_min": 14,
   "dte_max": 30,
@@ -71,6 +96,32 @@
    "open_unrealized_usd": 0
   },
   {
+   "setup": "E Trend + macro",
+   "rule": "trend signal only when the macro regime agrees (risk-on for calls, risk-off for puts)",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
+   "setup": "F Multi-factor score",
+   "rule": "technical score (-5..+5) + macro score (-5..+5): call at +6 or more, put at -6 or less",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
    "setup": "R Random control",
    "rule": "coin flip control: 25% chance per ticker per run, call/put 50/50",
    "trades": 0,
@@ -85,14 +136,20 @@
   }
  ],
  "notes": [
-  "SPY: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/SPY.json: HTTP Error 403: Forbidden",
+  "SPY: chain failed: no TRADIER_TOKEN: add it as a repository secret (see options/README.md)",
   "SPY: history 400 bars from yahoo, last 2026-12-31",
-  "QQQ: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/QQQ.json: HTTP Error 403: Forbidden",
+  "QQQ: chain failed: no TRADIER_TOKEN: add it as a repository secret (see options/README.md)",
   "QQQ: history 400 bars from yahoo, last 2026-12-31",
-  "IWM: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/IWM.json: HTTP Error 403: Forbidden",
+  "IWM: chain failed: no TRADIER_TOKEN: add it as a repository secret (see options/README.md)",
   "IWM: history 400 bars from yahoo, last 2026-12-31",
-  "RSP: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/RSP.json: HTTP Error 403: Forbidden",
+  "RSP: chain failed: no TRADIER_TOKEN: add it as a repository secret (see options/README.md)",
   "RSP: history 400 bars from yahoo, last 2026-12-31",
-  "market: outside market hours (22:12 ET)"
+  "macro vix (VIXCLS): 280 values, last ('2026-12-30', 16.82)",
+  "macro hy_spread (BAMLH0A0HYM2): 285 values, last ('2026-12-30', 3.56)",
+  "macro nfci (NFCI): 57 values, last ('2026-12-25', -0.458)",
+  "macro dgs10 (DGS10): 272 values, last ('2026-12-30', 5.06)",
+  "macro dgs2 (DGS2): 272 values, last ('2026-12-30', 4.83)",
+  "macro regime +2: vix +1: VIX 16.8 vs 50d avg 21.2; credit -1: high-yield spread 3.56% vs 50d avg 3.52%; conditions +1: financial conditions index -0.46 (4 wks ago -0.42); rates +0: 10y yield 5.06% (+0bp in 20d), 10y-2y +0.23; breadth +1: equal-weight vs S&P (RSP/SPY) above its 50d avg",
+  "market: outside market hours (22:23 ET)"
  ]
 }
