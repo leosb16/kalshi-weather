@@ -7,8 +7,13 @@ Any real trade is placed by hand in Robinhood.
 ## How it runs
 - `.github/workflows/options.yml` runs `options_bot.py` twice per market day (started by a Claude
   scheduled check-in around 10:20 AM and 3:35 PM Eastern; a GitHub schedule is the backup).
-- Data: Cboe's public 15-minute-delayed option chains (bid, ask, delta, IV, open interest) and daily
-  price history (Cboe, with Yahoo and Stooq as fallbacks).
+- Data: option chains with bid, ask, delta, IV and open interest from **Tradier's API** (15-minute
+  delayed on a free developer account), and daily price history from Yahoo (Stooq as fallback).
+- One-time setup: create a free developer account at https://developer.tradier.com, copy the
+  **sandbox access token**, and add it in GitHub → this repo → Settings → Secrets and variables →
+  Actions → New repository secret, named `TRADIER_TOKEN`. (With a Tradier brokerage account you can
+  use its live token instead and set a repository *variable* `TRADIER_BASE` = `https://api.tradier.com/v1`.)
+  Without the token the bot runs but can't price options, and says so.
 - Outside market hours, or on holidays, the bot does nothing.
 
 ## Setups (one contract per signal, at most one open trade per setup per ticker)

@@ -1,8 +1,9 @@
 """Paper-trade experiment: swing call/put strategies on SPY, QQQ, IWM and RSP, side by side.
 
 Nothing here places orders. Every run (twice a day on market days):
-  1. Reads 15-minute-delayed option chains and daily price history (Cboe's public
-     delayed-quote feed; Yahoo / Stooq as fallbacks for history).
+  1. Reads 15-minute-delayed option chains with greeks from Tradier's API (free
+     developer account; token in the TRADIER_TOKEN secret) and daily price history
+     (Yahoo, with Stooq as fallback).
   2. Checks every open paper trade against its stop, target and time exit, and
      closes it at the current BID if one is hit.
   3. Computes each setup's signal per ticker and, where a setup has no open trade
@@ -78,11 +79,13 @@ def log(msg):
 
 
 # ---------------------------------------------------------------- HTTP
-def get(url, retries=3, as_json=True):
+def get(url, retries=3, as_json=True, headers=None):
     last = None
     for i in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            h = {"User-Agent": UA, "Accept": "*/*"}
+            h.update(headers or {})
+            req = urllib.request.Request(url, headers=h)
             with urllib.request.urlopen(req, timeout=40) as r:
                 body = r.read().decode()
                 return json.loads(body) if as_json else body
@@ -93,42 +96,54 @@ def get(url, retries=3, as_json=True):
 
 
 # ---------------------------------------------------------------- data
-def fetch_chain(ticker):
-    """Cboe delayed quotes: {'timestamp', 'data': {'current_price', 'options': [...]}}."""
-    j = get(f"https://cdn.cboe.com/api/global/delayed_quotes/options/{ticker}.json")
-    d = j.get("data") or {}
-    spot = d.get("current_price") or d.get("close")
+def tradier(path, **params):
+    token = os.environ.get("TRADIER_TOKEN")
+    if not token:
+        raise RuntimeError("no TRADIER_TOKEN: add it as a repository secret (see options/README.md)")
+    base = os.environ.get("TRADIER_BASE") or "https://sandbox.tradier.com/v1"
+    url = f"{base}{path}?{urllib.parse.urlencode(params)}"
+    return get(url, headers={"Authorization": f"Bearer {token}", "Accept": "application/json"})
+
+
+def _as_list(x):
+    return x if isinstance(x, list) else ([x] if x else [])
+
+
+def fetch_chain(ticker, today):
+    """Tradier (15-min delayed on a free developer account): quote + chains with greeks.
+    Only Friday expirations from dte_min to 45 days, to keep the number of calls small."""
+    q = _as_list((tradier("/markets/quotes", symbols=ticker).get("quotes") or {}).get("quote"))[0]
+    spot = q.get("last") or q.get("close") or q.get("prevclose")
+    ts = None
+    if q.get("trade_date"):
+        ts = dt.datetime.fromtimestamp(q["trade_date"] / 1000, ET or dt.timezone.utc).strftime("%Y-%m-%d %H:%M:%S")
+    exps = _as_list((tradier("/markets/options/expirations", symbol=ticker).get("expirations") or {}).get("date"))
+    wanted = []
+    for e in exps:
+        d = dt.date.fromisoformat(e)
+        if CFG["dte_min"] <= (d - today).days <= 45 and d.weekday() == 4:
+            wanted.append(e)
     opts = []
-    for o in d.get("options") or []:
-        m = OCC.match(o.get("option", ""))
-        if not m:
-            continue
-        exp = dt.datetime.strptime(m.group(2), "%y%m%d").date()
-        iv = o.get("iv")
-        if iv is not None and iv > 3:
-            iv = iv / 100.0
-        opts.append({
-            "contract": o["option"], "expiry": exp, "right": "CALL" if m.group(3) == "C" else "PUT",
-            "strike": int(m.group(4)) / 1000.0,
-            "bid": float(o.get("bid") or 0), "ask": float(o.get("ask") or 0),
-            "delta": o.get("delta"), "iv": iv,
-            "oi": int(o.get("open_interest") or 0), "volume": int(o.get("volume") or 0),
-        })
-    return {"spot": float(spot) if spot else None, "timestamp": j.get("timestamp"), "options": opts}
+    for e in wanted:
+        ch = _as_list((tradier("/markets/options/chains", symbol=ticker, expiration=e,
+                               greeks="true").get("options") or {}).get("option"))
+        for o in ch:
+            g = o.get("greeks") or {}
+            iv = g.get("mid_iv") or g.get("smv_vol")
+            opts.append({
+                "contract": o["symbol"], "expiry": dt.date.fromisoformat(o["expiration_date"]),
+                "right": "CALL" if o.get("option_type") == "call" else "PUT",
+                "strike": float(o["strike"]),
+                "bid": float(o.get("bid") or 0), "ask": float(o.get("ask") or 0),
+                "delta": g.get("delta"), "iv": float(iv) if iv else None,
+                "oi": int(o.get("open_interest") or 0), "volume": int(o.get("volume") or 0),
+            })
+    return {"spot": float(spot) if spot else None, "timestamp": ts, "options": opts}
 
 
 def fetch_history(ticker):
-    """Daily bars, oldest first: [{'date','high','low','close'}]. Tries Cboe, Yahoo, Stooq."""
+    """Daily bars, oldest first: [{'date','high','low','close'}]. Tries Yahoo, then Stooq."""
     errors = []
-    try:
-        j = get(f"https://cdn.cboe.com/api/global/delayed_quotes/charts/historical/{ticker}.json")
-        bars = [{"date": b["date"][:10], "high": float(b["high"]), "low": float(b["low"]),
-                 "close": float(b["close"])} for b in j.get("data", []) if b.get("close")]
-        if len(bars) > 210:
-            return bars[-400:], "cboe"
-        errors.append(f"cboe: only {len(bars)} bars")
-    except Exception as e:  # noqa: BLE001
-        errors.append(f"cboe: {e}")
     try:
         j = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{ticker}?range=2y&interval=1d")
         r = j["chart"]["result"][0]
@@ -388,7 +403,7 @@ def run(now=None, chains=None, histories=None):
     for tk in CFG["tickers"]:
         if tk not in chains:
             try:
-                chains[tk] = fetch_chain(tk)
+                chains[tk] = fetch_chain(tk, today)
                 log(f"{tk}: chain {len(chains[tk]['options'])} options, spot {chains[tk]['spot']}, ts {chains[tk]['timestamp']}")
             except Exception as e:  # noqa: BLE001
                 log(f"{tk}: chain failed: {e}")

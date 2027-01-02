@@ -28,6 +28,9 @@ jobs:
       - name: Offline self-test
         run: python options/tests/test_offline.py
       - name: Paper-trade run
+        env:
+          TRADIER_TOKEN: ${{ secrets.TRADIER_TOKEN }}
+          TRADIER_BASE: ${{ vars.TRADIER_BASE }}
         run: python options/options_bot.py
       - name: Commit results
         run: |
