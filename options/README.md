@@ -6,7 +6,7 @@ Any real trade is placed by hand in Robinhood.
 
 ## How it runs
 - `.github/workflows/options.yml` runs `options_bot.py` twice per market day (started by a Claude
-  scheduled check-in around 10:20 AM and 3:35 PM Eastern; a GitHub schedule is the backup).
+  scheduled check-in around 12:15 PM and 3:40 PM Eastern; a GitHub schedule is the backup).
 - Data: option chains with bid, ask, delta, IV and open interest from **Tradier's API** (15-minute
   delayed on a free developer account), and daily price history from Yahoo (Stooq as fallback).
 - One-time setup: create a free developer account at https://developer.tradier.com, copy the
@@ -36,6 +36,7 @@ Any real trade is placed by hand in Robinhood.
 - `trades.csv` — every paper trade, open and closed, with entry/exit prices and P&L.
 - `scoreboard.csv` — per setup: trades, wins, P&L, ROI, open unrealized P&L.
 - `signals.csv` — the latest run's signal and action for every setup and ticker, plus indicators.
+- `run.csv` — when the latest run happened and what it did.
 - `latest.json` — the latest run: new entries, exits, open positions, scoreboard, log notes.
 
 Judge results only after many closed trades (50+ per setup) and compared with the random control.

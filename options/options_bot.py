@@ -486,6 +486,12 @@ def run(now=None, chains=None, histories=None):
         "open_positions": [t for t in trades if t["status"] == "open"],
         "scoreboard": board, "notes": LOG,
     }
+    write_csv(os.path.join(RESULTS, "run.csv"), [{
+        "run_utc": now_iso, "market_status": why_closed, "new_entries": len(entries), "exits": len(exits),
+        "open_trades": len(latest["open_positions"]), "quotes_timestamp": ts or ""}],
+        ["run_utc", "market_status", "new_entries", "exits", "open_trades", "quotes_timestamp"])
+    if not sig_rows and not os.path.exists(os.path.join(RESULTS, "signals.csv")):
+        write_csv(os.path.join(RESULTS, "signals.csv"), [], ["run_utc", "ticker", "setup", "signal", "reason", "action"])
     with open(os.path.join(RESULTS, "latest.json"), "w") as f:
         json.dump(latest, f, indent=1, default=str)
     return latest

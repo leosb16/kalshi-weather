@@ -1,12 +1,12 @@
 name: Options paper trades
 
 on:
-  # Normally started on demand by the twice-daily Claude check-in (about 10:20 AM and
-  # 3:35 PM Eastern). The schedule is only a backup: GitHub often starts it hours late,
+  # Normally started on demand by the twice-daily Claude check-in (about 12:15 PM and
+  # 3:40 PM Eastern). The schedule is only a backup: GitHub often starts it hours late,
   # and the bot does nothing outside market hours.
   schedule:
-    - cron: "20 15 * * 1-5"
-    - cron: "35 20 * * 1-5"
+    - cron: "15 17 * * 1-5"
+    - cron: "40 20 * * 1-5"
   workflow_dispatch: {}
 
 permissions:
