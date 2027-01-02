@@ -6,7 +6,7 @@ Any real trade is placed by hand in Robinhood.
 
 ## How it runs
 - `.github/workflows/options.yml` runs `options_bot.py` twice per market day (started by a Claude
-  scheduled check-in around 12:15 PM and 3:40 PM Eastern; a GitHub schedule is the backup).
+  scheduled check-in around 12:17 PM and 3:17 PM Eastern; a GitHub schedule is the backup).
 - Data: option chains with bid, ask, delta, IV and open interest from **Tradier's API** (15-minute
   delayed on a free developer account), and daily price history from Yahoo (Stooq as fallback).
 - One-time setup: create a free developer account at https://developer.tradier.com, copy the
