@@ -1,5 +1,5 @@
 {
- "run_utc": "2027-01-02T02:50:41Z",
+ "run_utc": "2027-01-02T03:12:31Z",
  "picks": [
   {
    "city": "Trenton",
@@ -11,105 +11,49 @@
    "ticker": "KXLOWTTTN-27JAN02-B30.5",
    "bracket": "30\u00b0 to 31\u00b0",
    "side": "NO",
-   "model_prob": 0.78,
-   "market_price": 0.49,
+   "model_prob": 0.775,
+   "market_price": 0.52,
    "fee": 0.0175,
-   "edge_taker": 0.273,
+   "edge_taker": 0.237,
    "limit_price": 0.41,
-   "edge_maker": 0.37,
-   "roi_taker": 0.556,
+   "edge_maker": 0.365,
+   "roi_taker": 0.457,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
-   "contracts": 20,
+   "contracts": 19,
    "volume": 485.0,
-   "forecast_center": 28.4,
+   "forecast_center": 28.5,
    "nws": 29,
-   "model_center": 28.2,
+   "model_center": 28.3,
    "sd": 2.55,
    "observed_high": null,
    "observed_low": null
   },
   {
-   "city": "San Francisco (SFO)",
-   "station": "KSFO",
-   "series": "KXHIGHTSFO",
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXHIGHCHI",
    "date": "2027-01-02",
    "lead_days": 1,
    "kind": "high",
-   "ticker": "KXHIGHTSFO-27JAN02-B56.5",
-   "bracket": "56\u00b0 to 57\u00b0",
+   "ticker": "KXHIGHCHI-27JAN02-B40.5",
+   "bracket": "40\u00b0 to 41\u00b0",
    "side": "NO",
-   "model_prob": 0.547,
-   "market_price": 0.25,
-   "fee": 0.0131,
-   "edge_taker": 0.283,
-   "limit_price": 0.22,
-   "edge_maker": 0.327,
-   "roi_taker": 1.134,
+   "model_prob": 0.668,
+   "market_price": 0.39,
+   "fee": 0.0167,
+   "edge_taker": 0.262,
+   "limit_price": 0.38,
+   "edge_maker": 0.288,
+   "roi_taker": 0.671,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
-   "contracts": 40,
-   "volume": 822.54,
-   "forecast_center": 56.2,
-   "nws": 55,
-   "model_center": 56.7,
-   "sd": 1.64,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "San Francisco (SFO)",
-   "station": "KSFO",
-   "series": "KXLOWTSFO",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTSFO-27JAN02-B49.5",
-   "bracket": "49\u00b0 to 50\u00b0",
-   "side": "NO",
-   "model_prob": 0.723,
-   "market_price": 0.54,
-   "fee": 0.0174,
-   "edge_taker": 0.165,
-   "limit_price": 0.41,
-   "edge_maker": 0.313,
-   "roi_taker": 0.306,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 18,
-   "volume": 150.6,
-   "forecast_center": 48.2,
-   "nws": 47,
-   "model_center": 48.6,
-   "sd": 2.47,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Washington (National)",
-   "station": "KDCA",
-   "series": "KXHIGHTDC",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTDC-27JAN02-B45.5",
-   "bracket": "45\u00b0 to 46\u00b0",
-   "side": "NO",
-   "model_prob": 0.608,
-   "market_price": 0.31,
-   "fee": 0.015,
-   "edge_taker": 0.283,
-   "limit_price": 0.3,
-   "edge_maker": 0.308,
-   "roi_taker": 0.912,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 32,
-   "volume": 980.57,
-   "forecast_center": 45.5,
-   "nws": 47,
-   "model_center": 45.1,
-   "sd": 1.95,
+   "contracts": 25,
+   "volume": 2072.94,
+   "forecast_center": 41.9,
+   "nws": 42,
+   "model_center": 41.9,
+   "sd": 1.55,
    "observed_high": null,
    "observed_low": null
   },
@@ -123,21 +67,77 @@
    "ticker": "KXLOWTDEN-27JAN02-T26",
    "bracket": "25\u00b0 or below",
    "side": "NO",
-   "model_prob": 0.954,
+   "model_prob": 0.952,
    "market_price": 0.71,
    "fee": 0.0144,
-   "edge_taker": 0.23,
+   "edge_taker": 0.228,
    "limit_price": 0.7,
-   "edge_maker": 0.254,
-   "roi_taker": 0.324,
+   "edge_maker": 0.252,
+   "roi_taker": 0.321,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 14,
-   "volume": 230.09,
-   "forecast_center": 30.0,
+   "volume": 234.09,
+   "forecast_center": 29.9,
    "nws": 31,
    "model_center": 29.6,
    "sd": 2.65,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXLOWTSFO",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTSFO-27JAN02-B49.5",
+   "bracket": "49\u00b0 to 50\u00b0",
+   "side": "NO",
+   "model_prob": 0.725,
+   "market_price": 0.54,
+   "fee": 0.0174,
+   "edge_taker": 0.167,
+   "limit_price": 0.48,
+   "edge_maker": 0.245,
+   "roi_taker": 0.31,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 18,
+   "volume": 150.6,
+   "forecast_center": 48.2,
+   "nws": 47,
+   "model_center": 48.6,
+   "sd": 2.47,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "station": "KSFO",
+   "series": "KXHIGHTSFO",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTSFO-27JAN02-B54.5",
+   "bracket": "54\u00b0 to 55\u00b0",
+   "side": "YES",
+   "model_prob": 0.292,
+   "market_price": 0.06,
+   "fee": 0.0039,
+   "edge_taker": 0.228,
+   "limit_price": 0.05,
+   "edge_maker": 0.242,
+   "roi_taker": 3.807,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 166,
+   "volume": 420.39,
+   "forecast_center": 56.2,
+   "nws": 55,
+   "model_center": 56.5,
+   "sd": 1.64,
    "observed_high": null,
    "observed_low": null
   },
@@ -155,8 +155,8 @@
    "market_price": 0.53,
    "fee": 0.0174,
    "edge_taker": 0.063,
-   "limit_price": 0.36,
-   "edge_maker": 0.25,
+   "limit_price": 0.37,
+   "edge_maker": 0.24,
    "roi_taker": 0.118,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
@@ -170,34 +170,6 @@
    "observed_low": null
   },
   {
-   "city": "Chicago (Midway)",
-   "station": "KMDW",
-   "series": "KXHIGHCHI",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHCHI-27JAN02-B40.5",
-   "bracket": "40\u00b0 to 41\u00b0",
-   "side": "NO",
-   "model_prob": 0.625,
-   "market_price": 0.39,
-   "fee": 0.0167,
-   "edge_taker": 0.218,
-   "limit_price": 0.38,
-   "edge_maker": 0.245,
-   "roi_taker": 0.559,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 25,
-   "volume": 1968.94,
-   "forecast_center": 41.7,
-   "nws": 42,
-   "model_center": 41.6,
-   "sd": 1.55,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
    "city": "Philadelphia",
    "station": "KPHL",
    "series": "KXHIGHPHIL",
@@ -207,13 +179,13 @@
    "ticker": "KXHIGHPHIL-27JAN02-B45.5",
    "bracket": "45\u00b0 to 46\u00b0",
    "side": "YES",
-   "model_prob": 0.33,
+   "model_prob": 0.326,
    "market_price": 0.12,
    "fee": 0.0074,
-   "edge_taker": 0.202,
+   "edge_taker": 0.198,
    "limit_price": 0.1,
-   "edge_maker": 0.23,
-   "roi_taker": 1.684,
+   "edge_maker": 0.226,
+   "roi_taker": 1.653,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 83,
@@ -224,34 +196,90 @@
    "sd": 1.43,
    "observed_high": null,
    "observed_low": null
+  },
+  {
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHAUS-27JAN02-B81.5",
+   "bracket": "81\u00b0 to 82\u00b0",
+   "side": "YES",
+   "model_prob": 0.239,
+   "market_price": 0.04,
+   "fee": 0.0027,
+   "edge_taker": 0.196,
+   "limit_price": 0.03,
+   "edge_maker": 0.209,
+   "roi_taker": 4.902,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 249,
+   "volume": 632.3,
+   "forecast_center": 79.5,
+   "nws": 79,
+   "model_center": 79.6,
+   "sd": 1.77,
+   "observed_high": null,
+   "observed_low": null
   }
  ],
  "other_candidates": [
   {
-   "city": "San Francisco (SFO)",
-   "station": "KSFO",
-   "series": "KXHIGHTSFO",
+   "city": "Austin (Bergstrom)",
+   "station": "KAUS",
+   "series": "KXHIGHAUS",
    "date": "2027-01-02",
    "lead_days": 1,
    "kind": "high",
-   "ticker": "KXHIGHTSFO-27JAN02-B54.5",
-   "bracket": "54\u00b0 to 55\u00b0",
+   "ticker": "KXHIGHAUS-27JAN02-B81.5",
+   "bracket": "81\u00b0 to 82\u00b0",
    "side": "YES",
-   "model_prob": 0.277,
-   "market_price": 0.06,
-   "fee": 0.0039,
-   "edge_taker": 0.213,
-   "limit_price": 0.05,
-   "edge_maker": 0.227,
-   "roi_taker": 3.558,
+   "model_prob": 0.239,
+   "market_price": 0.04,
+   "fee": 0.0027,
+   "edge_taker": 0.196,
+   "limit_price": 0.03,
+   "edge_maker": 0.209,
+   "roi_taker": 4.902,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
-   "contracts": 166,
-   "volume": 420.39,
-   "forecast_center": 56.2,
-   "nws": 55,
-   "model_center": 56.7,
-   "sd": 1.64,
+   "contracts": 249,
+   "volume": 632.3,
+   "forecast_center": 79.5,
+   "nws": 79,
+   "model_center": 79.6,
+   "sd": 1.77,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Houston (Hobby)",
+   "station": "KHOU",
+   "series": "KXLOWTHOU",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTHOU-27JAN02-B64.5",
+   "bracket": "64\u00b0 to 65\u00b0",
+   "side": "YES",
+   "model_prob": 0.278,
+   "market_price": 0.18,
+   "fee": 0.0103,
+   "edge_taker": 0.088,
+   "limit_price": 0.07,
+   "edge_maker": 0.208,
+   "roi_taker": 0.488,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 55,
+   "volume": 55.52,
+   "forecast_center": 62.8,
+   "nws": 64,
+   "model_center": 62.4,
+   "sd": 1.77,
    "observed_high": null,
    "observed_low": null
   },
@@ -312,34 +340,6 @@
    "observed_low": null
   },
   {
-   "city": "Austin (Bergstrom)",
-   "station": "KAUS",
-   "series": "KXHIGHAUS",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHAUS-27JAN02-B81.5",
-   "bracket": "81\u00b0 to 82\u00b0",
-   "side": "YES",
-   "model_prob": 0.228,
-   "market_price": 0.04,
-   "fee": 0.0027,
-   "edge_taker": 0.186,
-   "limit_price": 0.03,
-   "edge_maker": 0.198,
-   "roi_taker": 4.644,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 249,
-   "volume": 632.3,
-   "forecast_center": 79.4,
-   "nws": 79,
-   "model_center": 79.5,
-   "sd": 1.77,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
    "city": "Denver (DEN)",
    "station": "KDEN",
    "series": "KXLOWTDEN",
@@ -349,18 +349,18 @@
    "ticker": "KXLOWTDEN-27JAN02-B30.5",
    "bracket": "30\u00b0 to 31\u00b0",
    "side": "YES",
-   "model_prob": 0.288,
+   "model_prob": 0.287,
    "market_price": 0.1,
    "fee": 0.0063,
-   "edge_taker": 0.182,
+   "edge_taker": 0.181,
    "limit_price": 0.09,
-   "edge_maker": 0.198,
-   "roi_taker": 1.822,
+   "edge_maker": 0.197,
+   "roi_taker": 1.81,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 99,
    "volume": 333.0,
-   "forecast_center": 30.0,
+   "forecast_center": 29.9,
    "nws": 31,
    "model_center": 29.6,
    "sd": 2.65,
@@ -368,30 +368,30 @@
    "observed_low": null
   },
   {
-   "city": "Houston (Hobby)",
-   "station": "KHOU",
-   "series": "KXLOWTHOU",
+   "city": "San Antonio",
+   "station": "KSAT",
+   "series": "KXLOWTSATX",
    "date": "2027-01-02",
    "lead_days": 1,
    "kind": "low",
-   "ticker": "KXLOWTHOU-27JAN02-B64.5",
-   "bracket": "64\u00b0 to 65\u00b0",
-   "side": "YES",
-   "model_prob": 0.25,
-   "market_price": 0.17,
-   "fee": 0.0099,
-   "edge_taker": 0.07,
-   "limit_price": 0.07,
-   "edge_maker": 0.18,
-   "roi_taker": 0.411,
+   "ticker": "KXLOWTSATX-27JAN02-T66",
+   "bracket": "67\u00b0 or above",
+   "side": "NO",
+   "model_prob": 0.962,
+   "market_price": 0.84,
+   "fee": 0.0094,
+   "edge_taker": 0.112,
+   "limit_price": 0.78,
+   "edge_maker": 0.182,
+   "roi_taker": 0.134,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
-   "contracts": 58,
-   "volume": 55.52,
+   "contracts": 11,
+   "volume": 557.9,
    "forecast_center": 62.6,
    "nws": 64,
    "model_center": 62.1,
-   "sd": 1.89,
+   "sd": 2.21,
    "observed_high": null,
    "observed_low": null
   },
@@ -405,20 +405,20 @@
    "ticker": "KXHIGHTHOU-27JAN02-B79.5",
    "bracket": "79\u00b0 to 80\u00b0",
    "side": "YES",
-   "model_prob": 0.209,
+   "model_prob": 0.206,
    "market_price": 0.04,
    "fee": 0.0027,
-   "edge_taker": 0.166,
+   "edge_taker": 0.163,
    "limit_price": 0.03,
-   "edge_maker": 0.179,
-   "roi_taker": 4.158,
+   "edge_maker": 0.176,
+   "roi_taker": 4.087,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 249,
    "volume": 168.67,
    "forecast_center": 77.3,
    "nws": 76,
-   "model_center": 77.8,
+   "model_center": 77.7,
    "sd": 1.62,
    "observed_high": null,
    "observed_low": null
@@ -433,13 +433,13 @@
    "ticker": "KXHIGHNY-27JAN02-B42.5",
    "bracket": "42\u00b0 to 43\u00b0",
    "side": "NO",
-   "model_prob": 0.55,
+   "model_prob": 0.546,
    "market_price": 0.39,
    "fee": 0.0167,
-   "edge_taker": 0.143,
+   "edge_taker": 0.139,
    "limit_price": 0.38,
-   "edge_maker": 0.17,
-   "roi_taker": 0.367,
+   "edge_maker": 0.166,
+   "roi_taker": 0.358,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 25,
@@ -461,105 +461,21 @@
    "ticker": "KXHIGHPHIL-27JAN02-B41.5",
    "bracket": "41\u00b0 to 42\u00b0",
    "side": "NO",
-   "model_prob": 0.865,
-   "market_price": 0.73,
-   "fee": 0.0138,
-   "edge_taker": 0.121,
+   "model_prob": 0.862,
+   "market_price": 0.71,
+   "fee": 0.0144,
+   "edge_taker": 0.138,
    "limit_price": 0.7,
-   "edge_maker": 0.165,
-   "roi_taker": 0.166,
+   "edge_maker": 0.162,
+   "roi_taker": 0.194,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
-   "contracts": 13,
+   "contracts": 14,
    "volume": 970.32,
    "forecast_center": 44.0,
    "nws": 44,
    "model_center": 44.0,
    "sd": 1.43,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "New Orleans (MSY)",
-   "station": "KMSY",
-   "series": "KXHIGHTNOLA",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "high",
-   "ticker": "KXHIGHTNOLA-27JAN02-B72.5",
-   "bracket": "72\u00b0 to 73\u00b0",
-   "side": "NO",
-   "model_prob": 0.605,
-   "market_price": 0.45,
-   "fee": 0.0173,
-   "edge_taker": 0.138,
-   "limit_price": 0.44,
-   "edge_maker": 0.165,
-   "roi_taker": 0.307,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 22,
-   "volume": 253.19,
-   "forecast_center": 72.9,
-   "nws": 72,
-   "model_center": 73.2,
-   "sd": 1.89,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Houston (Hobby)",
-   "station": "KHOU",
-   "series": "KXLOWTHOU",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTHOU-27JAN02-B60.5",
-   "bracket": "60\u00b0 to 61\u00b0",
-   "side": "NO",
-   "model_prob": 0.765,
-   "market_price": 0.68,
-   "fee": 0.0152,
-   "edge_taker": 0.07,
-   "limit_price": 0.6,
-   "edge_maker": 0.165,
-   "roi_taker": 0.103,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 14,
-   "volume": 245.0,
-   "forecast_center": 62.6,
-   "nws": 64,
-   "model_center": 62.1,
-   "sd": 1.89,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Chicago (Midway)",
-   "station": "KMDW",
-   "series": "KXLOWTCHI",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTCHI-27JAN02-B30.5",
-   "bracket": "30\u00b0 to 31\u00b0",
-   "side": "YES",
-   "model_prob": 0.221,
-   "market_price": 0.14,
-   "fee": 0.0084,
-   "edge_taker": 0.073,
-   "limit_price": 0.06,
-   "edge_maker": 0.161,
-   "roi_taker": 0.518,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 71,
-   "volume": 205.79,
-   "forecast_center": 32.6,
-   "nws": 34,
-   "model_center": 32.1,
-   "sd": 1.63,
    "observed_high": null,
    "observed_low": null
   },
@@ -573,49 +489,21 @@
    "ticker": "KXLOWTPHIL-27JAN02-B33.5",
    "bracket": "33\u00b0 to 34\u00b0",
    "side": "NO",
-   "model_prob": 0.496,
+   "model_prob": 0.49,
    "market_price": 0.43,
    "fee": 0.0172,
-   "edge_taker": 0.048,
+   "edge_taker": 0.043,
    "limit_price": 0.34,
-   "edge_maker": 0.156,
-   "roi_taker": 0.112,
+   "edge_maker": 0.15,
+   "roi_taker": 0.1,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 23,
    "volume": 463.0,
-   "forecast_center": 33.0,
+   "forecast_center": 33.1,
    "nws": 33,
-   "model_center": 33.0,
+   "model_center": 33.1,
    "sd": 1.39,
-   "observed_high": null,
-   "observed_low": null
-  },
-  {
-   "city": "Chicago (Midway)",
-   "station": "KMDW",
-   "series": "KXLOWTCHI",
-   "date": "2027-01-02",
-   "lead_days": 1,
-   "kind": "low",
-   "ticker": "KXLOWTCHI-27JAN02-B34.5",
-   "bracket": "34\u00b0 to 35\u00b0",
-   "side": "NO",
-   "model_prob": 0.747,
-   "market_price": 0.66,
-   "fee": 0.0157,
-   "edge_taker": 0.071,
-   "limit_price": 0.6,
-   "edge_maker": 0.147,
-   "roi_taker": 0.108,
-   "confidence": "high",
-   "suggested_stake_usd": 10.0,
-   "contracts": 15,
-   "volume": 569.6,
-   "forecast_center": 32.6,
-   "nws": 34,
-   "model_center": 32.1,
-   "sd": 1.63,
    "observed_high": null,
    "observed_low": null
   },
@@ -629,21 +517,133 @@
    "ticker": "KXHIGHLAX-27JAN02-B64.5",
    "bracket": "64\u00b0 to 65\u00b0",
    "side": "NO",
-   "model_prob": 0.881,
-   "market_price": 0.75,
-   "fee": 0.0131,
-   "edge_taker": 0.118,
-   "limit_price": 0.74,
-   "edge_maker": 0.141,
-   "roi_taker": 0.157,
+   "model_prob": 0.876,
+   "market_price": 0.74,
+   "fee": 0.0135,
+   "edge_taker": 0.122,
+   "limit_price": 0.73,
+   "edge_maker": 0.146,
+   "roi_taker": 0.165,
    "confidence": "high",
    "suggested_stake_usd": 10.0,
    "contracts": 13,
-   "volume": 478.82,
-   "forecast_center": 61.0,
+   "volume": 687.23,
+   "forecast_center": 61.1,
    "nws": 62,
-   "model_center": 60.7,
+   "model_center": 60.8,
    "sd": 2.37,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "New Orleans (MSY)",
+   "station": "KMSY",
+   "series": "KXHIGHTNOLA",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHTNOLA-27JAN02-B74.5",
+   "bracket": "74\u00b0 to 75\u00b0",
+   "side": "NO",
+   "model_prob": 0.715,
+   "market_price": 0.63,
+   "fee": 0.0163,
+   "edge_taker": 0.069,
+   "limit_price": 0.57,
+   "edge_maker": 0.145,
+   "roi_taker": 0.109,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 15,
+   "volume": 293.92,
+   "forecast_center": 72.8,
+   "nws": 72,
+   "model_center": 73.1,
+   "sd": 1.89,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXHIGHCHI",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "high",
+   "ticker": "KXHIGHCHI-27JAN02-B42.5",
+   "bracket": "42\u00b0 to 43\u00b0",
+   "side": "YES",
+   "model_prob": 0.454,
+   "market_price": 0.32,
+   "fee": 0.0152,
+   "edge_taker": 0.118,
+   "limit_price": 0.31,
+   "edge_maker": 0.144,
+   "roi_taker": 0.37,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 31,
+   "volume": 3094.79,
+   "forecast_center": 41.9,
+   "nws": 42,
+   "model_center": 41.9,
+   "sd": 1.55,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXLOWTCHI",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTCHI-27JAN02-B34.5",
+   "bracket": "34\u00b0 to 35\u00b0",
+   "side": "NO",
+   "model_prob": 0.732,
+   "market_price": 0.62,
+   "fee": 0.0165,
+   "edge_taker": 0.095,
+   "limit_price": 0.59,
+   "edge_maker": 0.142,
+   "roi_taker": 0.154,
+   "confidence": "high",
+   "suggested_stake_usd": 10.0,
+   "contracts": 16,
+   "volume": 637.6,
+   "forecast_center": 32.7,
+   "nws": 34,
+   "model_center": 32.3,
+   "sd": 1.63,
+   "observed_high": null,
+   "observed_low": null
+  },
+  {
+   "city": "Chicago (Midway)",
+   "station": "KMDW",
+   "series": "KXLOWTCHI",
+   "date": "2027-01-02",
+   "lead_days": 1,
+   "kind": "low",
+   "ticker": "KXLOWTCHI-27JAN02-B30.5",
+   "bracket": "30\u00b0 to 31\u00b0",
+   "side": "YES",
+   "model_prob": 0.207,
+   "market_price": 0.14,
+   "fee": 0.0084,
+   "edge_taker": 0.058,
+   "limit_price": 0.07,
+   "edge_maker": 0.137,
+   "roi_taker": 0.416,
+   "confidence": "high",
+   "suggested_stake_usd": 9.68,
+   "contracts": 69,
+   "volume": 205.79,
+   "forecast_center": 32.7,
+   "nws": 34,
+   "model_center": 32.3,
+   "sd": 1.63,
    "observed_high": null,
    "observed_low": null
   }
@@ -657,7 +657,7 @@
   "roi": -0.167,
   "brier_model": 0.2757,
   "brier_market": 0.2094,
-  "open": 26
+  "open": 28
  },
  "setups": {
   "experiment_start": "2026-12-28",
@@ -665,10 +665,10 @@
    {
     "setup": "A Baseline (bot as is)",
     "approach": "current bot, same-day and next-day, model probability, market orders",
-    "picks": 81,
+    "picks": 83,
     "settled": 56,
     "unfilled": 0,
-    "open": 25,
+    "open": 27,
     "wins": 16,
     "win_rate": 0.286,
     "pnl_per_contract_total": -6.24,
@@ -713,10 +713,10 @@
    {
     "setup": "E Limit orders",
     "approach": "next-day, bot's model, buy only with a limit order at the bid + 1c",
-    "picks": 84,
+    "picks": 86,
     "settled": 15,
     "unfilled": 42,
-    "open": 27,
+    "open": 29,
     "wins": 3,
     "win_rate": 0.2,
     "pnl_per_contract_total": -1.52,
@@ -725,10 +725,10 @@
    {
     "setup": "F Fade longshots",
     "approach": "next-day, buy NO on brackets priced <= 15c YES when the model gives under half that",
-    "picks": 10,
+    "picks": 11,
     "settled": 9,
     "unfilled": 0,
-    "open": 1,
+    "open": 2,
     "wins": 9,
     "win_rate": 1.0,
     "pnl_per_contract_total": 0.89,
@@ -757,15 +757,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 79,
-   "model_center": 79.5,
+   "model_center": 79.6,
    "model_means": {
     "gfs_seamless": 79.2,
     "ecmwf_ifs025": 78.5,
-    "icon_seamless": 78.7,
+    "icon_seamless": 79.1,
     "gem_seamless": 81.8,
     "ensemble_raw": 75.8
    },
-   "center": 79.4,
+   "center": 79.5,
    "sd": 1.77,
    "observed_high": null,
    "observed_low": null,
@@ -783,11 +783,11 @@
    },
    "market_favorite": {
     "bracket": "77\u00b0 to 78\u00b0",
-    "yes_ask": 0.6
+    "yes_ask": 0.61
    },
    "model_favorite": {
     "bracket": "79\u00b0 to 80\u00b0",
-    "prob": 0.427
+    "prob": 0.428
    },
    "brackets": [
     {
@@ -806,18 +806,18 @@
      "label": "76\u00b0 or below",
      "lo": null,
      "hi": 76,
-     "model_p": 0.05,
+     "model_p": 0.046,
      "yes_bid": 0.08,
      "yes_ask": 0.09,
      "no_ask": 0.92,
-     "volume": 715.79
+     "volume": 717.95
     },
     {
      "ticker": "KXHIGHAUS-27JAN02-B83.5",
      "label": "83\u00b0 to 84\u00b0",
      "lo": 83,
      "hi": 84,
-     "model_p": 0.038,
+     "model_p": 0.042,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -828,7 +828,7 @@
      "label": "81\u00b0 to 82\u00b0",
      "lo": 81,
      "hi": 82,
-     "model_p": 0.228,
+     "model_p": 0.239,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
@@ -839,22 +839,22 @@
      "label": "79\u00b0 to 80\u00b0",
      "lo": 79,
      "hi": 80,
-     "model_p": 0.427,
+     "model_p": 0.428,
      "yes_bid": 0.3,
      "yes_ask": 0.31,
      "no_ask": 0.7,
-     "volume": 3707.06
+     "volume": 3807.06
     },
     {
      "ticker": "KXHIGHAUS-27JAN02-B77.5",
      "label": "77\u00b0 to 78\u00b0",
      "lo": 77,
      "hi": 78,
-     "model_p": 0.254,
+     "model_p": 0.243,
      "yes_bid": 0.58,
-     "yes_ask": 0.6,
+     "yes_ask": 0.61,
      "no_ask": 0.42,
-     "volume": 2447.37
+     "volume": 2599.37
     }
    ]
   },
@@ -866,15 +866,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 42,
-   "model_center": 41.6,
+   "model_center": 41.9,
    "model_means": {
     "gfs_seamless": 42.5,
     "ecmwf_ifs025": 40.0,
-    "icon_seamless": 40.7,
+    "icon_seamless": 42.1,
     "gem_seamless": 43.0,
     "ensemble_raw": 39.4
    },
-   "center": 41.7,
+   "center": 41.9,
    "sd": 1.55,
    "observed_high": null,
    "observed_low": null,
@@ -896,7 +896,7 @@
    },
    "model_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "prob": 0.425
+    "prob": 0.454
    },
    "brackets": [
     {
@@ -904,7 +904,7 @@
      "label": "46\u00b0 or above",
      "lo": 46,
      "hi": null,
-     "model_p": 0.007,
+     "model_p": 0.011,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -915,7 +915,7 @@
      "label": "37\u00b0 or below",
      "lo": null,
      "hi": 37,
-     "model_p": 0.004,
+     "model_p": 0.002,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -926,7 +926,7 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.112,
+     "model_p": 0.145,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -937,33 +937,33 @@
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.425,
-     "yes_bid": 0.28,
-     "yes_ask": 0.31,
-     "no_ask": 0.72,
-     "volume": 3014.79
+     "model_p": 0.454,
+     "yes_bid": 0.3,
+     "yes_ask": 0.32,
+     "no_ask": 0.7,
+     "volume": 3094.79
     },
     {
      "ticker": "KXHIGHCHI-27JAN02-B40.5",
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.375,
+     "model_p": 0.332,
      "yes_bid": 0.61,
      "yes_ask": 0.62,
      "no_ask": 0.39,
-     "volume": 1968.94
+     "volume": 2072.94
     },
     {
      "ticker": "KXHIGHCHI-27JAN02-B38.5",
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.077,
+     "model_p": 0.056,
      "yes_bid": 0.08,
      "yes_ask": 0.09,
      "no_ask": 0.92,
-     "volume": 1432.99
+     "volume": 1472.15
     }
    ]
   },
@@ -979,11 +979,11 @@
    "model_means": {
     "gfs_seamless": 61.4,
     "ecmwf_ifs025": 60.2,
-    "icon_seamless": 61.8,
+    "icon_seamless": 62.0,
     "gem_seamless": 60.6,
     "ensemble_raw": 56.0
    },
-   "center": 60.2,
+   "center": 60.3,
    "sd": 1.72,
    "observed_high": null,
    "observed_low": null,
@@ -1005,7 +1005,7 @@
    },
    "model_favorite": {
     "bracket": "60\u00b0 to 61\u00b0",
-    "prob": 0.436
+    "prob": 0.437
    },
    "brackets": [
     {
@@ -1013,7 +1013,7 @@
      "label": "64\u00b0 or above",
      "lo": 64,
      "hi": null,
-     "model_p": 0.029,
+     "model_p": 0.03,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
@@ -1035,7 +1035,7 @@
      "label": "62\u00b0 to 63\u00b0",
      "lo": 62,
      "hi": 63,
-     "model_p": 0.204,
+     "model_p": 0.209,
      "yes_bid": 0.25,
      "yes_ask": 0.26,
      "no_ask": 0.75,
@@ -1046,29 +1046,29 @@
      "label": "60\u00b0 to 61\u00b0",
      "lo": 60,
      "hi": 61,
-     "model_p": 0.436,
+     "model_p": 0.437,
      "yes_bid": 0.39,
      "yes_ask": 0.41,
      "no_ask": 0.61,
-     "volume": 709.54
+     "volume": 717.51
     },
     {
      "ticker": "KXHIGHDEN-27JAN02-B58.5",
      "label": "58\u00b0 to 59\u00b0",
      "lo": 58,
      "hi": 59,
-     "model_p": 0.277,
-     "yes_bid": 0.29,
+     "model_p": 0.272,
+     "yes_bid": 0.24,
      "yes_ask": 0.3,
-     "no_ask": 0.71,
-     "volume": 886.29
+     "no_ask": 0.76,
+     "volume": 903.29
     },
     {
      "ticker": "KXHIGHDEN-27JAN02-B56.5",
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.052,
+     "model_p": 0.05,
      "yes_bid": 0.04,
      "yes_ask": 0.05,
      "no_ask": 0.96,
@@ -1084,15 +1084,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 62,
-   "model_center": 60.7,
+   "model_center": 60.8,
    "model_means": {
     "gfs_seamless": 59.0,
     "ecmwf_ifs025": 63.3,
-    "icon_seamless": 62.0,
+    "icon_seamless": 62.4,
     "gem_seamless": 58.5,
     "ensemble_raw": 60.4
    },
-   "center": 61.0,
+   "center": 61.1,
    "sd": 2.37,
    "observed_high": null,
    "observed_low": null,
@@ -1110,11 +1110,11 @@
    },
    "market_favorite": {
     "bracket": "62\u00b0 to 63\u00b0",
-    "yes_ask": 0.64
+    "yes_ask": 0.61
    },
    "model_favorite": {
     "bracket": "61\u00b0 or below",
-    "prob": 0.578
+    "prob": 0.566
    },
    "brackets": [
     {
@@ -1133,11 +1133,11 @@
      "label": "61\u00b0 or below",
      "lo": null,
      "hi": 61,
-     "model_p": 0.578,
-     "yes_bid": 0.1,
-     "yes_ask": 0.11,
-     "no_ask": 0.9,
-     "volume": 3842.22
+     "model_p": 0.566,
+     "yes_bid": 0.09,
+     "yes_ask": 0.1,
+     "no_ask": 0.91,
+     "volume": 3843.22
     },
     {
      "ticker": "KXHIGHLAX-27JAN02-B68.5",
@@ -1155,7 +1155,7 @@
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.026,
+     "model_p": 0.028,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -1166,21 +1166,21 @@
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.119,
-     "yes_bid": 0.25,
-     "yes_ask": 0.26,
-     "no_ask": 0.75,
-     "volume": 478.82
+     "model_p": 0.124,
+     "yes_bid": 0.26,
+     "yes_ask": 0.27,
+     "no_ask": 0.74,
+     "volume": 687.23
     },
     {
      "ticker": "KXHIGHLAX-27JAN02-B62.5",
      "label": "62\u00b0 to 63\u00b0",
      "lo": 62,
      "hi": 63,
-     "model_p": 0.273,
-     "yes_bid": 0.62,
-     "yes_ask": 0.64,
-     "no_ask": 0.38,
+     "model_p": 0.278,
+     "yes_bid": 0.6,
+     "yes_ask": 0.61,
+     "no_ask": 0.4,
      "volume": 1773.86
     }
    ]
@@ -1193,15 +1193,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 72,
-   "model_center": 75.4,
+   "model_center": 75.5,
    "model_means": {
     "gfs_seamless": 78.9,
     "ecmwf_ifs025": 74.9,
-    "icon_seamless": 74.3,
+    "icon_seamless": 74.9,
     "gem_seamless": 73.5,
     "ensemble_raw": 72.9
    },
-   "center": 74.5,
+   "center": 74.7,
    "sd": 2.74,
    "observed_high": null,
    "observed_low": null,
@@ -1231,7 +1231,7 @@
      "label": "78\u00b0 or above",
      "lo": 78,
      "hi": null,
-     "model_p": 0.14,
+     "model_p": 0.149,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1242,7 +1242,7 @@
      "label": "69\u00b0 or below",
      "lo": null,
      "hi": 69,
-     "model_p": 0.033,
+     "model_p": 0.03,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1253,10 +1253,10 @@
      "label": "76\u00b0 to 77\u00b0",
      "lo": 76,
      "hi": 77,
-     "model_p": 0.224,
-     "yes_bid": 0.12,
+     "model_p": 0.23,
+     "yes_bid": 0.11,
      "yes_ask": 0.13,
-     "no_ask": 0.88,
+     "no_ask": 0.89,
      "volume": 731.29
     },
     {
@@ -1265,28 +1265,28 @@
      "lo": 74,
      "hi": 75,
      "model_p": 0.285,
-     "yes_bid": 0.75,
+     "yes_bid": 0.73,
      "yes_ask": 0.76,
-     "no_ask": 0.25,
-     "volume": 1234.01
+     "no_ask": 0.27,
+     "volume": 1373.38
     },
     {
      "ticker": "KXHIGHMIA-27JAN02-B72.5",
      "label": "72\u00b0 to 73\u00b0",
      "lo": 72,
      "hi": 73,
-     "model_p": 0.218,
-     "yes_bid": 0.1,
-     "yes_ask": 0.11,
-     "no_ask": 0.9,
-     "volume": 1114.04
+     "model_p": 0.212,
+     "yes_bid": 0.11,
+     "yes_ask": 0.12,
+     "no_ask": 0.89,
+     "volume": 1140.94
     },
     {
      "ticker": "KXHIGHMIA-27JAN02-B70.5",
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.1,
+     "model_p": 0.094,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1306,7 +1306,7 @@
    "model_means": {
     "gfs_seamless": 40.2,
     "ecmwf_ifs025": 42.4,
-    "icon_seamless": 41.9,
+    "icon_seamless": 42.0,
     "gem_seamless": 41.2,
     "ensemble_raw": 39.0
    },
@@ -1332,7 +1332,7 @@
    },
    "model_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "prob": 0.45
+    "prob": 0.454
    },
    "brackets": [
     {
@@ -1351,11 +1351,11 @@
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.057,
+     "model_p": 0.056,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "no_ask": 0.98,
-     "volume": 1163.72
+     "volume": 1190.66
     },
     {
      "ticker": "KXHIGHNY-27JAN02-B46.5",
@@ -1366,25 +1366,25 @@
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1789.7
+     "volume": 1883.84
     },
     {
      "ticker": "KXHIGHNY-27JAN02-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.068,
+     "model_p": 0.07,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
-     "volume": 2203.63
+     "volume": 2344.17
     },
     {
      "ticker": "KXHIGHNY-27JAN02-B42.5",
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.45,
+     "model_p": 0.454,
      "yes_bid": 0.61,
      "yes_ask": 0.62,
      "no_ask": 0.39,
@@ -1395,10 +1395,10 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.423,
-     "yes_bid": 0.3,
+     "model_p": 0.419,
+     "yes_bid": 0.31,
      "yes_ask": 0.33,
-     "no_ask": 0.7,
+     "no_ask": 0.69,
      "volume": 770.33
     }
    ]
@@ -1415,7 +1415,7 @@
    "model_means": {
     "gfs_seamless": 42.9,
     "ecmwf_ifs025": 43.2,
-    "icon_seamless": 44.7,
+    "icon_seamless": 44.6,
     "gem_seamless": 45.4,
     "ensemble_raw": 39.9
    },
@@ -1441,7 +1441,7 @@
    },
    "model_favorite": {
     "bracket": "43\u00b0 to 44\u00b0",
-    "prob": 0.486
+    "prob": 0.488
    },
    "brackets": [
     {
@@ -1471,7 +1471,7 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.041,
+     "model_p": 0.04,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1482,7 +1482,7 @@
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.33,
+     "model_p": 0.326,
      "yes_bid": 0.09,
      "yes_ask": 0.12,
      "no_ask": 0.91,
@@ -1493,7 +1493,7 @@
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.486,
+     "model_p": 0.488,
      "yes_bid": 0.54,
      "yes_ask": 0.55,
      "no_ask": 0.46,
@@ -1504,10 +1504,10 @@
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.135,
-     "yes_bid": 0.27,
+     "model_p": 0.138,
+     "yes_bid": 0.29,
      "yes_ask": 0.31,
-     "no_ask": 0.73,
+     "no_ask": 0.71,
      "volume": 970.32
     }
    ]
@@ -1520,16 +1520,16 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 60,
-   "model_center": 62.4,
+   "model_center": 62.5,
    "model_means": {
     "gfs_seamless": 60.9,
     "ecmwf_ifs025": 60.0,
-    "icon_seamless": 65.4,
+    "icon_seamless": 65.8,
     "gem_seamless": 63.2,
     "ensemble_raw": 58.8
    },
-   "center": 61.8,
-   "sd": 2.67,
+   "center": 61.9,
+   "sd": 2.86,
    "observed_high": null,
    "observed_low": null,
    "confidence": "medium",
@@ -1545,12 +1545,12 @@
     "resid_mean": 0.0
    },
    "market_favorite": {
-    "bracket": "63\u00b0 to 64\u00b0",
-    "yes_ask": 0.33
+    "bracket": "61\u00b0 to 62\u00b0",
+    "yes_ask": 0.34
    },
    "model_favorite": {
     "bracket": "61\u00b0 to 62\u00b0",
-    "prob": 0.291
+    "prob": 0.271
    },
    "brackets": [
     {
@@ -1558,10 +1558,10 @@
      "label": "65\u00b0 or above",
      "lo": 65,
      "hi": null,
-     "model_p": 0.156,
-     "yes_bid": 0.17,
+     "model_p": 0.18,
+     "yes_bid": 0.16,
      "yes_ask": 0.19,
-     "no_ask": 0.83,
+     "no_ask": 0.84,
      "volume": 1101.15
     },
     {
@@ -1569,7 +1569,7 @@
      "label": "56\u00b0 or below",
      "lo": null,
      "hi": 56,
-     "model_p": 0.023,
+     "model_p": 0.03,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1580,31 +1580,31 @@
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.241,
+     "model_p": 0.234,
      "yes_bid": 0.31,
      "yes_ask": 0.33,
      "no_ask": 0.69,
-     "volume": 302.38
+     "volume": 323.93
     },
     {
      "ticker": "KXHIGHTATL-27JAN02-B61.5",
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.291,
-     "yes_bid": 0.3,
-     "yes_ask": 0.33,
-     "no_ask": 0.7,
-     "volume": 343.13
+     "model_p": 0.271,
+     "yes_bid": 0.31,
+     "yes_ask": 0.34,
+     "no_ask": 0.69,
+     "volume": 371.36
     },
     {
      "ticker": "KXHIGHTATL-27JAN02-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.205,
+     "model_p": 0.196,
      "yes_bid": 0.12,
-     "yes_ask": 0.14,
+     "yes_ask": 0.15,
      "no_ask": 0.88,
      "volume": 269.04
     },
@@ -1613,7 +1613,7 @@
      "label": "57\u00b0 to 58\u00b0",
      "lo": 57,
      "hi": 58,
-     "model_p": 0.084,
+     "model_p": 0.089,
      "yes_bid": 0.02,
      "yes_ask": 0.03,
      "no_ask": 0.98,
@@ -1629,15 +1629,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 41,
-   "model_center": 38.9,
+   "model_center": 38.8,
    "model_means": {
     "gfs_seamless": 40.9,
     "ecmwf_ifs025": 40.1,
-    "icon_seamless": 37.8,
+    "icon_seamless": 37.4,
     "gem_seamless": 37.0,
     "ensemble_raw": 37.2
    },
-   "center": 39.5,
+   "center": 39.4,
    "sd": 1.92,
    "observed_high": null,
    "observed_low": null,
@@ -1678,7 +1678,7 @@
      "label": "36\u00b0 or below",
      "lo": null,
      "hi": 36,
-     "model_p": 0.062,
+     "model_p": 0.067,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -1689,7 +1689,7 @@
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.052,
+     "model_p": 0.048,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1700,7 +1700,7 @@
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.237,
+     "model_p": 0.228,
      "yes_bid": 0.1,
      "yes_ask": 0.12,
      "no_ask": 0.9,
@@ -1715,14 +1715,14 @@
      "yes_bid": 0.46,
      "yes_ask": 0.49,
      "no_ask": 0.54,
-     "volume": 101.45
+     "volume": 122.49
     },
     {
      "ticker": "KXHIGHTBOS-27JAN02-B37.5",
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.247,
+     "model_p": 0.256,
      "yes_bid": 0.36,
      "yes_ask": 0.38,
      "no_ask": 0.64,
@@ -1738,11 +1738,11 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 74,
-   "model_center": 77.2,
+   "model_center": 77.1,
    "model_means": {
     "gfs_seamless": 74.6,
     "ecmwf_ifs025": 77.8,
-    "icon_seamless": 76.8,
+    "icon_seamless": 76.6,
     "gem_seamless": 79.6,
     "ensemble_raw": 72.6
    },
@@ -1764,7 +1764,7 @@
    },
    "market_favorite": {
     "bracket": "74\u00b0 to 75\u00b0",
-    "yes_ask": 0.6
+    "yes_ask": 0.62
    },
    "model_favorite": {
     "bracket": "76\u00b0 to 77\u00b0",
@@ -1776,7 +1776,7 @@
      "label": "82\u00b0 or above",
      "lo": 82,
      "hi": null,
-     "model_p": 0.02,
+     "model_p": 0.019,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1787,9 +1787,9 @@
      "label": "73\u00b0 or below",
      "lo": null,
      "hi": 73,
-     "model_p": 0.121,
+     "model_p": 0.124,
      "yes_bid": 0.11,
-     "yes_ask": 0.16,
+     "yes_ask": 0.15,
      "no_ask": 0.89,
      "volume": 611.11
     },
@@ -1798,7 +1798,7 @@
      "label": "80\u00b0 to 81\u00b0",
      "lo": 80,
      "hi": 81,
-     "model_p": 0.086,
+     "model_p": 0.084,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1809,7 +1809,7 @@
      "label": "78\u00b0 to 79\u00b0",
      "lo": 78,
      "hi": 79,
-     "model_p": 0.223,
+     "model_p": 0.22,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
@@ -1821,21 +1821,21 @@
      "lo": 76,
      "hi": 77,
      "model_p": 0.313,
-     "yes_bid": 0.27,
-     "yes_ask": 0.29,
-     "no_ask": 0.73,
-     "volume": 1551.1
+     "yes_bid": 0.22,
+     "yes_ask": 0.27,
+     "no_ask": 0.78,
+     "volume": 1756.93
     },
     {
      "ticker": "KXHIGHTDAL-27JAN02-B74.5",
      "label": "74\u00b0 to 75\u00b0",
      "lo": 74,
      "hi": 75,
-     "model_p": 0.237,
+     "model_p": 0.24,
      "yes_bid": 0.58,
-     "yes_ask": 0.6,
+     "yes_ask": 0.62,
      "no_ask": 0.42,
-     "volume": 791.28
+     "volume": 956.53
     }
    ]
   },
@@ -1847,19 +1847,19 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 47,
-   "model_center": 45.1,
+   "model_center": 44.7,
    "model_means": {
     "gfs_seamless": 44.2,
     "ecmwf_ifs025": 43.7,
-    "icon_seamless": 46.4,
+    "icon_seamless": 44.9,
     "gem_seamless": 46.0,
     "ensemble_raw": 42.9
    },
-   "center": 45.5,
+   "center": 45.3,
    "sd": 1.95,
    "observed_high": null,
    "observed_low": null,
-   "confidence": "high",
+   "confidence": "medium",
    "calibration": {
     "bias": {
      "gfs_seamless": 2.3,
@@ -1873,11 +1873,11 @@
    },
    "market_favorite": {
     "bracket": "45\u00b0 to 46\u00b0",
-    "yes_ask": 0.7
+    "yes_ask": 0.71
    },
    "model_favorite": {
     "bracket": "45\u00b0 to 46\u00b0",
-    "prob": 0.392
+    "prob": 0.39
    },
    "brackets": [
     {
@@ -1896,10 +1896,10 @@
      "label": "44\u00b0 or below",
      "lo": null,
      "hi": 44,
-     "model_p": 0.295,
-     "yes_bid": 0.17,
-     "yes_ask": 0.18,
-     "no_ask": 0.83,
+     "model_p": 0.347,
+     "yes_bid": 0.15,
+     "yes_ask": 0.19,
+     "no_ask": 0.85,
      "volume": 395.3
     },
     {
@@ -1907,7 +1907,7 @@
      "label": "51\u00b0 to 52\u00b0",
      "lo": 51,
      "hi": 52,
-     "model_p": 0.005,
+     "model_p": 0.003,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -1918,7 +1918,7 @@
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.059,
+     "model_p": 0.045,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -1929,20 +1929,20 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.248,
+     "model_p": 0.215,
      "yes_bid": 0.15,
-     "yes_ask": 0.17,
+     "yes_ask": 0.18,
      "no_ask": 0.85,
-     "volume": 976.1
+     "volume": 979.77
     },
     {
      "ticker": "KXHIGHTDC-27JAN02-B45.5",
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.392,
+     "model_p": 0.39,
      "yes_bid": 0.69,
-     "yes_ask": 0.7,
+     "yes_ask": 0.71,
      "no_ask": 0.31,
      "volume": 980.57
     }
@@ -1960,11 +1960,11 @@
    "model_means": {
     "gfs_seamless": 41.9,
     "ecmwf_ifs025": 43.4,
-    "icon_seamless": 43.4,
+    "icon_seamless": 43.7,
     "gem_seamless": 43.6,
     "ensemble_raw": 39.6
    },
-   "center": 42.8,
+   "center": 42.9,
    "sd": 1.28,
    "observed_high": null,
    "observed_low": null,
@@ -1986,7 +1986,7 @@
    },
    "model_favorite": {
     "bracket": "42\u00b0 to 43\u00b0",
-    "prob": 0.554
+    "prob": 0.549
    },
    "brackets": [
     {
@@ -2005,7 +2005,7 @@
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.005,
+     "model_p": 0.004,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2016,7 +2016,7 @@
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.017,
+     "model_p": 0.019,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -2027,9 +2027,9 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.275,
+     "model_p": 0.288,
      "yes_bid": 0.43,
-     "yes_ask": 0.44,
+     "yes_ask": 0.45,
      "no_ask": 0.57,
      "volume": 7.0
     },
@@ -2038,7 +2038,7 @@
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.554,
+     "model_p": 0.549,
      "yes_bid": 0.45,
      "yes_ask": 0.51,
      "no_ask": 0.55,
@@ -2049,9 +2049,9 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.149,
+     "model_p": 0.14,
      "yes_bid": 0.08,
-     "yes_ask": 0.15,
+     "yes_ask": 0.12,
      "no_ask": 0.92,
      "volume": 6.73
     }
@@ -2065,11 +2065,11 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 76,
-   "model_center": 77.8,
+   "model_center": 77.7,
    "model_means": {
     "gfs_seamless": 78.2,
     "ecmwf_ifs025": 77.1,
-    "icon_seamless": 77.5,
+    "icon_seamless": 77.4,
     "gem_seamless": 78.3,
     "ensemble_raw": 75.3
    },
@@ -2103,7 +2103,7 @@
      "label": "81\u00b0 or above",
      "lo": 81,
      "hi": null,
-     "model_p": 0.025,
+     "model_p": 0.024,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2125,7 +2125,7 @@
      "label": "79\u00b0 to 80\u00b0",
      "lo": 79,
      "hi": 80,
-     "model_p": 0.209,
+     "model_p": 0.206,
      "yes_bid": 0.03,
      "yes_ask": 0.04,
      "no_ask": 0.97,
@@ -2140,14 +2140,14 @@
      "yes_bid": 0.78,
      "yes_ask": 0.79,
      "no_ask": 0.22,
-     "volume": 1444.9
+     "volume": 1452.9
     },
     {
      "ticker": "KXHIGHTHOU-27JAN02-B75.5",
      "label": "75\u00b0 to 76\u00b0",
      "lo": 75,
      "hi": 76,
-     "model_p": 0.265,
+     "model_p": 0.268,
      "yes_bid": 0.15,
      "yes_ask": 0.18,
      "no_ask": 0.85,
@@ -2158,7 +2158,7 @@
      "label": "73\u00b0 to 74\u00b0",
      "lo": 73,
      "hi": 74,
-     "model_p": 0.039,
+     "model_p": 0.04,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2174,11 +2174,11 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 54,
-   "model_center": 55.8,
+   "model_center": 55.7,
    "model_means": {
     "gfs_seamless": 52.9,
     "ecmwf_ifs025": 53.1,
-    "icon_seamless": 56.5,
+    "icon_seamless": 56.4,
     "gem_seamless": 60.6,
     "ensemble_raw": 53.9
    },
@@ -2204,7 +2204,7 @@
    },
    "model_favorite": {
     "bracket": "52\u00b0 or below",
-    "prob": 0.231
+    "prob": 0.232
    },
    "brackets": [
     {
@@ -2212,7 +2212,7 @@
      "label": "61\u00b0 or above",
      "lo": 61,
      "hi": null,
-     "model_p": 0.089,
+     "model_p": 0.088,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2223,7 +2223,7 @@
      "label": "52\u00b0 or below",
      "lo": null,
      "hi": 52,
-     "model_p": 0.231,
+     "model_p": 0.232,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -2238,16 +2238,16 @@
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 28.0
+     "volume": 236.0
     },
     {
      "ticker": "KXHIGHTLV-27JAN02-B57.5",
      "label": "57\u00b0 to 58\u00b0",
      "lo": 57,
      "hi": 58,
-     "model_p": 0.176,
+     "model_p": 0.175,
      "yes_bid": 0.15,
-     "yes_ask": 0.2,
+     "yes_ask": 0.19,
      "no_ask": 0.85,
      "volume": 113.0
     },
@@ -2256,7 +2256,7 @@
      "label": "55\u00b0 to 56\u00b0",
      "lo": 55,
      "hi": 56,
-     "model_p": 0.206,
+     "model_p": 0.205,
      "yes_bid": 0.56,
      "yes_ask": 0.59,
      "no_ask": 0.44,
@@ -2267,9 +2267,9 @@
      "label": "53\u00b0 to 54\u00b0",
      "lo": 53,
      "hi": 54,
-     "model_p": 0.184,
+     "model_p": 0.185,
      "yes_bid": 0.23,
-     "yes_ask": 0.24,
+     "yes_ask": 0.27,
      "no_ask": 0.77,
      "volume": 232.0
     }
@@ -2287,11 +2287,11 @@
    "model_means": {
     "gfs_seamless": 35.3,
     "ecmwf_ifs025": 37.2,
-    "icon_seamless": 36.9,
+    "icon_seamless": 36.6,
     "gem_seamless": 38.0,
     "ensemble_raw": 35.0
    },
-   "center": 36.9,
+   "center": 36.8,
    "sd": 1.49,
    "observed_high": null,
    "observed_low": null,
@@ -2313,7 +2313,7 @@
    },
    "model_favorite": {
     "bracket": "37\u00b0 to 38\u00b0",
-    "prob": 0.463
+    "prob": 0.459
    },
    "brackets": [
     {
@@ -2332,7 +2332,7 @@
      "label": "36\u00b0 or below",
      "lo": null,
      "hi": 36,
-     "model_p": 0.399,
+     "model_p": 0.409,
      "yes_bid": 0.86,
      "yes_ask": 0.87,
      "no_ask": 0.14,
@@ -2365,7 +2365,7 @@
      "label": "39\u00b0 to 40\u00b0",
      "lo": 39,
      "hi": 40,
-     "model_p": 0.13,
+     "model_p": 0.125,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2376,7 +2376,7 @@
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.463,
+     "model_p": 0.459,
      "yes_bid": 0.12,
      "yes_ask": 0.14,
      "no_ask": 0.88,
@@ -2392,15 +2392,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 72,
-   "model_center": 73.2,
+   "model_center": 73.1,
    "model_means": {
     "gfs_seamless": 74.3,
     "ecmwf_ifs025": 72.1,
-    "icon_seamless": 73.8,
+    "icon_seamless": 73.5,
     "gem_seamless": 72.7,
     "ensemble_raw": 71.4
    },
-   "center": 72.9,
+   "center": 72.8,
    "sd": 1.89,
    "observed_high": null,
    "observed_low": null,
@@ -2418,11 +2418,11 @@
    },
    "market_favorite": {
     "bracket": "72\u00b0 to 73\u00b0",
-    "yes_ask": 0.56
+    "yes_ask": 0.52
    },
    "model_favorite": {
     "bracket": "72\u00b0 to 73\u00b0",
-    "prob": 0.395
+    "prob": 0.397
    },
    "brackets": [
     {
@@ -2430,7 +2430,7 @@
      "label": "78\u00b0 or above",
      "lo": 78,
      "hi": null,
-     "model_p": 0.008,
+     "model_p": 0.007,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2441,7 +2441,7 @@
      "label": "69\u00b0 or below",
      "lo": null,
      "hi": 69,
-     "model_p": 0.036,
+     "model_p": 0.038,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2452,7 +2452,7 @@
      "label": "76\u00b0 to 77\u00b0",
      "lo": 76,
      "hi": 77,
-     "model_p": 0.078,
+     "model_p": 0.074,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -2463,31 +2463,31 @@
      "label": "74\u00b0 to 75\u00b0",
      "lo": 74,
      "hi": 75,
-     "model_p": 0.292,
-     "yes_bid": 0.35,
-     "yes_ask": 0.39,
-     "no_ask": 0.65,
-     "volume": 44.92
+     "model_p": 0.285,
+     "yes_bid": 0.37,
+     "yes_ask": 0.44,
+     "no_ask": 0.63,
+     "volume": 293.92
     },
     {
      "ticker": "KXHIGHTNOLA-27JAN02-B72.5",
      "label": "72\u00b0 to 73\u00b0",
      "lo": 72,
      "hi": 73,
-     "model_p": 0.395,
-     "yes_bid": 0.55,
-     "yes_ask": 0.56,
-     "no_ask": 0.45,
-     "volume": 253.19
+     "model_p": 0.397,
+     "yes_bid": 0.51,
+     "yes_ask": 0.52,
+     "no_ask": 0.49,
+     "volume": 255.07
     },
     {
      "ticker": "KXHIGHTNOLA-27JAN02-B70.5",
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.193,
+     "model_p": 0.2,
      "yes_bid": 0.06,
-     "yes_ask": 0.08,
+     "yes_ask": 0.07,
      "no_ask": 0.94,
      "volume": 7.96
     }
@@ -2501,16 +2501,16 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 66,
-   "model_center": 68.4,
+   "model_center": 68.5,
    "model_means": {
     "gfs_seamless": 63.3,
     "ecmwf_ifs025": 66.3,
-    "icon_seamless": 72.5,
+    "icon_seamless": 72.8,
     "gem_seamless": 71.5,
     "ensemble_raw": 65.9
    },
-   "center": 67.8,
-   "sd": 4.62,
+   "center": 67.9,
+   "sd": 4.77,
    "observed_high": null,
    "observed_low": null,
    "confidence": "medium",
@@ -2531,7 +2531,7 @@
    },
    "model_favorite": {
     "bracket": "72\u00b0 or above",
-    "prob": 0.213
+    "prob": 0.224
    },
    "brackets": [
     {
@@ -2539,7 +2539,7 @@
      "label": "72\u00b0 or above",
      "lo": 72,
      "hi": null,
-     "model_p": 0.213,
+     "model_p": 0.224,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2550,7 +2550,7 @@
      "label": "63\u00b0 or below",
      "lo": null,
      "hi": 63,
-     "model_p": 0.174,
+     "model_p": 0.179,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2561,18 +2561,18 @@
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.145,
+     "model_p": 0.143,
      "yes_bid": 0.11,
-     "yes_ask": 0.14,
+     "yes_ask": 0.13,
      "no_ask": 0.89,
-     "volume": 590.62
+     "volume": 653.62
     },
     {
      "ticker": "KXHIGHTOKC-27JAN02-B68.5",
      "label": "68\u00b0 to 69\u00b0",
      "lo": 68,
      "hi": 69,
-     "model_p": 0.17,
+     "model_p": 0.165,
      "yes_bid": 0.48,
      "yes_ask": 0.52,
      "no_ask": 0.52,
@@ -2583,7 +2583,7 @@
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.165,
+     "model_p": 0.159,
      "yes_bid": 0.31,
      "yes_ask": 0.32,
      "no_ask": 0.69,
@@ -2594,10 +2594,10 @@
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.133,
-     "yes_bid": 0.07,
-     "yes_ask": 0.09,
-     "no_ask": 0.93,
+     "model_p": 0.13,
+     "yes_bid": 0.08,
+     "yes_ask": 0.1,
+     "no_ask": 0.92,
      "volume": 44.01
     }
    ]
@@ -2610,15 +2610,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 66,
-   "model_center": 69.0,
+   "model_center": 69.2,
    "model_means": {
     "gfs_seamless": 73.3,
     "ecmwf_ifs025": 67.0,
-    "icon_seamless": 68.2,
+    "icon_seamless": 69.1,
     "gem_seamless": 67.4,
     "ensemble_raw": 66.3
    },
-   "center": 68.2,
+   "center": 68.4,
    "sd": 3.14,
    "observed_high": null,
    "observed_low": null,
@@ -2636,11 +2636,11 @@
    },
    "market_favorite": {
     "bracket": "66\u00b0 to 67\u00b0",
-    "yes_ask": 0.48
+    "yes_ask": 0.51
    },
    "model_favorite": {
     "bracket": "68\u00b0 to 69\u00b0",
-    "prob": 0.249
+    "prob": 0.25
    },
    "brackets": [
     {
@@ -2648,7 +2648,7 @@
      "label": "72\u00b0 or above",
      "lo": 72,
      "hi": null,
-     "model_p": 0.149,
+     "model_p": 0.162,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -2659,7 +2659,7 @@
      "label": "63\u00b0 or below",
      "lo": null,
      "hi": 63,
-     "model_p": 0.066,
+     "model_p": 0.059,
      "yes_bid": 0.02,
      "yes_ask": 0.1,
      "no_ask": 0.98,
@@ -2670,7 +2670,7 @@
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.194,
+     "model_p": 0.201,
      "yes_bid": 0.03,
      "yes_ask": 0.17,
      "no_ask": 0.97,
@@ -2681,21 +2681,21 @@
      "label": "68\u00b0 to 69\u00b0",
      "lo": 68,
      "hi": 69,
-     "model_p": 0.249,
-     "yes_bid": 0.36,
-     "yes_ask": 0.44,
-     "no_ask": 0.64,
-     "volume": 0.05
+     "model_p": 0.25,
+     "yes_bid": 0.32,
+     "yes_ask": 0.43,
+     "no_ask": 0.68,
+     "volume": 21.91
     },
     {
      "ticker": "KXHIGHTORL-27JAN02-B66.5",
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.216,
-     "yes_bid": 0.28,
-     "yes_ask": 0.48,
-     "no_ask": 0.72,
+     "model_p": 0.209,
+     "yes_bid": 0.31,
+     "yes_ask": 0.51,
+     "no_ask": 0.69,
      "volume": 75.0
     },
     {
@@ -2703,9 +2703,9 @@
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.126,
+     "model_p": 0.118,
      "yes_bid": 0.07,
-     "yes_ask": 0.17,
+     "yes_ask": 0.18,
      "no_ask": 0.93,
      "volume": 75.0
     }
@@ -2719,11 +2719,11 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 64,
-   "model_center": 65.6,
+   "model_center": 65.7,
    "model_means": {
     "gfs_seamless": 62.7,
     "ecmwf_ifs025": 63.7,
-    "icon_seamless": 65.2,
+    "icon_seamless": 65.3,
     "gem_seamless": 70.9,
     "ensemble_raw": 61.4
    },
@@ -2744,12 +2744,12 @@
     "resid_mean": 0.0
    },
    "market_favorite": {
-    "bracket": "64\u00b0 to 65\u00b0",
+    "bracket": "66\u00b0 to 67\u00b0",
     "yes_ask": 0.36
    },
    "model_favorite": {
     "bracket": "64\u00b0 to 65\u00b0",
-    "prob": 0.19
+    "prob": 0.189
    },
    "brackets": [
     {
@@ -2757,18 +2757,18 @@
      "label": "70\u00b0 or above",
      "lo": 70,
      "hi": null,
-     "model_p": 0.149,
+     "model_p": 0.15,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
-     "volume": 1212.27
+     "volume": 1422.27
     },
     {
      "ticker": "KXHIGHTPHX-27JAN02-T62",
      "label": "61\u00b0 or below",
      "lo": null,
      "hi": 61,
-     "model_p": 0.182,
+     "model_p": 0.181,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2780,10 +2780,10 @@
      "lo": 68,
      "hi": 69,
      "model_p": 0.141,
-     "yes_bid": 0.22,
-     "yes_ask": 0.23,
-     "no_ask": 0.78,
-     "volume": 1553.0
+     "yes_bid": 0.27,
+     "yes_ask": 0.29,
+     "no_ask": 0.73,
+     "volume": 1670.0
     },
     {
      "ticker": "KXHIGHTPHX-27JAN02-B66.5",
@@ -2791,21 +2791,21 @@
      "lo": 66,
      "hi": 67,
      "model_p": 0.184,
-     "yes_bid": 0.32,
-     "yes_ask": 0.33,
-     "no_ask": 0.68,
-     "volume": 100.24
+     "yes_bid": 0.34,
+     "yes_ask": 0.36,
+     "no_ask": 0.66,
+     "volume": 105.24
     },
     {
      "ticker": "KXHIGHTPHX-27JAN02-B64.5",
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.19,
-     "yes_bid": 0.35,
-     "yes_ask": 0.36,
-     "no_ask": 0.65,
-     "volume": 614.91
+     "model_p": 0.189,
+     "yes_bid": 0.29,
+     "yes_ask": 0.3,
+     "no_ask": 0.71,
+     "volume": 641.91
     },
     {
      "ticker": "KXHIGHTPHX-27JAN02-B62.5",
@@ -2828,15 +2828,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 63,
-   "model_center": 61.1,
+   "model_center": 61.3,
    "model_means": {
     "gfs_seamless": 60.6,
     "ecmwf_ifs025": 61.5,
-    "icon_seamless": 62.5,
+    "icon_seamless": 63.4,
     "gem_seamless": 59.6,
     "ensemble_raw": 61.1
    },
-   "center": 61.5,
+   "center": 61.7,
    "sd": 2.15,
    "observed_high": null,
    "observed_low": null,
@@ -2858,7 +2858,7 @@
    },
    "model_favorite": {
     "bracket": "61\u00b0 to 62\u00b0",
-    "prob": 0.359
+    "prob": 0.357
    },
    "brackets": [
     {
@@ -2877,7 +2877,7 @@
      "label": "60\u00b0 or below",
      "lo": null,
      "hi": 60,
-     "model_p": 0.313,
+     "model_p": 0.285,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -2888,18 +2888,18 @@
      "label": "67\u00b0 to 68\u00b0",
      "lo": 67,
      "hi": 68,
-     "model_p": 0.01,
+     "model_p": 0.012,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
-     "volume": 31.0
+     "volume": 143.0
     },
     {
      "ticker": "KXHIGHTSAN-27JAN02-B65.5",
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.074,
+     "model_p": 0.084,
      "yes_bid": 0.17,
      "yes_ask": 0.28,
      "no_ask": 0.83,
@@ -2910,7 +2910,7 @@
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.244,
+     "model_p": 0.26,
      "yes_bid": 0.65,
      "yes_ask": 0.73,
      "no_ask": 0.35,
@@ -2921,10 +2921,10 @@
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.359,
-     "yes_bid": 0.1,
+     "model_p": 0.357,
+     "yes_bid": 0.08,
      "yes_ask": 0.15,
-     "no_ask": 0.9,
+     "no_ask": 0.92,
      "volume": 5.0
     }
    ]
@@ -2987,10 +2987,10 @@
      "lo": null,
      "hi": 73,
      "model_p": 0.016,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 54.01
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 506.02
     },
     {
      "ticker": "KXHIGHTSATX-27JAN02-B80.5",
@@ -3009,9 +3009,9 @@
      "lo": 78,
      "hi": 79,
      "model_p": 0.352,
-     "yes_bid": 0.34,
-     "yes_ask": 0.4,
-     "no_ask": 0.66,
+     "yes_bid": 0.35,
+     "yes_ask": 0.39,
+     "no_ask": 0.65,
      "volume": 1822.22
     },
     {
@@ -3046,15 +3046,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 43,
-   "model_center": 45.2,
+   "model_center": 45.4,
    "model_means": {
     "gfs_seamless": 46.4,
     "ecmwf_ifs025": 43.6,
-    "icon_seamless": 44.4,
+    "icon_seamless": 44.9,
     "gem_seamless": 46.5,
     "ensemble_raw": 41.6
    },
-   "center": 44.7,
+   "center": 44.8,
    "sd": 1.87,
    "observed_high": null,
    "observed_low": null,
@@ -3076,7 +3076,7 @@
    },
    "model_favorite": {
     "bracket": "45\u00b0 to 46\u00b0",
-    "prob": 0.373
+    "prob": 0.38
    },
    "brackets": [
     {
@@ -3084,7 +3084,7 @@
      "label": "49\u00b0 or above",
      "lo": 49,
      "hi": null,
-     "model_p": 0.021,
+     "model_p": 0.023,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3095,7 +3095,7 @@
      "label": "40\u00b0 or below",
      "lo": null,
      "hi": 40,
-     "model_p": 0.013,
+     "model_p": 0.011,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3106,7 +3106,7 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.145,
+     "model_p": 0.155,
      "yes_bid": 0.11,
      "yes_ask": 0.14,
      "no_ask": 0.89,
@@ -3117,7 +3117,7 @@
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.373,
+     "model_p": 0.38,
      "yes_bid": 0.59,
      "yes_ask": 0.61,
      "no_ask": 0.41,
@@ -3128,7 +3128,7 @@
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.34,
+     "model_p": 0.33,
      "yes_bid": 0.27,
      "yes_ask": 0.3,
      "no_ask": 0.73,
@@ -3139,7 +3139,7 @@
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.109,
+     "model_p": 0.101,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -3155,11 +3155,11 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 55,
-   "model_center": 56.7,
+   "model_center": 56.5,
    "model_means": {
     "gfs_seamless": 55.6,
     "ecmwf_ifs025": 56.9,
-    "icon_seamless": 56.4,
+    "icon_seamless": 55.9,
     "gem_seamless": 57.8,
     "ensemble_raw": 55.7
    },
@@ -3181,11 +3181,11 @@
    },
    "market_favorite": {
     "bracket": "56\u00b0 to 57\u00b0",
-    "yes_ask": 0.79
+    "yes_ask": 0.8
    },
    "model_favorite": {
     "bracket": "56\u00b0 to 57\u00b0",
-    "prob": 0.453
+    "prob": 0.449
    },
    "brackets": [
     {
@@ -3204,7 +3204,7 @@
      "label": "53\u00b0 or below",
      "lo": null,
      "hi": 53,
-     "model_p": 0.047,
+     "model_p": 0.053,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3215,18 +3215,18 @@
      "label": "60\u00b0 to 61\u00b0",
      "lo": 60,
      "hi": 61,
-     "model_p": 0.023,
-     "yes_bid": 0.01,
-     "yes_ask": 0.02,
-     "no_ask": 0.99,
-     "volume": 43.0
+     "model_p": 0.02,
+     "yes_bid": 0.0,
+     "yes_ask": 0.01,
+     "no_ask": 1.0,
+     "volume": 71.0
     },
     {
      "ticker": "KXHIGHTSFO-27JAN02-B58.5",
      "label": "58\u00b0 to 59\u00b0",
      "lo": 58,
      "hi": 59,
-     "model_p": 0.199,
+     "model_p": 0.185,
      "yes_bid": 0.17,
      "yes_ask": 0.19,
      "no_ask": 0.83,
@@ -3237,10 +3237,10 @@
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.453,
-     "yes_bid": 0.75,
-     "yes_ask": 0.79,
-     "no_ask": 0.25,
+     "model_p": 0.449,
+     "yes_bid": 0.76,
+     "yes_ask": 0.8,
+     "no_ask": 0.24,
      "volume": 822.54
     },
     {
@@ -3248,7 +3248,7 @@
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.277,
+     "model_p": 0.292,
      "yes_bid": 0.05,
      "yes_ask": 0.06,
      "no_ask": 0.95,
@@ -3264,15 +3264,15 @@
    "kind": "high",
    "lead_days": 1,
    "nws": 67,
-   "model_center": 67.0,
+   "model_center": 67.2,
    "model_means": {
     "gfs_seamless": 66.9,
     "ecmwf_ifs025": 67.5,
-    "icon_seamless": 67.0,
+    "icon_seamless": 67.8,
     "gem_seamless": 66.6,
     "ensemble_raw": 66.5
    },
-   "center": 67.0,
+   "center": 67.2,
    "sd": 2.0,
    "observed_high": null,
    "observed_low": null,
@@ -3284,7 +3284,7 @@
    },
    "model_favorite": {
     "bracket": "66\u00b0 to 67\u00b0",
-    "prob": 0.372
+    "prob": 0.365
    },
    "brackets": [
     {
@@ -3292,7 +3292,7 @@
      "label": "72\u00b0 or above",
      "lo": 72,
      "hi": null,
-     "model_p": 0.012,
+     "model_p": 0.015,
      "yes_bid": 0.01,
      "yes_ask": 0.1,
      "no_ask": 0.99,
@@ -3303,7 +3303,7 @@
      "label": "63\u00b0 or below",
      "lo": null,
      "hi": 63,
-     "model_p": 0.04,
+     "model_p": 0.034,
      "yes_bid": 0.02,
      "yes_ask": 0.1,
      "no_ask": 0.98,
@@ -3314,9 +3314,9 @@
      "label": "70\u00b0 to 71\u00b0",
      "lo": 70,
      "hi": 71,
-     "model_p": 0.093,
+     "model_p": 0.105,
      "yes_bid": 0.04,
-     "yes_ask": 0.18,
+     "yes_ask": 0.17,
      "no_ask": 0.96,
      "volume": 0.0
     },
@@ -3325,10 +3325,10 @@
      "label": "68\u00b0 to 69\u00b0",
      "lo": 68,
      "hi": 69,
-     "model_p": 0.296,
-     "yes_bid": 0.53,
+     "model_p": 0.311,
+     "yes_bid": 0.47,
      "yes_ask": 0.64,
-     "no_ask": 0.47,
+     "no_ask": 0.53,
      "volume": 0.0
     },
     {
@@ -3336,10 +3336,10 @@
      "label": "66\u00b0 to 67\u00b0",
      "lo": 66,
      "hi": 67,
-     "model_p": 0.372,
-     "yes_bid": 0.13,
-     "yes_ask": 0.33,
-     "no_ask": 0.87,
+     "model_p": 0.365,
+     "yes_bid": 0.22,
+     "yes_ask": 0.42,
+     "no_ask": 0.78,
      "volume": 0.0
     },
     {
@@ -3347,7 +3347,7 @@
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.187,
+     "model_p": 0.171,
      "yes_bid": 0.02,
      "yes_ask": 0.1,
      "no_ask": 0.98,
@@ -3367,7 +3367,7 @@
    "model_means": {
     "gfs_seamless": 42.3,
     "ecmwf_ifs025": 42.7,
-    "icon_seamless": 42.8,
+    "icon_seamless": 42.9,
     "gem_seamless": 43.0,
     "ensemble_raw": 39.6
    },
@@ -3434,7 +3434,7 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.227,
+     "model_p": 0.231,
      "yes_bid": 0.14,
      "yes_ask": 0.19,
      "no_ask": 0.86,
@@ -3456,7 +3456,7 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.215,
+     "model_p": 0.212,
      "yes_bid": 0.11,
      "yes_ask": 0.15,
      "no_ask": 0.89,
@@ -3472,15 +3472,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 42,
-   "model_center": 42.7,
+   "model_center": 43.1,
    "model_means": {
     "gfs_seamless": 46.8,
     "ecmwf_ifs025": 44.1,
-    "icon_seamless": 41.7,
+    "icon_seamless": 43.4,
     "gem_seamless": 38.2,
     "ensemble_raw": 41.0
    },
-   "center": 42.5,
+   "center": 42.8,
    "sd": 4.33,
    "observed_high": null,
    "observed_low": null,
@@ -3498,11 +3498,11 @@
    },
    "market_favorite": {
     "bracket": "44\u00b0 or above",
-    "yes_ask": 0.94
+    "yes_ask": 0.9
    },
    "model_favorite": {
     "bracket": "44\u00b0 or above",
-    "prob": 0.411
+    "prob": 0.44
    },
    "brackets": [
     {
@@ -3510,9 +3510,9 @@
      "label": "44\u00b0 or above",
      "lo": 44,
      "hi": null,
-     "model_p": 0.411,
+     "model_p": 0.44,
      "yes_bid": 0.82,
-     "yes_ask": 0.94,
+     "yes_ask": 0.9,
      "no_ask": 0.18,
      "volume": 682.0
     },
@@ -3521,7 +3521,7 @@
      "label": "35\u00b0 or below",
      "lo": null,
      "hi": 35,
-     "model_p": 0.052,
+     "model_p": 0.045,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3532,10 +3532,10 @@
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.183,
-     "yes_bid": 0.06,
+     "model_p": 0.182,
+     "yes_bid": 0.05,
      "yes_ask": 0.17,
-     "no_ask": 0.94,
+     "no_ask": 0.95,
      "volume": 188.72
     },
     {
@@ -3543,7 +3543,7 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.164,
+     "model_p": 0.158,
      "yes_bid": 0.03,
      "yes_ask": 0.12,
      "no_ask": 0.97,
@@ -3554,7 +3554,7 @@
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.119,
+     "model_p": 0.111,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3565,7 +3565,7 @@
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.07,
+     "model_p": 0.063,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3581,15 +3581,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 64,
-   "model_center": 62.0,
+   "model_center": 62.1,
    "model_means": {
     "gfs_seamless": 61.8,
     "ecmwf_ifs025": 59.4,
-    "icon_seamless": 62.1,
+    "icon_seamless": 62.3,
     "gem_seamless": 64.9,
     "ensemble_raw": 64.4
    },
-   "center": 62.5,
+   "center": 62.6,
    "sd": 2.73,
    "observed_high": null,
    "observed_low": null,
@@ -3607,11 +3607,11 @@
    },
    "market_favorite": {
     "bracket": "65\u00b0 to 66\u00b0",
-    "yes_ask": 0.5
+    "yes_ask": 0.54
    },
    "model_favorite": {
     "bracket": "63\u00b0 to 64\u00b0",
-    "prob": 0.269
+    "prob": 0.271
    },
    "brackets": [
     {
@@ -3619,18 +3619,18 @@
      "label": "67\u00b0 or above",
      "lo": 67,
      "hi": null,
-     "model_p": 0.072,
-     "yes_bid": 0.2,
+     "model_p": 0.074,
+     "yes_bid": 0.19,
      "yes_ask": 0.26,
-     "no_ask": 0.8,
-     "volume": 1453.77
+     "no_ask": 0.81,
+     "volume": 1473.77
     },
     {
      "ticker": "KXLOWTAUS-27JAN02-T59",
      "label": "58\u00b0 or below",
      "lo": null,
      "hi": 58,
-     "model_p": 0.07,
+     "model_p": 0.068,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -3641,18 +3641,18 @@
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.162,
-     "yes_bid": 0.45,
-     "yes_ask": 0.5,
-     "no_ask": 0.55,
-     "volume": 1467.82
+     "model_p": 0.164,
+     "yes_bid": 0.43,
+     "yes_ask": 0.54,
+     "no_ask": 0.57,
+     "volume": 1487.82
     },
     {
      "ticker": "KXLOWTAUS-27JAN02-B63.5",
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.269,
+     "model_p": 0.271,
      "yes_bid": 0.13,
      "yes_ask": 0.2,
      "no_ask": 0.87,
@@ -3663,20 +3663,20 @@
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.268,
+     "model_p": 0.266,
      "yes_bid": 0.08,
-     "yes_ask": 0.14,
+     "yes_ask": 0.1,
      "no_ask": 0.92,
-     "volume": 391.0
+     "volume": 407.0
     },
     {
      "ticker": "KXLOWTAUS-27JAN02-B59.5",
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.159,
+     "model_p": 0.156,
      "yes_bid": 0.03,
-     "yes_ask": 0.06,
+     "yes_ask": 0.05,
      "no_ask": 0.97,
      "volume": 0.0
     }
@@ -3690,15 +3690,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 33,
-   "model_center": 29.6,
+   "model_center": 29.7,
    "model_means": {
     "gfs_seamless": 30.7,
     "ecmwf_ifs025": 30.3,
-    "icon_seamless": 28.9,
+    "icon_seamless": 29.3,
     "gem_seamless": 28.6,
     "ensemble_raw": 29.8
    },
-   "center": 30.4,
+   "center": 30.5,
    "sd": 1.86,
    "observed_high": null,
    "observed_low": null,
@@ -3728,7 +3728,7 @@
      "label": "36\u00b0 or above",
      "lo": 36,
      "hi": null,
-     "model_p": 0.003,
+     "model_p": 0.004,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3739,7 +3739,7 @@
      "label": "27\u00b0 or below",
      "lo": null,
      "hi": 27,
-     "model_p": 0.056,
+     "model_p": 0.052,
      "yes_bid": 0.05,
      "yes_ask": 0.08,
      "no_ask": 0.95,
@@ -3750,7 +3750,7 @@
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.047,
+     "model_p": 0.051,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -3761,9 +3761,9 @@
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.235,
+     "model_p": 0.245,
      "yes_bid": 0.09,
-     "yes_ask": 0.16,
+     "yes_ask": 0.14,
      "no_ask": 0.91,
      "volume": 0.0
     },
@@ -3783,11 +3783,11 @@
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.249,
+     "model_p": 0.239,
      "yes_bid": 0.38,
-     "yes_ask": 0.45,
+     "yes_ask": 0.44,
      "no_ask": 0.62,
-     "volume": 239.0
+     "volume": 240.0
     }
    ]
   },
@@ -3799,15 +3799,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 34,
-   "model_center": 32.1,
+   "model_center": 32.3,
    "model_means": {
     "gfs_seamless": 30.7,
     "ecmwf_ifs025": 32.3,
-    "icon_seamless": 32.1,
+    "icon_seamless": 32.6,
     "gem_seamless": 33.4,
     "ensemble_raw": 31.9
    },
-   "center": 32.6,
+   "center": 32.7,
    "sd": 1.63,
    "observed_high": null,
    "observed_low": null,
@@ -3829,7 +3829,7 @@
    },
    "model_favorite": {
     "bracket": "32\u00b0 to 33\u00b0",
-    "prob": 0.46
+    "prob": 0.458
    },
    "brackets": [
     {
@@ -3837,10 +3837,10 @@
      "label": "36\u00b0 or above",
      "lo": 36,
      "hi": null,
-     "model_p": 0.037,
-     "yes_bid": 0.04,
-     "yes_ask": 0.06,
-     "no_ask": 0.96,
+     "model_p": 0.042,
+     "yes_bid": 0.03,
+     "yes_ask": 0.05,
+     "no_ask": 0.97,
      "volume": 143.99
     },
     {
@@ -3859,32 +3859,32 @@
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.253,
-     "yes_bid": 0.34,
-     "yes_ask": 0.41,
-     "no_ask": 0.66,
-     "volume": 569.6
+     "model_p": 0.268,
+     "yes_bid": 0.38,
+     "yes_ask": 0.42,
+     "no_ask": 0.62,
+     "volume": 637.6
     },
     {
      "ticker": "KXLOWTCHI-27JAN02-B32.5",
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.46,
+     "model_p": 0.458,
      "yes_bid": 0.44,
      "yes_ask": 0.52,
      "no_ask": 0.56,
-     "volume": 463.27
+     "volume": 553.27
     },
     {
      "ticker": "KXLOWTCHI-27JAN02-B30.5",
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.221,
-     "yes_bid": 0.05,
+     "model_p": 0.207,
+     "yes_bid": 0.06,
      "yes_ask": 0.14,
-     "no_ask": 0.95,
+     "no_ask": 0.94,
      "volume": 205.79
     },
     {
@@ -3892,7 +3892,7 @@
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.028,
+     "model_p": 0.024,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -3934,7 +3934,7 @@
    },
    "market_favorite": {
     "bracket": "58\u00b0 to 59\u00b0",
-    "yes_ask": 0.44
+    "yes_ask": 0.42
    },
    "model_favorite": {
     "bracket": "60\u00b0 to 61\u00b0",
@@ -3970,7 +3970,7 @@
      "hi": 63,
      "model_p": 0.195,
      "yes_bid": 0.08,
-     "yes_ask": 0.2,
+     "yes_ask": 0.18,
      "no_ask": 0.92,
      "volume": 1.13
     },
@@ -3980,9 +3980,9 @@
      "lo": 60,
      "hi": 61,
      "model_p": 0.248,
-     "yes_bid": 0.29,
-     "yes_ask": 0.39,
-     "no_ask": 0.71,
+     "yes_bid": 0.3,
+     "yes_ask": 0.37,
+     "no_ask": 0.7,
      "volume": 0.0
     },
     {
@@ -3991,9 +3991,9 @@
      "lo": 58,
      "hi": 59,
      "model_p": 0.214,
-     "yes_bid": 0.34,
-     "yes_ask": 0.44,
-     "no_ask": 0.66,
+     "yes_bid": 0.35,
+     "yes_ask": 0.42,
+     "no_ask": 0.65,
      "volume": 145.0
     },
     {
@@ -4002,10 +4002,10 @@
      "lo": 56,
      "hi": 57,
      "model_p": 0.125,
-     "yes_bid": 0.12,
+     "yes_bid": 0.15,
      "yes_ask": 0.16,
-     "no_ask": 0.88,
-     "volume": 283.0
+     "no_ask": 0.85,
+     "volume": 284.0
     }
    ]
   },
@@ -4079,7 +4079,7 @@
      "hi": 38,
      "model_p": 0.126,
      "yes_bid": 0.16,
-     "yes_ask": 0.28,
+     "yes_ask": 0.27,
      "no_ask": 0.84,
      "volume": 374.18
     },
@@ -4100,9 +4100,9 @@
      "lo": 33,
      "hi": 34,
      "model_p": 0.29,
-     "yes_bid": 0.16,
+     "yes_bid": 0.15,
      "yes_ask": 0.3,
-     "no_ask": 0.84,
+     "no_ask": 0.85,
      "volume": 30.64
     },
     {
@@ -4112,7 +4112,7 @@
      "hi": 32,
      "model_p": 0.016,
      "yes_bid": 0.03,
-     "yes_ask": 0.06,
+     "yes_ask": 0.05,
      "no_ask": 0.97,
      "volume": 143.11
     }
@@ -4130,11 +4130,11 @@
    "model_means": {
     "gfs_seamless": 28.2,
     "ecmwf_ifs025": 31.4,
-    "icon_seamless": 28.0,
+    "icon_seamless": 27.7,
     "gem_seamless": 30.9,
     "ensemble_raw": 30.5
    },
-   "center": 30.0,
+   "center": 29.9,
    "sd": 2.65,
    "observed_high": null,
    "observed_low": null,
@@ -4156,7 +4156,7 @@
    },
    "model_favorite": {
     "bracket": "30\u00b0 to 31\u00b0",
-    "prob": 0.288
+    "prob": 0.287
    },
    "brackets": [
     {
@@ -4164,7 +4164,7 @@
      "label": "34\u00b0 or above",
      "lo": 34,
      "hi": null,
-     "model_p": 0.092,
+     "model_p": 0.088,
      "yes_bid": 0.05,
      "yes_ask": 0.08,
      "no_ask": 0.95,
@@ -4175,18 +4175,18 @@
      "label": "25\u00b0 or below",
      "lo": null,
      "hi": 25,
-     "model_p": 0.046,
+     "model_p": 0.048,
      "yes_bid": 0.29,
      "yes_ask": 0.31,
      "no_ask": 0.71,
-     "volume": 230.09
+     "volume": 234.09
     },
     {
      "ticker": "KXLOWTDEN-27JAN02-B32.5",
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.191,
+     "model_p": 0.187,
      "yes_bid": 0.04,
      "yes_ask": 0.13,
      "no_ask": 0.96,
@@ -4197,7 +4197,7 @@
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.288,
+     "model_p": 0.287,
      "yes_bid": 0.08,
      "yes_ask": 0.1,
      "no_ask": 0.92,
@@ -4208,10 +4208,10 @@
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.254,
-     "yes_bid": 0.2,
+     "model_p": 0.257,
+     "yes_bid": 0.19,
      "yes_ask": 0.31,
-     "no_ask": 0.8,
+     "no_ask": 0.81,
      "volume": 189.26
     },
     {
@@ -4219,10 +4219,10 @@
      "label": "26\u00b0 to 27\u00b0",
      "lo": 26,
      "hi": 27,
-     "model_p": 0.13,
-     "yes_bid": 0.17,
+     "model_p": 0.133,
+     "yes_bid": 0.19,
      "yes_ask": 0.27,
-     "no_ask": 0.83,
+     "no_ask": 0.81,
      "volume": 199.0
     }
    ]
@@ -4239,7 +4239,7 @@
    "model_means": {
     "gfs_seamless": 32.9,
     "ecmwf_ifs025": 28.9,
-    "icon_seamless": 30.2,
+    "icon_seamless": 30.1,
     "gem_seamless": 30.4,
     "ensemble_raw": 31.0
    },
@@ -4261,11 +4261,11 @@
    },
    "market_favorite": {
     "bracket": "31\u00b0 to 32\u00b0",
-    "yes_ask": 0.59
+    "yes_ask": 0.58
    },
    "model_favorite": {
     "bracket": "31\u00b0 to 32\u00b0",
-    "prob": 0.364
+    "prob": 0.365
    },
    "brackets": [
     {
@@ -4273,7 +4273,7 @@
      "label": "35\u00b0 or above",
      "lo": 35,
      "hi": null,
-     "model_p": 0.091,
+     "model_p": 0.089,
      "yes_bid": 0.03,
      "yes_ask": 0.09,
      "no_ask": 0.97,
@@ -4295,10 +4295,10 @@
      "label": "33\u00b0 to 34\u00b0",
      "lo": 33,
      "hi": 34,
-     "model_p": 0.26,
-     "yes_bid": 0.2,
-     "yes_ask": 0.31,
-     "no_ask": 0.8,
+     "model_p": 0.258,
+     "yes_bid": 0.15,
+     "yes_ask": 0.3,
+     "no_ask": 0.85,
      "volume": 241.57
     },
     {
@@ -4306,10 +4306,10 @@
      "label": "31\u00b0 to 32\u00b0",
      "lo": 31,
      "hi": 32,
-     "model_p": 0.364,
-     "yes_bid": 0.47,
-     "yes_ask": 0.59,
-     "no_ask": 0.53,
+     "model_p": 0.365,
+     "yes_bid": 0.48,
+     "yes_ask": 0.58,
+     "no_ask": 0.52,
      "volume": 160.0
     },
     {
@@ -4317,10 +4317,10 @@
      "label": "29\u00b0 to 30\u00b0",
      "lo": 29,
      "hi": 30,
-     "model_p": 0.221,
-     "yes_bid": 0.09,
+     "model_p": 0.223,
+     "yes_bid": 0.11,
      "yes_ask": 0.23,
-     "no_ask": 0.91,
+     "no_ask": 0.89,
      "volume": 0.0
     },
     {
@@ -4328,10 +4328,10 @@
      "label": "27\u00b0 to 28\u00b0",
      "lo": 27,
      "hi": 28,
-     "model_p": 0.058,
-     "yes_bid": 0.02,
-     "yes_ask": 0.05,
-     "no_ask": 0.98,
+     "model_p": 0.059,
+     "yes_bid": 0.01,
+     "yes_ask": 0.03,
+     "no_ask": 0.99,
      "volume": 28.0
     }
    ]
@@ -4344,16 +4344,16 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 64,
-   "model_center": 62.1,
+   "model_center": 62.4,
    "model_means": {
     "gfs_seamless": 63.7,
     "ecmwf_ifs025": 60.4,
-    "icon_seamless": 60.2,
+    "icon_seamless": 61.3,
     "gem_seamless": 64.0,
     "ensemble_raw": 61.8
    },
-   "center": 62.6,
-   "sd": 1.89,
+   "center": 62.8,
+   "sd": 1.77,
    "observed_high": null,
    "observed_low": null,
    "confidence": "high",
@@ -4374,7 +4374,7 @@
    },
    "model_favorite": {
     "bracket": "62\u00b0 to 63\u00b0",
-    "prob": 0.403
+    "prob": 0.424
    },
    "brackets": [
     {
@@ -4382,9 +4382,9 @@
      "label": "66\u00b0 or above",
      "lo": 66,
      "hi": null,
-     "model_p": 0.06,
+     "model_p": 0.061,
      "yes_bid": 0.02,
-     "yes_ask": 0.05,
+     "yes_ask": 0.06,
      "no_ask": 0.98,
      "volume": 0.0
     },
@@ -4393,7 +4393,7 @@
      "label": "57\u00b0 or below",
      "lo": null,
      "hi": 57,
-     "model_p": 0.004,
+     "model_p": 0.001,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4404,9 +4404,9 @@
      "label": "64\u00b0 to 65\u00b0",
      "lo": 64,
      "hi": 65,
-     "model_p": 0.25,
+     "model_p": 0.278,
      "yes_bid": 0.06,
-     "yes_ask": 0.17,
+     "yes_ask": 0.18,
      "no_ask": 0.94,
      "volume": 55.52
     },
@@ -4415,7 +4415,7 @@
      "label": "62\u00b0 to 63\u00b0",
      "lo": 62,
      "hi": 63,
-     "model_p": 0.403,
+     "model_p": 0.424,
      "yes_bid": 0.35,
      "yes_ask": 0.45,
      "no_ask": 0.65,
@@ -4426,9 +4426,9 @@
      "label": "60\u00b0 to 61\u00b0",
      "lo": 60,
      "hi": 61,
-     "model_p": 0.235,
+     "model_p": 0.204,
      "yes_bid": 0.32,
-     "yes_ask": 0.41,
+     "yes_ask": 0.35,
      "no_ask": 0.68,
      "volume": 245.0
     },
@@ -4437,11 +4437,11 @@
      "label": "58\u00b0 to 59\u00b0",
      "lo": 58,
      "hi": 59,
-     "model_p": 0.049,
-     "yes_bid": 0.08,
+     "model_p": 0.031,
+     "yes_bid": 0.07,
      "yes_ask": 0.1,
-     "no_ask": 0.92,
-     "volume": 368.99
+     "no_ask": 0.93,
+     "volume": 376.99
     }
    ]
   },
@@ -4453,15 +4453,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 49,
-   "model_center": 49.7,
+   "model_center": 50.2,
    "model_means": {
     "gfs_seamless": 47.5,
     "ecmwf_ifs025": 48.5,
-    "icon_seamless": 49.7,
+    "icon_seamless": 51.9,
     "gem_seamless": 53.1,
     "ensemble_raw": 49.6
    },
-   "center": 49.5,
+   "center": 49.9,
    "sd": 2.78,
    "observed_high": null,
    "observed_low": null,
@@ -4482,8 +4482,8 @@
     "yes_ask": 0.52
    },
    "model_favorite": {
-    "bracket": "50\u00b0 to 51\u00b0",
-    "prob": 0.265
+    "bracket": "52\u00b0 or above",
+    "prob": 0.286
    },
    "brackets": [
     {
@@ -4491,7 +4491,7 @@
      "label": "52\u00b0 or above",
      "lo": 52,
      "hi": null,
-     "model_p": 0.238,
+     "model_p": 0.286,
      "yes_bid": 0.04,
      "yes_ask": 0.15,
      "no_ask": 0.96,
@@ -4502,7 +4502,7 @@
      "label": "43\u00b0 or below",
      "lo": null,
      "hi": 43,
-     "model_p": 0.015,
+     "model_p": 0.01,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4513,10 +4513,10 @@
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.265,
-     "yes_bid": 0.27,
+     "model_p": 0.275,
+     "yes_bid": 0.29,
      "yes_ask": 0.39,
-     "no_ask": 0.73,
+     "no_ask": 0.71,
      "volume": 72.22
     },
     {
@@ -4524,33 +4524,33 @@
      "label": "48\u00b0 to 49\u00b0",
      "lo": 48,
      "hi": 49,
-     "model_p": 0.263,
+     "model_p": 0.248,
      "yes_bid": 0.43,
      "yes_ask": 0.52,
      "no_ask": 0.57,
-     "volume": 0.0
+     "volume": 5.48
     },
     {
      "ticker": "KXLOWTLAX-27JAN02-B46.5",
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.16,
-     "yes_bid": 0.11,
+     "model_p": 0.136,
+     "yes_bid": 0.1,
      "yes_ask": 0.14,
-     "no_ask": 0.89,
-     "volume": 9.49
+     "no_ask": 0.9,
+     "volume": 28.36
     },
     {
      "ticker": "KXLOWTLAX-27JAN02-B44.5",
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.059,
+     "model_p": 0.045,
      "yes_bid": 0.0,
-     "yes_ask": 0.01,
+     "yes_ask": 0.02,
      "no_ask": 1.0,
-     "volume": 66.0
+     "volume": 152.18
     }
    ]
   },
@@ -4566,7 +4566,7 @@
    "model_means": {
     "gfs_seamless": 41.1,
     "ecmwf_ifs025": 37.8,
-    "icon_seamless": 45.4,
+    "icon_seamless": 45.5,
     "gem_seamless": 45.7,
     "ensemble_raw": 40.2
    },
@@ -4588,11 +4588,11 @@
    },
    "market_favorite": {
     "bracket": "44\u00b0 or above",
-    "yes_ask": 0.5
+    "yes_ask": 0.52
    },
    "model_favorite": {
     "bracket": "44\u00b0 or above",
-    "prob": 0.489
+    "prob": 0.49
    },
    "brackets": [
     {
@@ -4600,9 +4600,9 @@
      "label": "44\u00b0 or above",
      "lo": 44,
      "hi": null,
-     "model_p": 0.489,
+     "model_p": 0.49,
      "yes_bid": 0.35,
-     "yes_ask": 0.5,
+     "yes_ask": 0.52,
      "no_ask": 0.65,
      "volume": 453.0
     },
@@ -4633,7 +4633,7 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.154,
+     "model_p": 0.153,
      "yes_bid": 0.15,
      "yes_ask": 0.18,
      "no_ask": 0.85,
@@ -4644,7 +4644,7 @@
      "label": "38\u00b0 to 39\u00b0",
      "lo": 38,
      "hi": 39,
-     "model_p": 0.095,
+     "model_p": 0.094,
      "yes_bid": 0.02,
      "yes_ask": 0.05,
      "no_ask": 0.98,
@@ -4671,16 +4671,16 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 56,
-   "model_center": 56.7,
+   "model_center": 56.8,
    "model_means": {
     "gfs_seamless": 60.0,
     "ecmwf_ifs025": 56.5,
-    "icon_seamless": 54.2,
+    "icon_seamless": 54.7,
     "gem_seamless": 55.9,
     "ensemble_raw": 55.9
    },
-   "center": 56.5,
-   "sd": 2.9,
+   "center": 56.6,
+   "sd": 2.65,
    "observed_high": null,
    "observed_low": null,
    "confidence": "medium",
@@ -4697,11 +4697,11 @@
    },
    "market_favorite": {
     "bracket": "58\u00b0 or above",
-    "yes_ask": 0.52
+    "yes_ask": 0.5
    },
    "model_favorite": {
     "bracket": "58\u00b0 or above",
-    "prob": 0.364
+    "prob": 0.365
    },
    "brackets": [
     {
@@ -4709,18 +4709,18 @@
      "label": "58\u00b0 or above",
      "lo": 58,
      "hi": null,
-     "model_p": 0.364,
+     "model_p": 0.365,
      "yes_bid": 0.43,
-     "yes_ask": 0.52,
+     "yes_ask": 0.5,
      "no_ask": 0.57,
-     "volume": 352.77
+     "volume": 389.77
     },
     {
      "ticker": "KXLOWTMIA-27JAN02-T50",
      "label": "49\u00b0 or below",
      "lo": null,
      "hi": 49,
-     "model_p": 0.008,
+     "model_p": 0.004,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4731,9 +4731,9 @@
      "label": "56\u00b0 to 57\u00b0",
      "lo": 56,
      "hi": 57,
-     "model_p": 0.27,
+     "model_p": 0.294,
      "yes_bid": 0.43,
-     "yes_ask": 0.46,
+     "yes_ask": 0.49,
      "no_ask": 0.57,
      "volume": 21.53
     },
@@ -4742,9 +4742,9 @@
      "label": "54\u00b0 to 55\u00b0",
      "lo": 54,
      "hi": 55,
-     "model_p": 0.215,
+     "model_p": 0.219,
      "yes_bid": 0.05,
-     "yes_ask": 0.11,
+     "yes_ask": 0.13,
      "no_ask": 0.95,
      "volume": 2.0
     },
@@ -4753,7 +4753,7 @@
      "label": "52\u00b0 to 53\u00b0",
      "lo": 52,
      "hi": 53,
-     "model_p": 0.109,
+     "model_p": 0.095,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4764,7 +4764,7 @@
      "label": "50\u00b0 to 51\u00b0",
      "lo": 50,
      "hi": 51,
-     "model_p": 0.035,
+     "model_p": 0.024,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -4806,7 +4806,7 @@
    },
    "market_favorite": {
     "bracket": "29\u00b0 to 30\u00b0",
-    "yes_ask": 0.65
+    "yes_ask": 0.64
    },
    "model_favorite": {
     "bracket": "31\u00b0 or above",
@@ -4819,9 +4819,9 @@
      "lo": 31,
      "hi": null,
      "model_p": 0.507,
-     "yes_bid": 0.38,
-     "yes_ask": 0.48,
-     "no_ask": 0.62,
+     "yes_bid": 0.26,
+     "yes_ask": 0.5,
+     "no_ask": 0.74,
      "volume": 182.32
     },
     {
@@ -4842,7 +4842,7 @@
      "hi": 30,
      "model_p": 0.39,
      "yes_bid": 0.47,
-     "yes_ask": 0.65,
+     "yes_ask": 0.64,
      "no_ask": 0.53,
      "volume": 240.75
     },
@@ -4853,7 +4853,7 @@
      "hi": 28,
      "model_p": 0.097,
      "yes_bid": 0.03,
-     "yes_ask": 0.07,
+     "yes_ask": 0.09,
      "no_ask": 0.97,
      "volume": 9.0
     },
@@ -4893,7 +4893,7 @@
    "model_means": {
     "gfs_seamless": 51.7,
     "ecmwf_ifs025": 49.1,
-    "icon_seamless": 50.1,
+    "icon_seamless": 50.2,
     "gem_seamless": 51.7,
     "ensemble_raw": 53.5
    },
@@ -4927,7 +4927,7 @@
      "label": "55\u00b0 or above",
      "lo": 55,
      "hi": null,
-     "model_p": 0.032,
+     "model_p": 0.033,
      "yes_bid": 0.02,
      "yes_ask": 0.12,
      "no_ask": 0.98,
@@ -4949,7 +4949,7 @@
      "label": "53\u00b0 to 54\u00b0",
      "lo": 53,
      "hi": 54,
-     "model_p": 0.235,
+     "model_p": 0.238,
      "yes_bid": 0.07,
      "yes_ask": 0.15,
      "no_ask": 0.93,
@@ -4971,20 +4971,20 @@
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.238,
-     "yes_bid": 0.34,
-     "yes_ask": 0.38,
-     "no_ask": 0.66,
-     "volume": 126.3
+     "model_p": 0.235,
+     "yes_bid": 0.32,
+     "yes_ask": 0.36,
+     "no_ask": 0.68,
+     "volume": 254.3
     },
     {
      "ticker": "KXLOWTNOLA-27JAN02-B47.5",
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.032,
+     "model_p": 0.031,
      "yes_bid": 0.04,
-     "yes_ask": 0.09,
+     "yes_ask": 0.07,
      "no_ask": 0.96,
      "volume": 102.0
     }
@@ -4998,11 +4998,11 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 36,
-   "model_center": 32.4,
+   "model_center": 32.5,
    "model_means": {
     "gfs_seamless": 34.8,
     "ecmwf_ifs025": 30.7,
-    "icon_seamless": 31.0,
+    "icon_seamless": 31.4,
     "gem_seamless": 32.9,
     "ensemble_raw": 29.5
    },
@@ -5024,11 +5024,11 @@
    },
    "market_favorite": {
     "bracket": "32\u00b0 to 33\u00b0",
-    "yes_ask": 0.56
+    "yes_ask": 0.57
    },
    "model_favorite": {
     "bracket": "32\u00b0 to 33\u00b0",
-    "prob": 0.291
+    "prob": 0.288
    },
    "brackets": [
     {
@@ -5036,7 +5036,7 @@
      "label": "36\u00b0 or above",
      "lo": 36,
      "hi": null,
-     "model_p": 0.192,
+     "model_p": 0.2,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -5047,7 +5047,7 @@
      "label": "27\u00b0 or below",
      "lo": null,
      "hi": 27,
-     "model_p": 0.012,
+     "model_p": 0.011,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -5058,10 +5058,10 @@
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.272,
-     "yes_bid": 0.12,
+     "model_p": 0.276,
+     "yes_bid": 0.13,
      "yes_ask": 0.16,
-     "no_ask": 0.88,
+     "no_ask": 0.87,
      "volume": 539.67
     },
     {
@@ -5069,10 +5069,10 @@
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.291,
-     "yes_bid": 0.52,
-     "yes_ask": 0.56,
-     "no_ask": 0.48,
+     "model_p": 0.288,
+     "yes_bid": 0.5,
+     "yes_ask": 0.57,
+     "no_ask": 0.5,
      "volume": 385.73
     },
     {
@@ -5080,20 +5080,20 @@
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.174,
-     "yes_bid": 0.27,
-     "yes_ask": 0.3,
-     "no_ask": 0.73,
-     "volume": 267.18
+     "model_p": 0.169,
+     "yes_bid": 0.29,
+     "yes_ask": 0.32,
+     "no_ask": 0.71,
+     "volume": 313.7
     },
     {
      "ticker": "KXLOWTNYC-27JAN02-B28.5",
      "label": "28\u00b0 to 29\u00b0",
      "lo": 28,
      "hi": 29,
-     "model_p": 0.058,
+     "model_p": 0.055,
      "yes_bid": 0.02,
-     "yes_ask": 0.04,
+     "yes_ask": 0.03,
      "no_ask": 0.98,
      "volume": 227.63
     }
@@ -5111,7 +5111,7 @@
    "model_means": {
     "gfs_seamless": 39.2,
     "ecmwf_ifs025": 37.4,
-    "icon_seamless": 37.1,
+    "icon_seamless": 37.2,
     "gem_seamless": 37.3,
     "ensemble_raw": 42.6
    },
@@ -5133,11 +5133,11 @@
    },
    "market_favorite": {
     "bracket": "39\u00b0 or below",
-    "yes_ask": 0.81
+    "yes_ask": 0.82
    },
    "model_favorite": {
     "bracket": "39\u00b0 or below",
-    "prob": 0.567
+    "prob": 0.565
    },
    "brackets": [
     {
@@ -5156,11 +5156,11 @@
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.567,
-     "yes_bid": 0.79,
-     "yes_ask": 0.81,
-     "no_ask": 0.21,
-     "volume": 1674.2
+     "model_p": 0.565,
+     "yes_bid": 0.8,
+     "yes_ask": 0.82,
+     "no_ask": 0.2,
+     "volume": 1677.2
     },
     {
      "ticker": "KXLOWTOKC-27JAN02-B46.5",
@@ -5178,7 +5178,7 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.034,
+     "model_p": 0.035,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5189,7 +5189,7 @@
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.128,
+     "model_p": 0.13,
      "yes_bid": 0.04,
      "yes_ask": 0.09,
      "no_ask": 0.96,
@@ -5200,10 +5200,10 @@
      "label": "40\u00b0 to 41\u00b0",
      "lo": 40,
      "hi": 41,
-     "model_p": 0.264,
-     "yes_bid": 0.1,
+     "model_p": 0.265,
+     "yes_bid": 0.08,
      "yes_ask": 0.19,
-     "no_ask": 0.9,
+     "no_ask": 0.92,
      "volume": 0.91
     }
    ]
@@ -5220,7 +5220,7 @@
    "model_means": {
     "gfs_seamless": 44.0,
     "ecmwf_ifs025": 43.7,
-    "icon_seamless": 44.3,
+    "icon_seamless": 44.5,
     "gem_seamless": 40.8,
     "ensemble_raw": 43.6
    },
@@ -5242,11 +5242,11 @@
    },
    "market_favorite": {
     "bracket": "43\u00b0 to 44\u00b0",
-    "yes_ask": 0.53
+    "yes_ask": 0.58
    },
    "model_favorite": {
     "bracket": "43\u00b0 to 44\u00b0",
-    "prob": 0.384
+    "prob": 0.386
    },
    "brackets": [
     {
@@ -5254,10 +5254,10 @@
      "label": "45\u00b0 or above",
      "lo": 45,
      "hi": null,
-     "model_p": 0.197,
-     "yes_bid": 0.29,
+     "model_p": 0.202,
+     "yes_bid": 0.2,
      "yes_ask": 0.4,
-     "no_ask": 0.71,
+     "no_ask": 0.8,
      "volume": 0.0
     },
     {
@@ -5266,20 +5266,20 @@
      "lo": null,
      "hi": 36,
      "model_p": 0.0,
-     "yes_bid": 0.01,
+     "yes_bid": 0.0,
      "yes_ask": 0.1,
-     "no_ask": 0.99,
-     "volume": 0.0
+     "no_ask": 1.0,
+     "volume": 11.0
     },
     {
      "ticker": "KXLOWTORL-27JAN02-B43.5",
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.384,
-     "yes_bid": 0.34,
-     "yes_ask": 0.53,
-     "no_ask": 0.66,
+     "model_p": 0.386,
+     "yes_bid": 0.38,
+     "yes_ask": 0.58,
+     "no_ask": 0.62,
      "volume": 0.0
     },
     {
@@ -5287,10 +5287,10 @@
      "label": "41\u00b0 to 42\u00b0",
      "lo": 41,
      "hi": 42,
-     "model_p": 0.315,
-     "yes_bid": 0.06,
-     "yes_ask": 0.23,
-     "no_ask": 0.94,
+     "model_p": 0.311,
+     "yes_bid": 0.09,
+     "yes_ask": 0.28,
+     "no_ask": 0.91,
      "volume": 0.0
     },
     {
@@ -5298,9 +5298,9 @@
      "label": "39\u00b0 to 40\u00b0",
      "lo": 39,
      "hi": 40,
-     "model_p": 0.093,
+     "model_p": 0.09,
      "yes_bid": 0.02,
-     "yes_ask": 0.11,
+     "yes_ask": 0.12,
      "no_ask": 0.98,
      "volume": 0.0
     },
@@ -5309,9 +5309,9 @@
      "label": "37\u00b0 to 38\u00b0",
      "lo": 37,
      "hi": 38,
-     "model_p": 0.01,
+     "model_p": 0.009,
      "yes_bid": 0.01,
-     "yes_ask": 0.09,
+     "yes_ask": 0.02,
      "no_ask": 0.99,
      "volume": 25.0
     }
@@ -5325,15 +5325,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 33,
-   "model_center": 33.0,
+   "model_center": 33.1,
    "model_means": {
     "gfs_seamless": 34.2,
     "ecmwf_ifs025": 31.9,
-    "icon_seamless": 32.5,
+    "icon_seamless": 32.8,
     "gem_seamless": 33.5,
     "ensemble_raw": 30.0
    },
-   "center": 33.0,
+   "center": 33.1,
    "sd": 1.39,
    "observed_high": null,
    "observed_low": null,
@@ -5355,7 +5355,7 @@
    },
    "model_favorite": {
     "bracket": "33\u00b0 to 34\u00b0",
-    "prob": 0.504
+    "prob": 0.51
    },
    "brackets": [
     {
@@ -5363,10 +5363,10 @@
      "label": "35\u00b0 or above",
      "lo": 35,
      "hi": null,
-     "model_p": 0.144,
-     "yes_bid": 0.1,
-     "yes_ask": 0.24,
-     "no_ask": 0.9,
+     "model_p": 0.154,
+     "yes_bid": 0.09,
+     "yes_ask": 0.25,
+     "no_ask": 0.91,
      "volume": 41.0
     },
     {
@@ -5385,7 +5385,7 @@
      "label": "33\u00b0 to 34\u00b0",
      "lo": 33,
      "hi": 34,
-     "model_p": 0.504,
+     "model_p": 0.51,
      "yes_bid": 0.57,
      "yes_ask": 0.67,
      "no_ask": 0.43,
@@ -5396,7 +5396,7 @@
      "label": "31\u00b0 to 32\u00b0",
      "lo": 31,
      "hi": 32,
-     "model_p": 0.317,
+     "model_p": 0.305,
      "yes_bid": 0.2,
      "yes_ask": 0.28,
      "no_ask": 0.8,
@@ -5407,9 +5407,9 @@
      "label": "29\u00b0 to 30\u00b0",
      "lo": 29,
      "hi": 30,
-     "model_p": 0.033,
+     "model_p": 0.031,
      "yes_bid": 0.0,
-     "yes_ask": 0.04,
+     "yes_ask": 0.03,
      "no_ask": 1.0,
      "volume": 131.02
     },
@@ -5418,7 +5418,7 @@
      "label": "27\u00b0 to 28\u00b0",
      "lo": 27,
      "hi": 28,
-     "model_p": 0.001,
+     "model_p": 0.0,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -5434,15 +5434,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 54,
-   "model_center": 52.0,
+   "model_center": 52.2,
    "model_means": {
     "gfs_seamless": 50.5,
     "ecmwf_ifs025": 47.0,
-    "icon_seamless": 53.2,
+    "icon_seamless": 54.1,
     "gem_seamless": 57.1,
     "ensemble_raw": 49.0
    },
-   "center": 52.5,
+   "center": 52.6,
    "sd": 5.06,
    "observed_high": null,
    "observed_low": null,
@@ -5460,11 +5460,11 @@
    },
    "market_favorite": {
     "bracket": "49\u00b0 to 50\u00b0",
-    "yes_ask": 0.48
+    "yes_ask": 0.5
    },
    "model_favorite": {
     "bracket": "53\u00b0 or above",
-    "prob": 0.497
+    "prob": 0.51
    },
    "brackets": [
     {
@@ -5472,7 +5472,7 @@
      "label": "53\u00b0 or above",
      "lo": 53,
      "hi": null,
-     "model_p": 0.497,
+     "model_p": 0.51,
      "yes_bid": 0.03,
      "yes_ask": 0.06,
      "no_ask": 0.97,
@@ -5483,7 +5483,7 @@
      "label": "44\u00b0 or below",
      "lo": null,
      "hi": 44,
-     "model_p": 0.058,
+     "model_p": 0.054,
      "yes_bid": 0.01,
      "yes_ask": 0.02,
      "no_ask": 0.99,
@@ -5494,20 +5494,20 @@
      "label": "51\u00b0 to 52\u00b0",
      "lo": 51,
      "hi": 52,
-     "model_p": 0.154,
-     "yes_bid": 0.24,
-     "yes_ask": 0.33,
-     "no_ask": 0.76,
-     "volume": 75.0
+     "model_p": 0.153,
+     "yes_bid": 0.25,
+     "yes_ask": 0.32,
+     "no_ask": 0.75,
+     "volume": 88.0
     },
     {
      "ticker": "KXLOWTPHX-27JAN02-B49.5",
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.132,
+     "model_p": 0.13,
      "yes_bid": 0.37,
-     "yes_ask": 0.48,
+     "yes_ask": 0.5,
      "no_ask": 0.63,
      "volume": 80.0
     },
@@ -5516,10 +5516,10 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.097,
-     "yes_bid": 0.15,
-     "yes_ask": 0.23,
-     "no_ask": 0.85,
+     "model_p": 0.094,
+     "yes_bid": 0.16,
+     "yes_ask": 0.21,
+     "no_ask": 0.84,
      "volume": 489.01
     },
     {
@@ -5527,7 +5527,7 @@
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.062,
+     "model_p": 0.059,
      "yes_bid": 0.05,
      "yes_ask": 0.07,
      "no_ask": 0.95,
@@ -5547,12 +5547,12 @@
    "model_means": {
     "gfs_seamless": 48.9,
     "ecmwf_ifs025": 48.1,
-    "icon_seamless": 57.9,
+    "icon_seamless": 57.8,
     "gem_seamless": 57.4,
     "ensemble_raw": 53.5
    },
    "center": 51.8,
-   "sd": 4.89,
+   "sd": 4.84,
    "observed_high": null,
    "observed_low": null,
    "confidence": "low",
@@ -5573,7 +5573,7 @@
    },
    "model_favorite": {
     "bracket": "53\u00b0 or above",
-    "prob": 0.444
+    "prob": 0.442
    },
    "brackets": [
     {
@@ -5581,7 +5581,7 @@
      "label": "53\u00b0 or above",
      "lo": 53,
      "hi": null,
-     "model_p": 0.444,
+     "model_p": 0.442,
      "yes_bid": 0.8,
      "yes_ask": 0.85,
      "no_ask": 0.2,
@@ -5592,7 +5592,7 @@
      "label": "44\u00b0 or below",
      "lo": null,
      "hi": 44,
-     "model_p": 0.068,
+     "model_p": 0.066,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5603,7 +5603,7 @@
      "label": "51\u00b0 to 52\u00b0",
      "lo": 51,
      "hi": 52,
-     "model_p": 0.162,
+     "model_p": 0.163,
      "yes_bid": 0.09,
      "yes_ask": 0.16,
      "no_ask": 0.91,
@@ -5614,7 +5614,7 @@
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.145,
+     "model_p": 0.146,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5625,7 +5625,7 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.11,
+     "model_p": 0.111,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5652,19 +5652,19 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 64,
-   "model_center": 62.0,
+   "model_center": 62.1,
    "model_means": {
     "gfs_seamless": 63.6,
     "ecmwf_ifs025": 59.2,
-    "icon_seamless": 61.8,
+    "icon_seamless": 62.3,
     "gem_seamless": 63.4,
     "ensemble_raw": 63.4
    },
-   "center": 62.5,
+   "center": 62.6,
    "sd": 2.21,
    "observed_high": null,
    "observed_low": null,
-   "confidence": "medium",
+   "confidence": "high",
    "calibration": {
     "bias": {
      "gfs_seamless": -1.2,
@@ -5681,8 +5681,8 @@
     "yes_ask": 0.65
    },
    "model_favorite": {
-    "bracket": "61\u00b0 to 62\u00b0",
-    "prob": 0.318
+    "bracket": "63\u00b0 to 64\u00b0",
+    "prob": 0.321
    },
    "brackets": [
     {
@@ -5690,9 +5690,9 @@
      "label": "67\u00b0 or above",
      "lo": 67,
      "hi": null,
-     "model_p": 0.035,
+     "model_p": 0.038,
      "yes_bid": 0.16,
-     "yes_ask": 0.25,
+     "yes_ask": 0.23,
      "no_ask": 0.84,
      "volume": 557.9
     },
@@ -5701,7 +5701,7 @@
      "label": "58\u00b0 or below",
      "lo": null,
      "hi": 58,
-     "model_p": 0.036,
+     "model_p": 0.033,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -5712,10 +5712,10 @@
      "label": "65\u00b0 to 66\u00b0",
      "lo": 65,
      "hi": 66,
-     "model_p": 0.147,
-     "yes_bid": 0.57,
+     "model_p": 0.155,
+     "yes_bid": 0.58,
      "yes_ask": 0.65,
-     "no_ask": 0.43,
+     "no_ask": 0.42,
      "volume": 1716.59
     },
     {
@@ -5723,7 +5723,7 @@
      "label": "63\u00b0 to 64\u00b0",
      "lo": 63,
      "hi": 64,
-     "model_p": 0.316,
+     "model_p": 0.321,
      "yes_bid": 0.06,
      "yes_ask": 0.21,
      "no_ask": 0.94,
@@ -5734,7 +5734,7 @@
      "label": "61\u00b0 to 62\u00b0",
      "lo": 61,
      "hi": 62,
-     "model_p": 0.318,
+     "model_p": 0.312,
      "yes_bid": 0.04,
      "yes_ask": 0.12,
      "no_ask": 0.96,
@@ -5745,11 +5745,11 @@
      "label": "59\u00b0 to 60\u00b0",
      "lo": 59,
      "hi": 60,
-     "model_p": 0.149,
-     "yes_bid": 0.01,
+     "model_p": 0.141,
+     "yes_bid": 0.0,
      "yes_ask": 0.03,
-     "no_ask": 0.99,
-     "volume": 3.0
+     "no_ask": 1.0,
+     "volume": 101.0
     }
    ]
   },
@@ -5761,15 +5761,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 35,
-   "model_center": 34.9,
+   "model_center": 35.1,
    "model_means": {
     "gfs_seamless": 34.6,
     "ecmwf_ifs025": 32.7,
-    "icon_seamless": 34.5,
+    "icon_seamless": 35.6,
     "gem_seamless": 37.7,
     "ensemble_raw": 34.2
    },
-   "center": 34.9,
+   "center": 35.1,
    "sd": 2.51,
    "observed_high": null,
    "observed_low": null,
@@ -5791,7 +5791,7 @@
    },
    "model_favorite": {
     "bracket": "34\u00b0 to 35\u00b0",
-    "prob": 0.306
+    "prob": 0.301
    },
    "brackets": [
     {
@@ -5799,7 +5799,7 @@
      "label": "38\u00b0 or above",
      "lo": 38,
      "hi": null,
-     "model_p": 0.151,
+     "model_p": 0.171,
      "yes_bid": 0.02,
      "yes_ask": 0.04,
      "no_ask": 0.98,
@@ -5810,7 +5810,7 @@
      "label": "29\u00b0 or below",
      "lo": null,
      "hi": 29,
-     "model_p": 0.016,
+     "model_p": 0.013,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5821,32 +5821,32 @@
      "label": "36\u00b0 to 37\u00b0",
      "lo": 36,
      "hi": 37,
-     "model_p": 0.256,
+     "model_p": 0.268,
      "yes_bid": 0.34,
-     "yes_ask": 0.39,
+     "yes_ask": 0.38,
      "no_ask": 0.66,
-     "volume": 506.12
+     "volume": 539.12
     },
     {
      "ticker": "KXLOWTSEA-27JAN02-B34.5",
      "label": "34\u00b0 to 35\u00b0",
      "lo": 34,
      "hi": 35,
-     "model_p": 0.306,
+     "model_p": 0.301,
      "yes_bid": 0.43,
      "yes_ask": 0.45,
      "no_ask": 0.57,
-     "volume": 1.15
+     "volume": 6.15
     },
     {
      "ticker": "KXLOWTSEA-27JAN02-B32.5",
      "label": "32\u00b0 to 33\u00b0",
      "lo": 32,
      "hi": 33,
-     "model_p": 0.2,
-     "yes_bid": 0.13,
+     "model_p": 0.185,
+     "yes_bid": 0.12,
      "yes_ask": 0.17,
-     "no_ask": 0.87,
+     "no_ask": 0.88,
      "volume": 1.07
     },
     {
@@ -5854,10 +5854,10 @@
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.072,
-     "yes_bid": 0.01,
-     "yes_ask": 0.04,
-     "no_ask": 0.99,
+     "model_p": 0.062,
+     "yes_bid": 0.0,
+     "yes_ask": 0.05,
+     "no_ask": 1.0,
      "volume": 94.18
     }
    ]
@@ -5874,7 +5874,7 @@
    "model_means": {
     "gfs_seamless": 45.3,
     "ecmwf_ifs025": 49.2,
-    "icon_seamless": 49.8,
+    "icon_seamless": 49.6,
     "gem_seamless": 50.3,
     "ensemble_raw": 50.4
    },
@@ -5896,11 +5896,11 @@
    },
    "market_favorite": {
     "bracket": "49\u00b0 to 50\u00b0",
-    "yes_ask": 0.6
+    "yes_ask": 0.53
    },
    "model_favorite": {
     "bracket": "47\u00b0 to 48\u00b0",
-    "prob": 0.301
+    "prob": 0.302
    },
    "brackets": [
     {
@@ -5908,18 +5908,18 @@
      "label": "51\u00b0 or above",
      "lo": 51,
      "hi": null,
-     "model_p": 0.18,
+     "model_p": 0.176,
      "yes_bid": 0.04,
      "yes_ask": 0.07,
      "no_ask": 0.96,
-     "volume": 0.0
+     "volume": 13.0
     },
     {
      "ticker": "KXLOWTSFO-27JAN02-T43",
      "label": "42\u00b0 or below",
      "lo": null,
      "hi": 42,
-     "model_p": 0.01,
+     "model_p": 0.011,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5930,9 +5930,9 @@
      "label": "49\u00b0 to 50\u00b0",
      "lo": 49,
      "hi": 50,
-     "model_p": 0.277,
+     "model_p": 0.275,
      "yes_bid": 0.46,
-     "yes_ask": 0.6,
+     "yes_ask": 0.53,
      "no_ask": 0.54,
      "volume": 150.6
     },
@@ -5941,10 +5941,10 @@
      "label": "47\u00b0 to 48\u00b0",
      "lo": 47,
      "hi": 48,
-     "model_p": 0.301,
-     "yes_bid": 0.33,
-     "yes_ask": 0.38,
-     "no_ask": 0.67,
+     "model_p": 0.302,
+     "yes_bid": 0.32,
+     "yes_ask": 0.4,
+     "no_ask": 0.68,
      "volume": 4.0
     },
     {
@@ -5952,7 +5952,7 @@
      "label": "45\u00b0 to 46\u00b0",
      "lo": 45,
      "hi": 46,
-     "model_p": 0.176,
+     "model_p": 0.179,
      "yes_bid": 0.04,
      "yes_ask": 0.13,
      "no_ask": 0.96,
@@ -5963,7 +5963,7 @@
      "label": "43\u00b0 to 44\u00b0",
      "lo": 43,
      "hi": 44,
-     "model_p": 0.055,
+     "model_p": 0.057,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -5983,12 +5983,12 @@
    "model_means": {
     "gfs_seamless": 43.9,
     "ecmwf_ifs025": 44.0,
-    "icon_seamless": 48.2,
+    "icon_seamless": 48.1,
     "gem_seamless": 41.5,
     "ensemble_raw": 46.8
    },
    "center": 44.8,
-   "sd": 3.35,
+   "sd": 3.3,
    "observed_high": null,
    "observed_low": null,
    "confidence": "medium",
@@ -5999,7 +5999,7 @@
    },
    "model_favorite": {
     "bracket": "44\u00b0 to 45\u00b0",
-    "prob": 0.234
+    "prob": 0.237
    },
    "brackets": [
     {
@@ -6007,10 +6007,10 @@
      "label": "48\u00b0 or above",
      "lo": 48,
      "hi": null,
-     "model_p": 0.21,
-     "yes_bid": 0.18,
-     "yes_ask": 0.38,
-     "no_ask": 0.82,
+     "model_p": 0.205,
+     "yes_bid": 0.24,
+     "yes_ask": 0.44,
+     "no_ask": 0.76,
      "volume": 0.0
     },
     {
@@ -6018,7 +6018,7 @@
      "label": "39\u00b0 or below",
      "lo": null,
      "hi": 39,
-     "model_p": 0.057,
+     "model_p": 0.055,
      "yes_bid": 0.01,
      "yes_ask": 0.1,
      "no_ask": 0.99,
@@ -6029,7 +6029,7 @@
      "label": "46\u00b0 to 47\u00b0",
      "lo": 46,
      "hi": 47,
-     "model_p": 0.207,
+     "model_p": 0.209,
      "yes_bid": 0.32,
      "yes_ask": 0.52,
      "no_ask": 0.68,
@@ -6040,10 +6040,10 @@
      "label": "44\u00b0 to 45\u00b0",
      "lo": 44,
      "hi": 45,
-     "model_p": 0.234,
-     "yes_bid": 0.14,
-     "yes_ask": 0.34,
-     "no_ask": 0.86,
+     "model_p": 0.237,
+     "yes_bid": 0.09,
+     "yes_ask": 0.29,
+     "no_ask": 0.91,
      "volume": 0.0
     },
     {
@@ -6051,9 +6051,9 @@
      "label": "42\u00b0 to 43\u00b0",
      "lo": 42,
      "hi": 43,
-     "model_p": 0.187,
+     "model_p": 0.189,
      "yes_bid": 0.03,
-     "yes_ask": 0.14,
+     "yes_ask": 0.13,
      "no_ask": 0.97,
      "volume": 25.0
     },
@@ -6064,7 +6064,7 @@
      "hi": 41,
      "model_p": 0.105,
      "yes_bid": 0.0,
-     "yes_ask": 0.11,
+     "yes_ask": 0.1,
      "no_ask": 1.0,
      "volume": 61.0
     }
@@ -6078,15 +6078,15 @@
    "kind": "low",
    "lead_days": 1,
    "nws": 29,
-   "model_center": 28.2,
+   "model_center": 28.3,
    "model_means": {
     "gfs_seamless": 29.6,
     "ecmwf_ifs025": 26.5,
-    "icon_seamless": 28.9,
+    "icon_seamless": 29.3,
     "gem_seamless": 27.7,
     "ensemble_raw": 29.0
    },
-   "center": 28.4,
+   "center": 28.5,
    "sd": 2.55,
    "observed_high": null,
    "observed_low": null,
@@ -6116,9 +6116,9 @@
      "label": "32\u00b0 or above",
      "lo": 32,
      "hi": null,
-     "model_p": 0.111,
+     "model_p": 0.117,
      "yes_bid": 0.06,
-     "yes_ask": 0.19,
+     "yes_ask": 0.18,
      "no_ask": 0.94,
      "volume": 0.0
     },
@@ -6127,7 +6127,7 @@
      "label": "23\u00b0 or below",
      "lo": null,
      "hi": 23,
-     "model_p": 0.028,
+     "model_p": 0.026,
      "yes_bid": 0.0,
      "yes_ask": 0.01,
      "no_ask": 1.0,
@@ -6138,10 +6138,10 @@
      "label": "30\u00b0 to 31\u00b0",
      "lo": 30,
      "hi": 31,
-     "model_p": 0.22,
-     "yes_bid": 0.51,
+     "model_p": 0.225,
+     "yes_bid": 0.48,
      "yes_ask": 0.6,
-     "no_ask": 0.49,
+     "no_ask": 0.52,
      "volume": 485.0
     },
     {
@@ -6150,9 +6150,9 @@
      "lo": 28,
      "hi": 29,
      "model_p": 0.305,
-     "yes_bid": 0.19,
-     "yes_ask": 0.37,
-     "no_ask": 0.81,
+     "yes_bid": 0.2,
+     "yes_ask": 0.32,
+     "no_ask": 0.8,
      "volume": 24.0
     },
     {
@@ -6160,7 +6160,7 @@
      "label": "26\u00b0 to 27\u00b0",
      "lo": 26,
      "hi": 27,
-     "model_p": 0.235,
+     "model_p": 0.23,
      "yes_bid": 0.04,
      "yes_ask": 0.15,
      "no_ask": 0.96,
@@ -6171,7 +6171,7 @@
      "label": "24\u00b0 to 25\u00b0",
      "lo": 24,
      "hi": 25,
-     "model_p": 0.101,
+     "model_p": 0.097,
      "yes_bid": 0.0,
      "yes_ask": 0.02,
      "no_ask": 1.0,
@@ -6187,7 +6187,7 @@
    "kind": "high",
    "bracket": "77\u00b0 to 78\u00b0",
    "side": "NO",
-   "model_prob": 0.746,
+   "model_prob": 0.757,
    "market_price": 0.42
   },
   {
@@ -6196,8 +6196,8 @@
    "kind": "high",
    "bracket": "61\u00b0 or below",
    "side": "YES",
-   "model_prob": 0.578,
-   "market_price": 0.11
+   "model_prob": 0.566,
+   "market_price": 0.1
   },
   {
    "city": "Los Angeles (LAX)",
@@ -6205,8 +6205,8 @@
    "kind": "high",
    "bracket": "62\u00b0 to 63\u00b0",
    "side": "NO",
-   "model_prob": 0.727,
-   "market_price": 0.38
+   "model_prob": 0.722,
+   "market_price": 0.4
   },
   {
    "city": "Miami (MIA)",
@@ -6215,7 +6215,7 @@
    "bracket": "74\u00b0 to 75\u00b0",
    "side": "NO",
    "model_prob": 0.715,
-   "market_price": 0.25
+   "market_price": 0.27
   },
   {
    "city": "Dallas (DFW)",
@@ -6223,8 +6223,17 @@
    "kind": "high",
    "bracket": "74\u00b0 to 75\u00b0",
    "side": "NO",
-   "model_prob": 0.763,
+   "model_prob": 0.76,
    "market_price": 0.42
+  },
+  {
+   "city": "Washington (National)",
+   "date": "2027-01-02",
+   "kind": "high",
+   "bracket": "45\u00b0 to 46\u00b0",
+   "side": "NO",
+   "model_prob": 0.61,
+   "market_price": 0.31
   },
   {
    "city": "Houston (Hobby)",
@@ -6241,7 +6250,7 @@
    "kind": "high",
    "bracket": "55\u00b0 to 56\u00b0",
    "side": "NO",
-   "model_prob": 0.794,
+   "model_prob": 0.795,
    "market_price": 0.44
   },
   {
@@ -6250,7 +6259,7 @@
    "kind": "high",
    "bracket": "36\u00b0 or below",
    "side": "NO",
-   "model_prob": 0.601,
+   "model_prob": 0.591,
    "market_price": 0.14
   },
   {
@@ -6259,8 +6268,17 @@
    "kind": "high",
    "bracket": "68\u00b0 to 69\u00b0",
    "side": "NO",
-   "model_prob": 0.83,
+   "model_prob": 0.835,
    "market_price": 0.52
+  },
+  {
+   "city": "San Francisco (SFO)",
+   "date": "2027-01-02",
+   "kind": "high",
+   "bracket": "56\u00b0 to 57\u00b0",
+   "side": "NO",
+   "model_prob": 0.551,
+   "market_price": 0.24
   },
   {
    "city": "Atlanta",
@@ -6268,7 +6286,7 @@
    "kind": "low",
    "bracket": "44\u00b0 or above",
    "side": "NO",
-   "model_prob": 0.589,
+   "model_prob": 0.56,
    "market_price": 0.18
   },
   {
@@ -6277,7 +6295,7 @@
    "kind": "low",
    "bracket": "53\u00b0 or above",
    "side": "YES",
-   "model_prob": 0.497,
+   "model_prob": 0.51,
    "market_price": 0.06
   },
   {
@@ -6286,7 +6304,7 @@
    "kind": "low",
    "bracket": "53\u00b0 or above",
    "side": "NO",
-   "model_prob": 0.556,
+   "model_prob": 0.558,
    "market_price": 0.2
   },
   {
@@ -6295,11 +6313,12 @@
    "kind": "low",
    "bracket": "65\u00b0 to 66\u00b0",
    "side": "NO",
-   "model_prob": 0.853,
-   "market_price": 0.43
+   "model_prob": 0.845,
+   "market_price": 0.42
   }
  ],
  "notes": [
+  "skip KXHIGHUS: unknown settlement station",
   "skip KXLOWCEBBR: unknown settlement station",
   "skip KXLOWCEDDB: unknown settlement station",
   "skip KXLOWCEGLL: unknown settlement station",
@@ -6338,8 +6357,7 @@
   "skip KXLOWTZBAA: unknown settlement station",
   "skip KXLOWTZSPD: unknown settlement station",
   "600 open brackets across 25 stations",
-  "calibrated 48 station/kind pairs",
-  "setups: 26 new paper picks"
+  "setups: 5 new paper picks"
  ],
  "config": {
   "bankroll_usd": 500,
