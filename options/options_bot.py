@@ -85,6 +85,7 @@ TRADE_COLS = [
     "opened_utc", "entry_price", "cost_usd", "stop_price", "target_price",
     "time_exit_date", "status", "last_bid", "last_mark_utc", "closed_utc",
     "exit_price", "exit_reason", "pnl_usd", "return_pct",
+    "entry_quote_time", "exit_quote_time", "price_feed",
 ]
 OCC = re.compile(r"^([A-Z]{1,6})(\d{6})([CP])(\d{8})$")
 
@@ -119,6 +120,29 @@ def tradier(path, **params):
     base = os.environ.get("TRADIER_BASE") or "https://sandbox.tradier.com/v1"
     url = f"{base}{path}?{urllib.parse.urlencode(params)}"
     return get(url, headers={"Authorization": f"Bearer {token}", "Accept": "application/json"})
+
+
+def price_feed():
+    base = os.environ.get("TRADIER_BASE") or ""
+    return "real-time" if "api.tradier.com" in base else "15-min delayed"
+
+
+def fresh_quote(contract):
+    """A new quote for one option contract, fetched right before it is traded.
+    Returns {'bid','ask','time'} or None (then the chain snapshot is used)."""
+    if not os.environ.get("TRADIER_TOKEN"):
+        return None
+    try:
+        q = _as_list((tradier("/markets/quotes", symbols=contract, greeks="false").get("quotes") or {}).get("quote"))
+        if not q:
+            return None
+        q = q[0]
+        ms = max(q.get("bid_date") or 0, q.get("ask_date") or 0, q.get("trade_date") or 0)
+        when = dt.datetime.fromtimestamp(ms / 1000, ET or dt.timezone.utc).strftime("%Y-%m-%d %H:%M:%S ET") if ms else ""
+        return {"bid": float(q.get("bid") or 0), "ask": float(q.get("ask") or 0), "time": when}
+    except Exception as e:  # noqa: BLE001
+        log(f"fresh quote {contract} failed, using chain snapshot: {e}")
+        return None
 
 
 def _as_list(x):
@@ -437,10 +461,11 @@ def fee():
     return CFG["fee_per_contract_per_side"]
 
 
-def close_trade(t, bid, reason, now_iso):
+def close_trade(t, bid, reason, now_iso, quote_time=""):
     entry = float(t["entry_price"])
     pnl = (bid - entry) * 100 - 2 * fee()
     t.update({"status": "closed", "closed_utc": now_iso, "exit_price": f"{bid:.2f}",
+              "exit_quote_time": quote_time or now_iso,
               "exit_reason": reason, "pnl_usd": f"{pnl:.2f}",
               "return_pct": f"{pnl / float(t['cost_usd']) * 100:.1f}"})
     return t
@@ -458,8 +483,11 @@ def manage_open(trades, chains, today, now_iso):
         if o is None:
             log(f"{t['id']}: {t['contract']} not in today's chain, holding")
             continue
-        # A listed contract with no bid is worth nothing if sold now: that triggers the stop.
-        bid = o["bid"]
+        # Price it again right now, not from the chain snapshot. A listed contract with no
+        # bid is worth nothing if sold now: that triggers the stop.
+        fq = fresh_quote(t["contract"])
+        bid = fq["bid"] if fq else o["bid"]
+        qtime = fq["time"] if fq else (ch.get("timestamp") or now_iso)
         t["last_bid"], t["last_mark_utc"] = f"{bid:.2f}", now_iso
         reason = None
         if bid <= float(t["stop_price"]):
@@ -469,7 +497,7 @@ def manage_open(trades, chains, today, now_iso):
         elif today.isoformat() >= t["time_exit_date"]:
             reason = "time"
         if reason:
-            close_trade(t, bid, reason, now_iso)
+            close_trade(t, bid, reason, now_iso, qtime)
             exits.append(t)
     return exits
 
@@ -580,7 +608,17 @@ def run(now=None, chains=None, histories=None, macro=None):
                         if not o:
                             row["action"] = "no contract: " + ", ".join(f"{a} {b}" for a, b in why.items())
                         else:
+                            fq = fresh_quote(o["contract"])
+                            if fq and fq["ask"] > 0:
+                                o = {**o, "bid": fq["bid"], "ask": fq["ask"]}
                             entry = o["ask"]
+                            qtime = fq["time"] if fq else (ch.get("timestamp") or now_iso)
+                            mid = (o["bid"] + o["ask"]) / 2
+                            if (entry * 100 > CFG["max_cost_usd"] or o["bid"] <= 0
+                                    or (o["ask"] - o["bid"]) / mid > CFG["max_spread_pct_of_mid"]):
+                                row["action"] = f"skipped: fresh quote {o['bid']:.2f}/{o['ask']:.2f} fails cost or spread rule"
+                                sig_rows.append(row)
+                                continue
                             t = {
                                 "id": f"{now_iso[:16].replace(':', '').replace('-', '')}-{k}-{tk}",
                                 "setup": k, "ticker": tk, "right": right, "reason": reason,
@@ -594,6 +632,7 @@ def run(now=None, chains=None, histories=None, macro=None):
                                 "time_exit_date": (today + dt.timedelta(days=CFG["max_hold_days"])).isoformat(),
                                 "status": "open", "last_bid": f"{o['bid']:.2f}", "last_mark_utc": now_iso,
                                 "closed_utc": "", "exit_price": "", "exit_reason": "", "pnl_usd": "", "return_pct": "",
+                                "entry_quote_time": qtime, "exit_quote_time": "", "price_feed": price_feed(),
                             }
                             trades.append(t)
                             entries.append(t)
@@ -616,6 +655,7 @@ def run(now=None, chains=None, histories=None, macro=None):
                   ["run_utc", "ticker", "setup", "signal", "reason", "action"])
     latest = {
         "run_utc": now_iso, "market_open": is_open, "market_status": why_closed, "quotes_timestamp": ts,
+        "price_feed": price_feed(),
         "experiment_start": CFG["experiment_start"],
         "macro": {"score": regime, "readings": {k: {"score": v[0], "reading": v[1]} for k, v in regime_parts.items()}},
         "rules": {k: CFG[k] for k in ["dte_min", "dte_max", "delta_min", "delta_max", "max_cost_usd",
@@ -626,8 +666,8 @@ def run(now=None, chains=None, histories=None, macro=None):
     }
     write_csv(os.path.join(RESULTS, "run.csv"), [{
         "run_utc": now_iso, "market_status": why_closed, "new_entries": len(entries), "exits": len(exits),
-        "open_trades": len(latest["open_positions"]), "quotes_timestamp": ts or ""}],
-        ["run_utc", "market_status", "new_entries", "exits", "open_trades", "quotes_timestamp"])
+        "open_trades": len(latest["open_positions"]), "quotes_timestamp": ts or "", "price_feed": price_feed()}],
+        ["run_utc", "market_status", "new_entries", "exits", "open_trades", "quotes_timestamp", "price_feed"])
     if not sig_rows and not os.path.exists(os.path.join(RESULTS, "signals.csv")):
         write_csv(os.path.join(RESULTS, "signals.csv"), [], ["run_utc", "ticker", "setup", "signal", "reason", "action"])
     with open(os.path.join(RESULTS, "latest.json"), "w") as f:

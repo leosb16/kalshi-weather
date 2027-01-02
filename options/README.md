@@ -37,6 +37,10 @@ Any real trade is placed by hand in Robinhood.
 ## Trade rules
 - Contract: expiry 14–30 days, |delta| 0.40–0.60 (closest to 0.50), open interest ≥ 500 (RSP ≥ 50),
   bid-ask spread ≤ 10% of mid, cost (ask × 100) ≤ $2,000.
+- Right before opening or closing, the bot fetches a **fresh quote for that exact contract** and uses
+  it (recorded in `entry_quote_time` / `exit_quote_time`). With the free sandbox token quotes are
+  15 minutes delayed; with a Tradier brokerage account's live token (and `TRADIER_BASE` set, see above)
+  they are real-time. Each trade records which (`price_feed`).
 - Entry at the **ask**, exit at the **bid** (what market orders roughly get), $0.03/contract/side fees.
 - Exit at the first check where: bid ≤ 65% of entry (stop), bid ≥ 150% of entry (target), or 7 days held.
   Checks are twice a day, so a stop fills at that check's bid, possibly well below the stop price.
