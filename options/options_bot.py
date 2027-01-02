@@ -17,6 +17,10 @@ Setups (one contract per signal, one open trade per setup per ticker):
   B Mean revert RSI(2) < 10 while above the 200-day avg -> call; RSI(2) > 90 below it -> put
   C Breakout    price above the prior 20-day high -> call; below the prior 20-day low -> put
   D Cheap vol   setup A's signal, only when at-the-money IV <= 1.10 x 20-day realized vol
+  E Trend+macro setup A's signal, only when the macro regime agrees (score >= +2 for calls, <= -2 for puts)
+  F Multi-factor technical score (price vs 50d, 50d vs 200d, 20d and 60d return, RSI(14)) plus the
+                macro score (VIX trend, high-yield credit spread trend, Chicago Fed financial
+                conditions, 10y yield moves, equal-weight vs cap-weight breadth): call at +6, put at -6
   R Random      control: coin flip (25% chance per ticker per run, call or put 50/50)
 
 Contract: expiry 14-30 days out, |delta| 0.40-0.60 (closest to 0.50), open interest
@@ -54,6 +58,8 @@ SETUPS = {
     "B": "Mean reversion",
     "C": "Breakout",
     "D": "Cheap vol trend",
+    "E": "Trend + macro",
+    "F": "Multi-factor score",
     "R": "Random control",
 }
 SETUP_DESC = {
@@ -61,7 +67,17 @@ SETUP_DESC = {
     "B": "RSI(2) < 10 above 200d avg -> call; RSI(2) > 90 below 200d avg -> put",
     "C": "price above prior 20-day high -> call; below prior 20-day low -> put",
     "D": "trend signal only when ATM IV <= 1.10 x 20d realized vol",
+    "E": "trend signal only when the macro regime agrees (risk-on for calls, risk-off for puts)",
+    "F": "technical score (-5..+5) + macro score (-5..+5): call at +6 or more, put at -6 or less",
     "R": "coin flip control: 25% chance per ticker per run, call/put 50/50",
+}
+# Public FRED downloads (St. Louis Fed), no key needed. Daily unless noted.
+FRED_SERIES = {
+    "vix": "VIXCLS",             # Cboe VIX close
+    "hy_spread": "BAMLH0A0HYM2",  # ICE BofA US high-yield option-adjusted spread, %
+    "nfci": "NFCI",               # Chicago Fed financial conditions, weekly (negative = looser than average)
+    "dgs10": "DGS10",             # 10-year Treasury yield, %
+    "dgs2": "DGS2",               # 2-year Treasury yield, %
 }
 TRADE_COLS = [
     "id", "setup", "ticker", "right", "reason", "contract", "strike", "expiry",
@@ -172,6 +188,92 @@ def fetch_history(ticker):
     raise RuntimeError("no price history: " + "; ".join(errors))
 
 
+def fetch_fred(series_id):
+    """[(date, value)] oldest first, from FRED's public CSV download; missing days dropped."""
+    start = (dt.date.today() - dt.timedelta(days=400)).isoformat()
+    txt = get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={start}", as_json=False)
+    out = []
+    for row in list(csv.reader(txt.splitlines()))[1:]:
+        if len(row) >= 2 and row[1] not in ("", "."):
+            try:
+                out.append((row[0], float(row[1])))
+            except ValueError:
+                pass
+    if len(out) < 10:
+        raise RuntimeError(f"FRED {series_id}: only {len(out)} values")
+    return out
+
+
+def fetch_macro():
+    macro = {}
+    for key, sid in FRED_SERIES.items():
+        try:
+            macro[key] = fetch_fred(sid)
+            log(f"macro {key} ({sid}): {len(macro[key])} values, last {macro[key][-1]}")
+        except Exception as e:  # noqa: BLE001
+            log(f"macro {key} ({sid}) failed: {e}")
+    return macro
+
+
+def macro_regime(macro, spy_closes, rsp_closes):
+    """Scores five economy/market-health readings +1 (risk-on), -1 (risk-off) or 0.
+    Returns (score, {reading: (score, text)}). Missing data scores 0."""
+    parts = {}
+
+    def vals(k):
+        return [v for _, v in macro.get(k, [])]
+
+    vix = vals("vix")
+    if len(vix) >= 50:
+        a = sum(vix[-50:]) / 50
+        parts["vix"] = (1 if vix[-1] < a else -1, f"VIX {vix[-1]:.1f} vs 50d avg {a:.1f}")
+    hy = vals("hy_spread")
+    if len(hy) >= 50:
+        a = sum(hy[-50:]) / 50
+        parts["credit"] = (1 if hy[-1] < a else -1, f"high-yield spread {hy[-1]:.2f}% vs 50d avg {a:.2f}%")
+    nf = vals("nfci")
+    if len(nf) >= 5:
+        s = 1 if nf[-1] < 0 and nf[-1] <= nf[-5] else -1 if nf[-1] > 0 and nf[-1] >= nf[-5] else 0
+        parts["conditions"] = (s, f"financial conditions index {nf[-1]:+.2f} (4 wks ago {nf[-5]:+.2f})")
+    y10 = vals("dgs10")
+    if len(y10) >= 21:
+        ch = (y10[-1] - y10[-21]) * 100
+        s = -1 if ch > 25 else 1 if ch < -25 else 0
+        y2 = vals("dgs2")
+        curve = f", 10y-2y {y10[-1] - y2[-1]:+.2f}" if y2 else ""
+        parts["rates"] = (s, f"10y yield {y10[-1]:.2f}% ({ch:+.0f}bp in 20d){curve}")
+    if spy_closes and rsp_closes and len(spy_closes) >= 50 and len(rsp_closes) >= 50:
+        n = min(len(spy_closes), len(rsp_closes))
+        ratio = [r / s for r, s in zip(rsp_closes[-n:], spy_closes[-n:])]
+        a = sum(ratio[-50:]) / 50
+        parts["breadth"] = (1 if ratio[-1] > a else -1,
+                            f"equal-weight vs S&P (RSP/SPY) {'above' if ratio[-1] > a else 'below'} its 50d avg")
+    return sum(p[0] for p in parts.values()), parts
+
+
+def tech_score(ind, closes, spy_closes):
+    """Five technical readings, each +1/-1: price vs 50d, 50d vs 200d, 20d and 60d return,
+    RSI(14) vs 50. Relative strength vs SPY replaces nothing; it is reported only."""
+    p, s50, s200 = ind["price"], ind["sma50"], ind["sma200"]
+    sc, txt = 0, []
+    if s50:
+        sc += 1 if p > s50 else -1
+    if s50 and s200:
+        sc += 1 if s50 > s200 else -1
+    if len(closes) > 60:
+        r20, r60 = closes[-1] / closes[-21] - 1, closes[-1] / closes[-61] - 1
+        sc += (1 if r20 > 0 else -1) + (1 if r60 > 0 else -1)
+        txt.append(f"20d {r20:+.1%}, 60d {r60:+.1%}")
+    r14 = rsi(closes, 14)
+    if r14 is not None:
+        sc += 1 if r14 > 50 else -1
+        txt.append(f"RSI(14) {r14:.0f}")
+    if spy_closes and len(spy_closes) > 21 and len(closes) > 21:
+        rel = (closes[-1] / closes[-21]) / (spy_closes[-1] / spy_closes[-21]) - 1
+        txt.append(f"vs SPY {rel:+.1%}")
+    return sc, ", ".join(txt)
+
+
 # ---------------------------------------------------------------- indicators
 def sma(xs, n):
     return sum(xs[-n:]) / n if len(xs) >= n else None
@@ -228,11 +330,13 @@ def indicators(bars, spot, today):
         "high20": max(b["high"] for b in prior) if len(prior) == 20 else None,
         "low20": min(b["low"] for b in prior) if len(prior) == 20 else None,
         "last_bar": past[-1]["date"] if past else None,
+        "_closes": closes,
     }
 
 
-def signals(ind, iv, rng):
-    """Returns {setup: (right or None, reason)}."""
+def signals(ind, iv, rng, regime=0, regime_txt="", tech=0, tech_txt=""):
+    """Returns {setup: (right or None, reason)}. regime and tech are scores from
+    macro_regime() (-5..+5) and tech_score() (-5..+5)."""
     p, s20, s50, s200, s20p = ind["price"], ind["sma20"], ind["sma50"], ind["sma200"], ind["sma20_5d_ago"]
     out = {}
     trend = (None, "no trend")
@@ -260,6 +364,21 @@ def signals(ind, iv, rng):
         out["D"] = (trend[0], trend[1] + f"; IV/RV {ratio:.2f}")
     else:
         out["D"] = (None, f"IV/RV {ratio:.2f}" if ratio is not None else "no IV/RV") if trend[0] else (None, "no trend")
+    lim = CFG["macro_regime_min"]
+    if trend[0] == "CALL" and regime >= lim:
+        out["E"] = ("CALL", trend[1] + f"; macro risk-on {regime:+d}")
+    elif trend[0] == "PUT" and regime <= -lim:
+        out["E"] = ("PUT", trend[1] + f"; macro risk-off {regime:+d}")
+    else:
+        out["E"] = (None, (f"trend {trend[0]}, macro {regime:+d} disagrees" if trend[0] else "no trend"))
+    total = tech + regime
+    txt = f"score {total:+d} (technical {tech:+d}: {tech_txt}; macro {regime:+d})"
+    if total >= CFG["score_min"]:
+        out["F"] = ("CALL", txt)
+    elif total <= -CFG["score_min"]:
+        out["F"] = ("PUT", txt)
+    else:
+        out["F"] = (None, txt)
     if rng.random() < CFG["random_entry_prob"]:
         out["R"] = (rng.choice(["CALL", "PUT"]), "coin flip")
     else:
@@ -389,7 +508,7 @@ def market_open(now_et, chain_ts):
 
 
 # ---------------------------------------------------------------- main
-def run(now=None, chains=None, histories=None):
+def run(now=None, chains=None, histories=None, macro=None):
     now = now or dt.datetime.now(dt.timezone.utc)
     now_et = now.astimezone(ET) if ET else now - dt.timedelta(hours=5)
     today = now_et.date()
@@ -414,6 +533,19 @@ def run(now=None, chains=None, histories=None):
             except Exception as e:  # noqa: BLE001
                 log(f"{tk}: {e}")
 
+    macro = fetch_macro() if macro is None else macro
+    inds = {}
+    for tk in CFG["tickers"] + ["SPY", "RSP"]:
+        ch, bars = chains.get(tk), histories.get(tk)
+        if tk not in inds and ch and bars and ch.get("spot"):
+            inds[tk] = indicators(bars, ch["spot"], today)
+        elif tk not in inds and bars:
+            inds[tk] = indicators(bars[:-1], bars[-1]["close"], dt.date.fromisoformat(bars[-1]["date"]))
+    spy_c = inds.get("SPY", {}).get("_closes")
+    regime, regime_parts = macro_regime(macro, spy_c, inds.get("RSP", {}).get("_closes"))
+    regime_txt = "; ".join(f"{k} {v[0]:+d}: {v[1]}" for k, v in regime_parts.items())
+    log(f"macro regime {regime:+d}: {regime_txt}")
+
     ts = next((c["timestamp"] for c in chains.values() if c and c.get("timestamp")), None)
     is_open, why_closed = market_open(now_et, ts)
     log(f"market: {why_closed}")
@@ -426,10 +558,11 @@ def run(now=None, chains=None, histories=None):
             if not ch or not bars or not ch["spot"]:
                 log(f"{tk}: skipped (missing data)")
                 continue
-            ind = indicators(bars, ch["spot"], today)
+            ind = inds.get(tk) or indicators(bars, ch["spot"], today)
             iv = atm_iv(ch, today)
             rng = random.Random(f"{now_iso}-{tk}")
-            sig = signals(ind, iv, rng)
+            tech, tech_txt = tech_score(ind, ind["_closes"], spy_c if tk != "SPY" else None)
+            sig = signals(ind, iv, rng, regime, regime_txt, tech, tech_txt)
             for k in SETUPS:
                 right, reason = sig[k]
                 row = {"run_utc": now_iso, "ticker": tk, "setup": f"{k} {SETUPS[k]}",
@@ -468,8 +601,12 @@ def run(now=None, chains=None, histories=None):
                 sig_rows.append(row)
             sig_rows.append({"run_utc": now_iso, "ticker": tk, "setup": "indicators", "signal": "",
                              "reason": json.dumps({k: (round(v, 3) if isinstance(v, float) else v)
-                                                   for k, v in {**ind, "atm_iv": iv}.items()}),
+                                                   for k, v in {**ind, "atm_iv": iv, "tech_score": tech}.items()
+                                                   if not k.startswith("_")}),
                              "action": ""})
+
+        sig_rows.append({"run_utc": now_iso, "ticker": "ALL", "setup": "macro", "signal": f"{regime:+d}",
+                         "reason": regime_txt, "action": ""})
 
     write_csv(tpath, trades, TRADE_COLS)
     board = scoreboard(trades)
@@ -480,6 +617,7 @@ def run(now=None, chains=None, histories=None):
     latest = {
         "run_utc": now_iso, "market_open": is_open, "market_status": why_closed, "quotes_timestamp": ts,
         "experiment_start": CFG["experiment_start"],
+        "macro": {"score": regime, "readings": {k: {"score": v[0], "reading": v[1]} for k, v in regime_parts.items()}},
         "rules": {k: CFG[k] for k in ["dte_min", "dte_max", "delta_min", "delta_max", "max_cost_usd",
                                       "stop_loss_pct", "take_profit_pct", "max_hold_days"]},
         "new_entries": entries, "exits": exits,

@@ -9,6 +9,13 @@ Any real trade is placed by hand in Robinhood.
   scheduled check-in around 12:17 PM and 3:17 PM Eastern; a GitHub schedule is the backup).
 - Data: option chains with bid, ask, delta, IV and open interest from **Tradier's API** (15-minute
   delayed on a free developer account), and daily price history from Yahoo (Stooq as fallback).
+- Economy and market health (the "fundamental" side for index ETFs), from the St. Louis Fed's public FRED
+  downloads: VIX, the high-yield credit spread, the Chicago Fed financial conditions index, 10- and
+  2-year Treasury yields; plus breadth (equal-weight RSP vs cap-weight SPY). Each reading scores +1
+  (risk-on), −1 (risk-off) or 0; the sum is the macro regime score used by setups E and F.
+- The Claude check-in adds a news and earnings check (Fed, CPI, jobs, big index members reporting) to
+  each new trade in the phone summary. That check never changes the paper record, so the strategies
+  stay measurable.
 - One-time setup: create a free developer account at https://developer.tradier.com, copy the
   **sandbox access token**, and add it in GitHub → this repo → Settings → Secrets and variables →
   Actions → New repository secret, named `TRADIER_TOKEN`. (With a Tradier brokerage account you can
@@ -23,6 +30,8 @@ Any real trade is placed by hand in Robinhood.
 | B | Mean reversion | RSI(2) < 10 while above the 200-day avg → call; RSI(2) > 90 below it → put |
 | C | Breakout | price above the prior 20-day high → call; below the prior 20-day low → put |
 | D | Cheap vol trend | setup A's signal, only when at-the-money IV ≤ 1.10 × 20-day realized volatility |
+| E | Trend + macro | setup A's signal, only when the macro regime agrees: score ≥ +2 for calls, ≤ −2 for puts |
+| F | Multi-factor score | technical score (−5…+5: price vs 50-day avg, 50-day vs 200-day, 20- and 60-day return, RSI(14)) plus macro score (−5…+5): call at +6 or more, put at −6 or less |
 | R | Random control | coin flip (25% per ticker per run, call or put). Any setup that can't beat this has no skill. |
 
 ## Trade rules

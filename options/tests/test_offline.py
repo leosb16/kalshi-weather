@@ -36,6 +36,17 @@ def chain(spot, today, bump=0.0, ts=None):
     return {"spot": spot, "timestamp": ts or today.isoformat() + " 10:00:00", "options": opts}
 
 
+def macro_risk_on():
+    days = [(dt.date(2026, 1, 1) + dt.timedelta(days=i)).isoformat() for i in range(300)]
+    return {
+        "vix": [(d, 25 - i * 0.03) for i, d in enumerate(days)],
+        "hy_spread": [(d, 4.0 - i * 0.002) for i, d in enumerate(days)],
+        "nfci": [(d, -0.3 - i * 0.001) for i, d in enumerate(days[::7])],
+        "dgs10": [(d, 4.2) for d in days],
+        "dgs2": [(d, 4.0) for d in days],
+    }
+
+
 def main():
     tmp = tempfile.mkdtemp()
     ob.RESULTS = tmp
@@ -46,11 +57,14 @@ def main():
     up, dn = history(100, 0.002), history(100, -0.002)
     sup, sdn = up[-1]["close"] * 1.01, dn[-1]["close"] * 0.99
     out = ob.run(now=now, chains={"UP": chain(sup, today), "DN": chain(sdn, today)},
-                 histories={"UP": up, "DN": dn})
+                 histories={"UP": up, "DN": dn}, macro=macro_risk_on())
     assert out["market_open"], out["market_status"]
     got = {(t["setup"], t["ticker"], t["right"]) for t in out["new_entries"]}
     assert ("A", "UP", "CALL") in got and ("A", "DN", "PUT") in got, got
     assert ("C", "UP", "CALL") in got and ("C", "DN", "PUT") in got, got
+    assert out["macro"]["score"] == 3, out["macro"]
+    assert ("E", "UP", "CALL") in got and not any(g[:2] == ("E", "DN") for g in got), got
+    assert ("F", "UP", "CALL") in got and not any(g[:2] == ("F", "DN") for g in got), got
     for t in out["new_entries"]:
         assert 14 <= t["dte_at_entry"] <= 30 and 0.4 <= abs(t["delta_at_entry"]) <= 0.6, t
     n_open = len(out["open_positions"])
@@ -58,7 +72,7 @@ def main():
     # Second run: option prices jump -> calls hit target at the bid; no duplicate entries.
     now2 = now + dt.timedelta(hours=5)
     out2 = ob.run(now=now2, chains={"UP": chain(sup, today, bump=3.0), "DN": chain(sdn, today, bump=-5.0)},
-                  histories={"UP": up, "DN": dn})
+                  histories={"UP": up, "DN": dn}, macro=macro_risk_on())
     reasons = {t["exit_reason"] for t in out2["exits"]}
     assert "target" in reasons or "stop" in reasons, reasons
     assert not any(e["setup"] == x["setup"] and e["ticker"] == x["ticker"]
@@ -68,7 +82,8 @@ def main():
 
     # Weekend run does nothing.
     out3 = ob.run(now=dt.datetime(2027, 1, 9, 15, 30, tzinfo=dt.timezone.utc),
-                  chains={"UP": chain(sup, today), "DN": chain(sdn, today)}, histories={"UP": up, "DN": dn})
+                  chains={"UP": chain(sup, today), "DN": chain(sdn, today)}, histories={"UP": up, "DN": dn},
+                  macro=macro_risk_on())
     assert not out3["market_open"] and not out3["new_entries"] and not out3["exits"]
     print(f"offline test OK: {n_open} opened, {len(out2['exits'])} closed ({sorted(reasons)})")
 

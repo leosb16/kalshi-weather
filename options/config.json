@@ -1,22 +1,31 @@
 {
-  "tickers": ["SPY", "QQQ", "IWM", "RSP"],
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "RSP"
+  ],
   "experiment_start": "2027-01-04",
   "dte_min": 14,
   "dte_max": 30,
   "dte_target": 21,
-  "delta_min": 0.40,
-  "delta_max": 0.60,
-  "delta_target": 0.50,
+  "delta_min": 0.4,
+  "delta_max": 0.6,
+  "delta_target": 0.5,
   "min_open_interest": 500,
-  "min_open_interest_by_ticker": {"RSP": 50},
-  "max_spread_pct_of_mid": 0.10,
+  "min_open_interest_by_ticker": {
+    "RSP": 50
+  },
+  "max_spread_pct_of_mid": 0.1,
   "max_cost_usd": 2000,
   "stop_loss_pct": 0.35,
-  "take_profit_pct": 0.50,
+  "take_profit_pct": 0.5,
   "max_hold_days": 7,
   "fee_per_contract_per_side": 0.03,
   "random_entry_prob": 0.25,
   "market_open_et": "09:45",
   "market_close_et": "16:00",
-  "cheap_vol_max_iv_over_rv": 1.10
+  "cheap_vol_max_iv_over_rv": 1.1,
+  "macro_regime_min": 2,
+  "score_min": 6
 }
