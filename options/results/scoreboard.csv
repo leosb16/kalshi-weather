@@ -1,0 +1,6 @@
+setup,rule,trades,closed,open,wins,win_rate,pnl_usd,roi,avg_return_pct,open_unrealized_usd
+A Trend,"price > 20d avg > 50d avg, 20d avg rising -> call (mirror -> put)",0,0,0,0,,0,,,0
+B Mean reversion,RSI(2) < 10 above 200d avg -> call; RSI(2) > 90 below 200d avg -> put,0,0,0,0,,0,,,0
+C Breakout,price above prior 20-day high -> call; below prior 20-day low -> put,0,0,0,0,,0,,,0
+D Cheap vol trend,trend signal only when ATM IV <= 1.10 x 20d realized vol,0,0,0,0,,0,,,0
+R Random control,"coin flip control: 25% chance per ticker per run, call/put 50/50",0,0,0,0,,0,,,0

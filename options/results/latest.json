@@ -1,0 +1,98 @@
+{
+ "run_utc": "2027-01-02T03:12:55Z",
+ "market_open": false,
+ "market_status": "outside market hours (22:12 ET)",
+ "quotes_timestamp": null,
+ "experiment_start": "2027-01-04",
+ "rules": {
+  "dte_min": 14,
+  "dte_max": 30,
+  "delta_min": 0.4,
+  "delta_max": 0.6,
+  "max_cost_usd": 2000,
+  "stop_loss_pct": 0.35,
+  "take_profit_pct": 0.5,
+  "max_hold_days": 7
+ },
+ "new_entries": [],
+ "exits": [],
+ "open_positions": [],
+ "scoreboard": [
+  {
+   "setup": "A Trend",
+   "rule": "price > 20d avg > 50d avg, 20d avg rising -> call (mirror -> put)",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
+   "setup": "B Mean reversion",
+   "rule": "RSI(2) < 10 above 200d avg -> call; RSI(2) > 90 below 200d avg -> put",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
+   "setup": "C Breakout",
+   "rule": "price above prior 20-day high -> call; below prior 20-day low -> put",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
+   "setup": "D Cheap vol trend",
+   "rule": "trend signal only when ATM IV <= 1.10 x 20d realized vol",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  },
+  {
+   "setup": "R Random control",
+   "rule": "coin flip control: 25% chance per ticker per run, call/put 50/50",
+   "trades": 0,
+   "closed": 0,
+   "open": 0,
+   "wins": 0,
+   "win_rate": null,
+   "pnl_usd": 0,
+   "roi": null,
+   "avg_return_pct": null,
+   "open_unrealized_usd": 0
+  }
+ ],
+ "notes": [
+  "SPY: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/SPY.json: HTTP Error 403: Forbidden",
+  "SPY: history 400 bars from yahoo, last 2026-12-31",
+  "QQQ: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/QQQ.json: HTTP Error 403: Forbidden",
+  "QQQ: history 400 bars from yahoo, last 2026-12-31",
+  "IWM: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/IWM.json: HTTP Error 403: Forbidden",
+  "IWM: history 400 bars from yahoo, last 2026-12-31",
+  "RSP: chain failed: GET failed https://cdn.cboe.com/api/global/delayed_quotes/options/RSP.json: HTTP Error 403: Forbidden",
+  "RSP: history 400 bars from yahoo, last 2026-12-31",
+  "market: outside market hours (22:12 ET)"
+ ]
+}
